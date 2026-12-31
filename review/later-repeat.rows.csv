@@ -1,0 +1,16 @@
+E33,repeat,Third,0,0,0,0,0
+E34,repeat,Third,1,0,0,0,1
+E35,repeat,Third,0,1,0,0,1
+E36,repeat,Third,1,1,0,0,0
+E37,repeat,Third,0,0,1,0,1
+E38,repeat,Third,1,0,1,0,0
+E39,repeat,Third,0,1,1,0,0
+E40,repeat,Third,1,1,1,0,1
+E41,repeat,Third,0,0,0,1,0
+E42,repeat,Third,1,0,0,1,1
+E43,repeat,Third,0,1,0,1,1
+E44,repeat,Third,1,1,0,1,0
+E45,repeat,Third,0,0,1,1,1
+E46,repeat,Third,1,0,1,1,0
+E47,repeat,Third,0,1,1,1,0
+E48,repeat,Third,1,1,1,1,1

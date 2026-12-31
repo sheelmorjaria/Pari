@@ -1,0 +1,175 @@
+--- 0.5/gallery.txt
++++ 0.6/gallery.txt
+@@ -1,3 +1,4 @@
++# pack gallery@0.6
+ type Artist circle
+ type Work box
+ type Thing circle
+--- 0.5/rail-network.txt
++++ 0.6/rail-network.txt
+@@ -1,3 +1,4 @@
++# pack rail-network@0.6
+ type Station box
+ 
+ object Dune Station
+--- 0.5/workshop.txt
++++ 0.6/workshop.txt
+@@ -1,3 +1,4 @@
++# pack workshop@0.6
+ type Person circle
+ type Fellow diamond extends Person
+ type Tool diamond
+@@ -23,3 +24,24 @@
+ ask Ari mayUse Lathe
+ ask Lin mayUse Lathe
+ want Lin mayUse Saw
++
++type Stockroom hexagon
++type Component box
++type Batch capsule
++object Store Stockroom
++object Bolts Component
++object Repair Batch
++relation needsPart Batch Component dashed
++relation approvedAt Batch Stockroom solid
++relation canSupply Stockroom Component double
++relation readyAt Batch Stockroom double
++tell Repair needsPart Bolts
++tell Repair approvedAt Store
++value Stock number 12 bolt
++value BatchSize number 5 bolt
++calc NextStock subtract Stock BatchSize
++test enough: Stock ge BatchSize -> Store canSupply Bolts
++rule releaseBatch: ?j needsPart ?i & ?j approvedAt ?s & ?s canSupply ?i -> ?j readyAt ?s
++action issueBatch: ?j readyAt ?s -> set Stock NextStock
++want Repair readyAt Store
++ask Store canSupply Bolts
+--- 0.5/festival.txt
++++ 0.6/festival.txt
+@@ -1,3 +1,4 @@
++# pack festival@0.6
+ type Event capsule
+ type Tool diamond
+ type Person circle
+--- 0.5/greenhouse.txt
++++ 0.6/greenhouse.txt
+@@ -1,3 +1,4 @@
++# pack greenhouse@0.6
+ type Thing circle
+ type Container box extends Thing
+ type SeedTray capsule extends Container
+--- 0.5/parcel-delivery.txt
++++ 0.6/parcel-delivery.txt
+@@ -1,3 +1,4 @@
++# pack parcel-delivery@0.6
+ type Parcel box
+ type Depot hexagon
+ type Zone circle
+--- 0.5/tool-lending.txt
++++ 0.6/tool-lending.txt
+@@ -1,3 +1,4 @@
++# pack tool-lending@0.6
+ type Reader circle
+ type Tool diamond
+ type Branch hexagon
+--- 0.5/editorial-review.txt
++++ 0.6/editorial-review.txt
+@@ -1,3 +1,4 @@
++# pack editorial-review@0.6
+ type Person circle
+ type Editor diamond extends Person
+ type Article box
+--- 0.5/containment.txt
++++ 0.6/containment.txt
+@@ -1,3 +1,4 @@
++# pack containment@0.6
+ type Thing circle
+ type Region hexagon extends Thing
+ type Place hexagon extends Region
+--- 0.5/hierarchy.txt
++++ 0.6/hierarchy.txt
+@@ -1,3 +1,4 @@
++# pack hierarchy@0.6
+ type Item box
+ type Staff circle extends Item
+ type Lead diamond extends Staff
+--- 0.5/time.txt
++++ 0.6/time.txt
+@@ -1,3 +1,4 @@
++# pack time@0.6
+ type Event capsule
+ 
+ object Dawn Event
+@@ -19,3 +20,14 @@
+ 
+ ask Dawn before Arrival
+ ask Arrival before Dawn
++
++relation withinWindow Event Event dashed
++value DepartureAt instant 2026-12-31T23:50+00:00
++value ArrivalAt instant 2027-01-01T01:25+01:00
++value TimeLimit duration 40
++value DelayBy duration 10
++calc TravelTime elapsed DepartureAt ArrivalAt
++calc LateArrival shift ArrivalAt DelayBy
++test punctual: TravelTime le TimeLimit -> Departure withinWindow Arrival
++action delay: ?d withinWindow ?a -> set ArrivalAt LateArrival
++ask Departure withinWindow Arrival
+--- 0.5/causality.txt
++++ 0.6/causality.txt
+@@ -1,3 +1,4 @@
++# pack causality@0.6
+ type Event capsule
+ 
+ object Switch Event
+--- 0.5/probability-bands.txt
++++ 0.6/probability-bands.txt
+@@ -1,3 +1,4 @@
++# pack probability-bands@0.6
+ type Event capsule
+ type Band triangle
+ type Review box
+@@ -20,6 +21,14 @@
+ deny Rain reviewLevel Extra
+ 
+ rule handling: ?e assessedAs ?b & ?b callsFor ?r -> ?e reviewLevel ?r
+-action revise: ?e assessedAs ?a & ?e revisedTo ?b & ?a != ?b -> remove ?e assessedAs ?a & remove ?e revisedTo ?b & add ?e assessedAs ?b
++action revise: ?e assessedAs ?a & ?e revisedTo ?b & ?a != ?b -> remove ?e assessedAs ?a & remove ?e revisedTo ?b & add ?e assessedAs ?b & set RainChance UpdatedChance
+ 
+ ask Rain reviewLevel Extra
++
++relation meetsCutoff Event Band double
++value RainChance probability 0.80
++value UpdatedChance probability 0.35
++value LikelyCutoff probability 0.70
++calc DryChance complement RainChance
++test rainCutoff: RainChance ge LikelyCutoff -> Rain meetsCutoff Likely
++want Rain meetsCutoff Likely
+--- 0.5/intention.txt
++++ 0.6/intention.txt
+@@ -1,3 +1,4 @@
++# pack intention@0.6
+ type Person circle
+ type Event capsule
+ type Task box extends Event
+--- 0.5/abstraction.txt
++++ 0.6/abstraction.txt
+@@ -1,3 +1,4 @@
++# pack abstraction@0.6
+ type Item box
+ type Category triangle
+ 
+--- 0.5/event-roles.txt
++++ 0.6/event-roles.txt
+@@ -1,3 +1,4 @@
++# pack event-roles@0.6
+ type Person circle
+ type Item box
+ type Category triangle
+--- 0.5/couriers.txt
++++ 0.6/couriers.txt
+@@ -1,3 +1,4 @@
++# pack couriers@0.6
+ type Parcel box
+ type Zone circle
+ type Courier diamond

@@ -1,0 +1,259 @@
+{
+  "source": "lab Boundary\nagent Noor\nuniform Height 0 10 m\nthreshold Inclusive Height ge 6\nthreshold Strict Height gt 6\nask First Inclusive\nask Second Strict\n\nvalidate EdgeRules\nexpect Area First eq 2/5\nexpect OtherArea Second eq 2/5\nequivalent BoundaryCheck Inclusive == Strict\npossible AtSix Inclusive & !Strict\njustify Proof First",
+  "status": "fail",
+  "summary": "The checks themselves conflict. No rule change can satisfy all of them.",
+  "warnings": [
+    "Noor / BoundaryCheck + AtSix. These checks cannot all pass on any nonempty population. Review their intended meanings."
+  ],
+  "diagnostics": [
+    "Noor / BoundaryCheck · fail. 1 counterexample(s). First C3. C3 · Height in {6}, Inclusive=yes, Strict=no · mass 0"
+  ],
+  "conflicts": [
+    {
+      "agent": "Noor",
+      "ids": [
+        "BoundaryCheck",
+        "AtSix"
+      ]
+    }
+  ],
+  "vacuous": [],
+  "redundant": [],
+  "examined": 10,
+  "limit": 32,
+  "skipped": 0,
+  "truncated": false,
+  "tied": [],
+  "distinguish": "",
+  "probe": null,
+  "candidates": [
+    {
+      "line": 4,
+      "before": "threshold Inclusive Height ge 6",
+      "after": "threshold Inclusive Height gt 6",
+      "note": "Compare the same measurement at the same cutoff with gt. Earlier checks regress.",
+      "id": "R1",
+      "status": "fail",
+      "score": 0,
+      "safe": false,
+      "gained": [
+        "Noor / BoundaryCheck"
+      ],
+      "lost": [
+        "Noor / AtSix"
+      ],
+      "remaining": [
+        "Noor / AtSix · fail"
+      ],
+      "vacuous": [],
+      "changes": [],
+      "witness": "Noor / Height in {6}. Current gives Inclusive=yes. Trial gives Inclusive=no."
+    },
+    {
+      "line": 5,
+      "before": "threshold Strict Height gt 6",
+      "after": "threshold Strict Height ge 6",
+      "note": "Compare the same measurement at the same cutoff with ge. Earlier checks regress.",
+      "id": "R6",
+      "status": "fail",
+      "score": 0,
+      "safe": false,
+      "gained": [
+        "Noor / BoundaryCheck"
+      ],
+      "lost": [
+        "Noor / AtSix"
+      ],
+      "remaining": [
+        "Noor / AtSix · fail"
+      ],
+      "vacuous": [],
+      "changes": [],
+      "witness": "Noor / Height in {6}. Current gives Strict=no. Trial gives Strict=yes."
+    },
+    {
+      "line": 4,
+      "before": "threshold Inclusive Height ge 6",
+      "after": "threshold Inclusive Height lt 6",
+      "note": "Compare the same measurement at the same cutoff with lt. Earlier checks regress.",
+      "id": "R2",
+      "status": "fail",
+      "score": -1,
+      "safe": false,
+      "gained": [],
+      "lost": [
+        "Noor / Area"
+      ],
+      "remaining": [
+        "Noor / Area · fail",
+        "Noor / BoundaryCheck · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Noor / First 2/5 → 3/5"
+      ],
+      "witness": "Noor / Height in {0}. Current gives Inclusive=no. Trial gives Inclusive=yes."
+    },
+    {
+      "line": 4,
+      "before": "threshold Inclusive Height ge 6",
+      "after": "threshold Inclusive Height le 6",
+      "note": "Compare the same measurement at the same cutoff with le. Earlier checks regress.",
+      "id": "R3",
+      "status": "fail",
+      "score": -1,
+      "safe": false,
+      "gained": [],
+      "lost": [
+        "Noor / Area"
+      ],
+      "remaining": [
+        "Noor / Area · fail",
+        "Noor / BoundaryCheck · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Noor / First 2/5 → 3/5"
+      ],
+      "witness": "Noor / Height in {0}. Current gives Inclusive=no. Trial gives Inclusive=yes."
+    },
+    {
+      "line": 4,
+      "before": "threshold Inclusive Height ge 6",
+      "after": "threshold Inclusive Height eq 6",
+      "note": "Compare the same measurement at the same cutoff with eq. Earlier checks regress.",
+      "id": "R4",
+      "status": "fail",
+      "score": -1,
+      "safe": false,
+      "gained": [],
+      "lost": [
+        "Noor / Area"
+      ],
+      "remaining": [
+        "Noor / Area · fail",
+        "Noor / BoundaryCheck · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Noor / First 2/5 → 0"
+      ],
+      "witness": "Noor / Height in (6,10). Current gives Inclusive=yes. Trial gives Inclusive=no."
+    },
+    {
+      "line": 4,
+      "before": "threshold Inclusive Height ge 6",
+      "after": "threshold Inclusive Height ne 6",
+      "note": "Compare the same measurement at the same cutoff with ne. Earlier checks regress.",
+      "id": "R5",
+      "status": "fail",
+      "score": -1,
+      "safe": false,
+      "gained": [],
+      "lost": [
+        "Noor / Area"
+      ],
+      "remaining": [
+        "Noor / Area · fail",
+        "Noor / BoundaryCheck · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Noor / First 2/5 → 1"
+      ],
+      "witness": "Noor / Height in {0}. Current gives Inclusive=no. Trial gives Inclusive=yes."
+    },
+    {
+      "line": 5,
+      "before": "threshold Strict Height gt 6",
+      "after": "threshold Strict Height lt 6",
+      "note": "Compare the same measurement at the same cutoff with lt. Earlier checks regress.",
+      "id": "R7",
+      "status": "fail",
+      "score": -1,
+      "safe": false,
+      "gained": [],
+      "lost": [
+        "Noor / OtherArea"
+      ],
+      "remaining": [
+        "Noor / OtherArea · fail",
+        "Noor / BoundaryCheck · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Noor / Second 2/5 → 3/5"
+      ],
+      "witness": "Noor / Height in {0}. Current gives Strict=no. Trial gives Strict=yes."
+    },
+    {
+      "line": 5,
+      "before": "threshold Strict Height gt 6",
+      "after": "threshold Strict Height le 6",
+      "note": "Compare the same measurement at the same cutoff with le. Earlier checks regress.",
+      "id": "R8",
+      "status": "fail",
+      "score": -1,
+      "safe": false,
+      "gained": [],
+      "lost": [
+        "Noor / OtherArea"
+      ],
+      "remaining": [
+        "Noor / OtherArea · fail",
+        "Noor / BoundaryCheck · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Noor / Second 2/5 → 3/5"
+      ],
+      "witness": "Noor / Height in {0}. Current gives Strict=no. Trial gives Strict=yes."
+    },
+    {
+      "line": 5,
+      "before": "threshold Strict Height gt 6",
+      "after": "threshold Strict Height eq 6",
+      "note": "Compare the same measurement at the same cutoff with eq. Earlier checks regress.",
+      "id": "R9",
+      "status": "fail",
+      "score": -1,
+      "safe": false,
+      "gained": [],
+      "lost": [
+        "Noor / OtherArea"
+      ],
+      "remaining": [
+        "Noor / OtherArea · fail",
+        "Noor / BoundaryCheck · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Noor / Second 2/5 → 0"
+      ],
+      "witness": "Noor / Height in {6}. Current gives Strict=no. Trial gives Strict=yes."
+    },
+    {
+      "line": 5,
+      "before": "threshold Strict Height gt 6",
+      "after": "threshold Strict Height ne 6",
+      "note": "Compare the same measurement at the same cutoff with ne. Earlier checks regress.",
+      "id": "R10",
+      "status": "fail",
+      "score": -1,
+      "safe": false,
+      "gained": [],
+      "lost": [
+        "Noor / OtherArea"
+      ],
+      "remaining": [
+        "Noor / OtherArea · fail",
+        "Noor / BoundaryCheck · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Noor / Second 2/5 → 1"
+      ],
+      "witness": "Noor / Height in {0}. Current gives Strict=no. Trial gives Strict=yes."
+    }
+  ]
+}

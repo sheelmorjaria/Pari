@@ -1,0 +1,511 @@
+{
+  "format": "Pari 0.10 decision",
+  "source": "lab Archive\nagent Ada\nagent Bo\ncoin Pass 3/4\ncoin Staff 1/2\ncause Entry Pass | Staff\nfor Bo observe Closed !Staff\nask Access Entry\ndecide Visit Access ge 1/3\n\nvalidate AccessRules\ninvariant Permit Entry -> Pass\ninvariant Supervision Entry -> Staff\nfor Ada expect Normal Access eq 3/8\nfor Bo expect Closure Access eq 0\npossible Wait Staff & !Pass & !Entry\njustify Trace Access",
+  "review": {
+    "source": "lab Archive\nagent Ada\nagent Bo\ncoin Pass 3/4\ncoin Staff 1/2\ncause Entry Pass | Staff\nfor Bo observe Closed !Staff\nask Access Entry\ndecide Visit Access ge 1/3\n\nvalidate AccessRules\ninvariant Permit Entry -> Pass\ninvariant Supervision Entry -> Staff\nfor Ada expect Normal Access eq 3/8\nfor Bo expect Closure Access eq 0\npossible Wait Staff & !Pass & !Entry\njustify Trace Access",
+    "status": "fail",
+    "summary": "One tested revision passes every check without a vacuous implication. Review the changed cases.",
+    "warnings": [],
+    "diagnostics": [
+      "Ada / Permit · fail. 1 counterexample(s). First C2. C2 · Pass=no, Staff=yes, Entry=yes · mass 1/8",
+      "Ada / Supervision · fail. 1 counterexample(s). First C3. C3 · Pass=yes, Staff=no, Entry=yes · mass 3/8",
+      "Ada / Normal · fail. Access = 7/8.",
+      "Ada / Wait · fail. No satisfying case in this population.",
+      "Bo / Permit · fail. 1 counterexample(s). First C2. C2 · Pass=no, Staff=yes, Entry=yes · mass 1/8",
+      "Bo / Supervision · fail. 1 counterexample(s). First C3. C3 · Pass=yes, Staff=no, Entry=yes · mass 3/8",
+      "Bo / Closure · fail. Access = 3/4.",
+      "Bo / Wait · fail. No satisfying case in this population."
+    ],
+    "conflicts": [],
+    "vacuous": [],
+    "redundant": [],
+    "examined": 1,
+    "limit": 32,
+    "skipped": 0,
+    "truncated": false,
+    "tied": [],
+    "distinguish": "",
+    "probe": null,
+    "candidates": [
+      {
+        "line": 6,
+        "before": "cause Entry Pass | Staff",
+        "after": "cause Entry Pass & Staff",
+        "note": "Change OR to AND. All agents pass the protected tests.",
+        "id": "R1",
+        "status": "pass",
+        "score": 8,
+        "safe": true,
+        "gained": [
+          "Ada / Permit",
+          "Ada / Supervision",
+          "Ada / Normal",
+          "Ada / Wait",
+          "Bo / Permit",
+          "Bo / Supervision",
+          "Bo / Closure",
+          "Bo / Wait"
+        ],
+        "lost": [],
+        "remaining": [],
+        "vacuous": [],
+        "changes": [
+          "Ada / Access 7/8 → 3/8",
+          "Bo / Access 3/4 → 0",
+          "Bo / Visit yes → no"
+        ],
+        "witness": "Ada / Pass=no, Staff=yes. Current gives Entry=yes. Trial gives Entry=no."
+      }
+    ]
+  },
+  "id": "R1",
+  "accepted": "lab Archive\nagent Ada\nagent Bo\ncoin Pass 3/4\ncoin Staff 1/2\ncause Entry Pass & Staff\nfor Bo observe Closed !Staff\nask Access Entry\ndecide Visit Access ge 1/3\n\nvalidate AccessRules\ninvariant Permit Entry -> Pass\ninvariant Supervision Entry -> Staff\nfor Ada expect Normal Access eq 3/8\nfor Bo expect Closure Access eq 0\npossible Wait Staff & !Pass & !Entry\njustify Trace Access",
+  "comparison": {
+    "name": "Archive",
+    "format": "Pari 0.10 comparison",
+    "clauses": 16,
+    "entries": 21,
+    "readings": [
+      {
+        "mode": "labels",
+        "marks": 99,
+        "frames": 30,
+        "labels": 39
+      },
+      {
+        "mode": "symbols",
+        "marks": 155,
+        "frames": 30,
+        "labels": 0
+      }
+    ],
+    "status": "pass",
+    "roundTrip": true
+  },
+  "before": {
+    "format": "Pari validation 0.9",
+    "name": "Archive",
+    "title": "AccessRules",
+    "mode": "lab",
+    "domain": "all",
+    "ok": false,
+    "status": "fail",
+    "text": "lab Archive\nagent Ada\nagent Bo\ncoin Pass 3/4\ncoin Staff 1/2\ncause Entry Pass | Staff\nfor Bo observe Closed !Staff\nask Access Entry\ndecide Visit Access ge 1/3\n\nvalidate AccessRules\ninvariant Permit Entry -> Pass\ninvariant Supervision Entry -> Staff\nfor Ada expect Normal Access eq 3/8\nfor Bo expect Closure Access eq 0\npossible Wait Staff & !Pass & !Entry\njustify Trace Access",
+    "runs": [
+      {
+        "agent": "Ada",
+        "status": "fail",
+        "verified": true,
+        "admissible": 4,
+        "retained": 4,
+        "mean": {},
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "Permit",
+            "op": "invariant",
+            "statement": "invariant Permit Entry -> Pass",
+            "status": "fail",
+            "message": "1 counterexample(s). First C2.",
+            "witness": {
+              "id": "C2",
+              "values": {
+                "Pass": false,
+                "Staff": true,
+                "Entry": true
+              },
+              "ranges": {},
+              "mass": "1/8",
+              "actual": false,
+              "comparison": null
+            },
+            "tests": 4
+          },
+          {
+            "id": "Supervision",
+            "op": "invariant",
+            "statement": "invariant Supervision Entry -> Staff",
+            "status": "fail",
+            "message": "1 counterexample(s). First C3.",
+            "witness": {
+              "id": "C3",
+              "values": {
+                "Pass": true,
+                "Staff": false,
+                "Entry": true
+              },
+              "ranges": {},
+              "mass": "3/8",
+              "actual": false,
+              "comparison": null
+            },
+            "tests": 4
+          },
+          {
+            "id": "Normal",
+            "op": "expect",
+            "statement": "for Ada expect Normal Access eq 3/8",
+            "status": "fail",
+            "message": "Access = 7/8.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Wait",
+            "op": "possible",
+            "statement": "possible Wait Staff & !Pass & !Entry",
+            "status": "fail",
+            "message": "No satisfying case in this population.",
+            "witness": null,
+            "tests": 4
+          },
+          {
+            "id": "Trace",
+            "op": "justify",
+            "statement": "justify Trace Access",
+            "status": "pass",
+            "message": "Access uses 3 of 4 cases. Matched mass 7/8 divided by eligible mass 1 gives 7/8.",
+            "witness": null,
+            "tests": 4
+          }
+        ],
+        "queries": [
+          {
+            "id": "Access",
+            "formula": "Entry",
+            "condition": null,
+            "p": "7/8",
+            "count": 4,
+            "yes": 3,
+            "numerator": "7/8",
+            "denominator": "1",
+            "examples": [
+              "C2",
+              "C3",
+              "C4"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [
+          {
+            "id": "Visit",
+            "question": "Access",
+            "op": "ge",
+            "target": "1/3",
+            "answer": true
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "agent": "Bo",
+        "status": "fail",
+        "verified": true,
+        "admissible": 4,
+        "retained": 2,
+        "mean": {},
+        "evidenceMass": "1/2",
+        "checks": [
+          {
+            "id": "Permit",
+            "op": "invariant",
+            "statement": "invariant Permit Entry -> Pass",
+            "status": "fail",
+            "message": "1 counterexample(s). First C2.",
+            "witness": {
+              "id": "C2",
+              "values": {
+                "Pass": false,
+                "Staff": true,
+                "Entry": true
+              },
+              "ranges": {},
+              "mass": "1/8",
+              "actual": false,
+              "comparison": null
+            },
+            "tests": 4
+          },
+          {
+            "id": "Supervision",
+            "op": "invariant",
+            "statement": "invariant Supervision Entry -> Staff",
+            "status": "fail",
+            "message": "1 counterexample(s). First C3.",
+            "witness": {
+              "id": "C3",
+              "values": {
+                "Pass": true,
+                "Staff": false,
+                "Entry": true
+              },
+              "ranges": {},
+              "mass": "3/8",
+              "actual": false,
+              "comparison": null
+            },
+            "tests": 4
+          },
+          {
+            "id": "Closure",
+            "op": "expect",
+            "statement": "for Bo expect Closure Access eq 0",
+            "status": "fail",
+            "message": "Access = 3/4.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Wait",
+            "op": "possible",
+            "statement": "possible Wait Staff & !Pass & !Entry",
+            "status": "fail",
+            "message": "No satisfying case in this population.",
+            "witness": null,
+            "tests": 4
+          },
+          {
+            "id": "Trace",
+            "op": "justify",
+            "statement": "justify Trace Access",
+            "status": "pass",
+            "message": "Access uses 1 of 2 cases. Matched mass 3/4 divided by eligible mass 1 gives 3/4.",
+            "witness": null,
+            "tests": 2
+          }
+        ],
+        "queries": [
+          {
+            "id": "Access",
+            "formula": "Entry",
+            "condition": null,
+            "p": "3/4",
+            "count": 2,
+            "yes": 1,
+            "numerator": "3/4",
+            "denominator": "1",
+            "examples": [
+              "C3"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [
+          {
+            "id": "Visit",
+            "question": "Access",
+            "op": "ge",
+            "target": "1/3",
+            "answer": true
+          }
+        ],
+        "warnings": []
+      }
+    ],
+    "exchange": {
+      "ledger": [],
+      "deliveries": []
+    }
+  },
+  "after": {
+    "format": "Pari validation 0.9",
+    "name": "Archive",
+    "title": "AccessRules",
+    "mode": "lab",
+    "domain": "all",
+    "ok": true,
+    "status": "pass",
+    "text": "lab Archive\nagent Ada\nagent Bo\ncoin Pass 3/4\ncoin Staff 1/2\ncause Entry Pass & Staff\nfor Bo observe Closed !Staff\nask Access Entry\ndecide Visit Access ge 1/3\n\nvalidate AccessRules\ninvariant Permit Entry -> Pass\ninvariant Supervision Entry -> Staff\nfor Ada expect Normal Access eq 3/8\nfor Bo expect Closure Access eq 0\npossible Wait Staff & !Pass & !Entry\njustify Trace Access",
+    "runs": [
+      {
+        "agent": "Ada",
+        "status": "pass",
+        "verified": true,
+        "admissible": 4,
+        "retained": 4,
+        "mean": {},
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "Permit",
+            "op": "invariant",
+            "statement": "invariant Permit Entry -> Pass",
+            "status": "pass",
+            "message": "All 4 cases agree.",
+            "witness": null,
+            "tests": 4
+          },
+          {
+            "id": "Supervision",
+            "op": "invariant",
+            "statement": "invariant Supervision Entry -> Staff",
+            "status": "pass",
+            "message": "All 4 cases agree.",
+            "witness": null,
+            "tests": 4
+          },
+          {
+            "id": "Normal",
+            "op": "expect",
+            "statement": "for Ada expect Normal Access eq 3/8",
+            "status": "pass",
+            "message": "Access = 3/8.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Wait",
+            "op": "possible",
+            "statement": "possible Wait Staff & !Pass & !Entry",
+            "status": "pass",
+            "message": "1 satisfying cases. First witness C2.",
+            "witness": {
+              "id": "C2",
+              "values": {
+                "Pass": false,
+                "Staff": true,
+                "Entry": false
+              },
+              "ranges": {},
+              "mass": "1/8",
+              "actual": true,
+              "comparison": null
+            },
+            "tests": 4
+          },
+          {
+            "id": "Trace",
+            "op": "justify",
+            "statement": "justify Trace Access",
+            "status": "pass",
+            "message": "Access uses 1 of 4 cases. Matched mass 3/8 divided by eligible mass 1 gives 3/8.",
+            "witness": null,
+            "tests": 4
+          }
+        ],
+        "queries": [
+          {
+            "id": "Access",
+            "formula": "Entry",
+            "condition": null,
+            "p": "3/8",
+            "count": 4,
+            "yes": 1,
+            "numerator": "3/8",
+            "denominator": "1",
+            "examples": [
+              "C4"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [
+          {
+            "id": "Visit",
+            "question": "Access",
+            "op": "ge",
+            "target": "1/3",
+            "answer": true
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "agent": "Bo",
+        "status": "pass",
+        "verified": true,
+        "admissible": 4,
+        "retained": 2,
+        "mean": {},
+        "evidenceMass": "1/2",
+        "checks": [
+          {
+            "id": "Permit",
+            "op": "invariant",
+            "statement": "invariant Permit Entry -> Pass",
+            "status": "pass",
+            "message": "All 4 cases agree.",
+            "witness": null,
+            "tests": 4
+          },
+          {
+            "id": "Supervision",
+            "op": "invariant",
+            "statement": "invariant Supervision Entry -> Staff",
+            "status": "pass",
+            "message": "All 4 cases agree.",
+            "witness": null,
+            "tests": 4
+          },
+          {
+            "id": "Closure",
+            "op": "expect",
+            "statement": "for Bo expect Closure Access eq 0",
+            "status": "pass",
+            "message": "Access = 0.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Wait",
+            "op": "possible",
+            "statement": "possible Wait Staff & !Pass & !Entry",
+            "status": "pass",
+            "message": "1 satisfying cases. First witness C2.",
+            "witness": {
+              "id": "C2",
+              "values": {
+                "Pass": false,
+                "Staff": true,
+                "Entry": false
+              },
+              "ranges": {},
+              "mass": "1/8",
+              "actual": true,
+              "comparison": null
+            },
+            "tests": 4
+          },
+          {
+            "id": "Trace",
+            "op": "justify",
+            "statement": "justify Trace Access",
+            "status": "pass",
+            "message": "Access uses 0 of 2 cases. Matched mass 0 divided by eligible mass 1 gives 0.",
+            "witness": null,
+            "tests": 2
+          }
+        ],
+        "queries": [
+          {
+            "id": "Access",
+            "formula": "Entry",
+            "condition": null,
+            "p": "0",
+            "count": 2,
+            "yes": 0,
+            "numerator": "0",
+            "denominator": "1",
+            "examples": [],
+            "verified": true
+          }
+        ],
+        "decisions": [
+          {
+            "id": "Visit",
+            "question": "Access",
+            "op": "ge",
+            "target": "1/3",
+            "answer": false
+          }
+        ],
+        "warnings": []
+      }
+    ],
+    "exchange": {
+      "ledger": [],
+      "deliveries": []
+    }
+  }
+}

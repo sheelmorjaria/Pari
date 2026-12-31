@@ -1,0 +1,60 @@
+pack_a,pack_b,shared_declarations,new_signed_link,mode,shared_after_map,worked_claim,rule,premises
+parcel-delivery,couriers,6,Lian handles Fern,standard,6,yes,assign,Fern within North | Lian covers North
+tool-lending,editorial-review,6,Opal printableAt River,standard,6,yes,printingSite,Opal needs Press | Press storedAt River
+gallery,rail-network,4,East onward Hill,standard,4,no,routeFromRoom,East nearStation Dune | Dune reaches Hill
+gallery,rail-network,4,East onward Port,standard,4,no,routeFromRoom,East nearStation Dune | Dune reaches Port
+gallery,rail-network,4,East onward Vale,standard,4,yes,routeFromRoom,East nearStation Dune | Dune reaches Vale
+workshop,festival,5,Lin canAssist Reading,standard,5,yes,staffEvent,Lin mayUse Saw | Reading usesTool Saw
+greenhouse,containment,5,Bay inside Mill,standard,5,no,nest,Bay inside Glass | Glass inside Mill
+greenhouse,containment,5,Bay inside Valley,standard,5,no,nest,Bay inside Glass | Glass inside Valley
+greenhouse,containment,5,Tray inside Mill,standard,5,yes,nest,Tray inside Glass | Glass inside Mill
+greenhouse,containment,5,Tray inside Valley,standard,5,no,nest,Tray inside Glass | Glass inside Valley
+hierarchy,abstraction,4,Ash instanceOf Worker,standard,4,yes,generalise,Ash instanceOf Supervisor | Supervisor narrower Worker
+time,causality,3,! Bell before Arrival,standard,3,no,reverse,Arrival before Bell
+time,causality,3,! Bell before Dawn,standard,3,no,reverse,Dawn before Bell
+time,causality,3,! Bell before Departure,standard,3,no,reverse,Departure before Bell
+time,causality,3,! Bell before Light,standard,3,no,reverse,Light before Bell
+time,causality,3,! Bell before Switch,standard,3,no,reverse,Switch before Bell
+time,causality,3,! Light before Arrival,standard,3,no,reverse,Arrival before Light
+time,causality,3,! Light before Dawn,standard,3,no,reverse,Dawn before Light
+time,causality,3,! Light before Departure,standard,3,no,reverse,Departure before Light
+time,causality,3,! Light before Switch,standard,3,no,reverse,Switch before Light
+time,causality,3,Arrival before Bell,standard,3,no,order,Arrival before Switch | Switch before Bell
+time,causality,3,Arrival before Light,standard,3,yes,order,Arrival before Switch | Switch before Light
+time,causality,3,Dawn before Bell,standard,3,no,order,Dawn before Switch | Switch before Bell
+time,causality,3,Dawn before Light,standard,3,no,order,Dawn before Switch | Switch before Light
+time,causality,3,Departure before Bell,standard,3,no,order,Departure before Switch | Switch before Bell
+time,causality,3,Departure before Light,standard,3,no,order,Departure before Switch | Switch before Light
+time,causality,3,Switch before Bell,standard,3,no,order,Switch before Light | Light before Bell
+probability-bands,intention,4,Plant reviewLevel Extra,standard,4,yes,handling,Plant assessedAs Likely | Likely callsFor Extra
+abstraction,event-roles,4,Mara receivedKind Keepsake,standard,4,yes,receivedCategory,Mara received Fan | Fan instanceOf Keepsake
+gallery,containment,7,East inside Valley,standard,7,yes,nest,East inside Mill | Mill inside Valley
+workshop,tool-lending,4,Lin hasOptionAt River,standard,4,yes,optionAt,Lin mayUse Saw | Saw storedAt River
+festival,causality,2,! Bell before Light,standard,2,no,reverse,Light before Bell
+festival,causality,2,! Bell before Switch,standard,2,no,reverse,Switch before Bell
+festival,causality,2,! Light before Switch,standard,2,no,reverse,Switch before Light
+festival,causality,2,Switch before Bell,standard,2,yes,order,Switch before Light | Light before Bell
+festival,time,3,! Close before Arrival,standard,3,no,reverse,Arrival before Close
+festival,time,3,! Close before Dawn,standard,3,no,reverse,Dawn before Close
+festival,time,3,! Close before Departure,standard,3,no,reverse,Departure before Close
+festival,time,3,! Music before Arrival,standard,3,no,reverse,Arrival before Music
+festival,time,3,! Music before Dawn,standard,3,no,reverse,Dawn before Music
+festival,time,3,! Music before Departure,standard,3,no,reverse,Departure before Music
+festival,time,3,! Reading before Arrival,standard,3,no,reverse,Arrival before Reading
+festival,time,3,! Reading before Dawn,standard,3,no,reverse,Dawn before Reading
+festival,time,3,! Reading before Departure,standard,3,no,reverse,Departure before Reading
+festival,time,3,Arrival before Close,standard,3,yes,order,Arrival before Reading | Reading before Close
+festival,time,3,Arrival before Music,standard,3,no,order,Arrival before Doors | Doors before Music
+festival,time,3,Arrival before Reading,standard,3,no,order,Arrival before Doors | Doors before Reading
+festival,time,3,Dawn before Close,standard,3,no,order,Dawn before Doors | Doors before Close
+festival,time,3,Dawn before Music,standard,3,no,order,Dawn before Arrival | Arrival before Music
+festival,time,3,Dawn before Reading,standard,3,no,order,Dawn before Arrival | Arrival before Reading
+festival,time,3,Departure before Close,standard,3,no,order,Departure before Doors | Doors before Close
+festival,time,3,Departure before Music,standard,3,no,order,Departure before Doors | Doors before Music
+festival,time,3,Departure before Reading,standard,3,no,order,Departure before Arrival | Arrival before Reading
+parcel-delivery,dispatch,0,Leaf within South,mapped,4,yes,locate,Leaf at Park | Park inZone South
+rail-network,coastal-line,0,Dune reaches Beach,mapped,3,yes,railPath,Dune reaches Vale | Vale direct Beach
+rail-network,coastal-line,0,Hill reaches Beach,mapped,3,no,railPath,Hill reaches Vale | Vale direct Beach
+rail-network,coastal-line,0,Port reaches Beach,mapped,3,no,railPath,Port reaches Vale | Vale direct Beach
+rail-network,coastal-line,0,Vale reaches Beach,mapped,3,no,start,Vale direct Beach
+tool-lending,hire-register,0,Jo responsible Camera,mapped,3,yes,custody,Jo holds Camera

@@ -1,0 +1,16 @@
+# pack tool-lending@0.6
+type Reader circle
+type Tool diamond
+type Branch hexagon
+type Person circle
+relation holds Reader Tool solid
+relation requests Reader Tool dashed
+relation storedAt Tool Branch solid
+relation belongsTo Tool Branch double
+relation responsible Reader Tool double
+relation mayUse Person Tool double
+relation hasOptionAt Person Branch double
+rule custody: ?r holds ?t -> ?r responsible ?t
+rule optionAt: ?p mayUse ?t & ?t storedAt ?b -> ?p hasOptionAt ?b
+action lend: ?r requests ?t & ?t storedAt ?b -> remove ?t storedAt ?b & remove ?r requests ?t & add ?r holds ?t
+action returnTool: ?r holds ?t & ?t belongsTo ?b -> remove ?r holds ?t & add ?t storedAt ?b

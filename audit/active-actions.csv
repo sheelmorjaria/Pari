@@ -1,0 +1,31 @@
+pack,action,binding,changed_inputs,added_signed_links,lost_signed_links
+gallery,takeDown,?w=Tide ?r=East,,! Tide hangsIn East,Mira exhibitsIn East | Tide hangsIn East
+gallery,takeDown,?w=Echo ?r=West,,! Echo hangsIn West,Echo hangsIn West | Sol exhibitsIn West
+rail-network,closeLink,?a=Dune ?b=Hill,,! Dune direct Hill,Dune direct Hill | Dune reaches Hill | Dune reaches Port | Dune reaches Vale
+rail-network,closeLink,?a=Hill ?b=Port,,! Hill direct Port,Dune reaches Port | Dune reaches Vale | Hill direct Port | Hill reaches Port | Hill reaches Vale
+rail-network,closeLink,?a=Port ?b=Vale,,! Port direct Vale,Dune reaches Vale | Hill reaches Vale | Port direct Vale | Port reaches Vale
+workshop,reinstate,?p=Ari ?t=Lathe,,,! Ari mayUse Lathe | Ari suspended Lathe
+workshop,issueBatch,?j=Repair ?s=Store,Stock 12 -> 7,,
+festival,releaseTool,?e=Reading ?t=Saw,,,Reading usesTool Saw
+greenhouse,monitor,?t=Tray ?h=Glass,,Tray monitored Glass,Tray needsMonitor Glass
+parcel-delivery,deliver,?p=Fern ?a=Pier ?b=Park,,Fern at Park | Fern within South,Fern at Pier | Fern boundFor Park | Fern within North
+tool-lending,lend,?r=Ava ?t=Drill ?b=River,,Ava holds Drill | Ava responsible Drill,Ava requests Drill | Drill storedAt River
+tool-lending,lend,?r=Leo ?t=Saw ?b=River,,Leo holds Saw | Leo responsible Saw,Leo requests Saw | Saw storedAt River
+editorial-review,accept,?e=Inez ?w=Opal,,Inez canRelease Opal | Inez cleared Opal,Inez reviewing Opal
+containment,detach,?x=Loft ?y=Mill,,,Loft inside Mill | Loft inside Valley
+containment,detach,?x=Mill ?y=Valley,,,Glass inside Valley | Loft inside Valley | Mill inside Valley
+containment,detach,?x=Glass ?y=Mill,,,Glass inside Mill | Glass inside Valley
+hierarchy,vacatePost,?s=Jia ?l=Ash,,,Jia overseenBy Ash | Jia overseenBy Nia | Jia reportsTo Ash
+hierarchy,vacatePost,?s=Ash ?l=Nia,,,Ash overseenBy Nia | Ash reportsTo Nia | Jia overseenBy Nia
+time,withdrawOrder,?a=Dawn ?b=Departure,,,! Arrival before Dawn | ! Departure before Dawn | ! Doors before Dawn | ! Switch before Dawn | Dawn before Arrival | Dawn before Departure | Dawn before Doors | Dawn before Switch
+time,withdrawOrder,?a=Departure ?b=Arrival,,,! Arrival before Dawn | ! Arrival before Departure | ! Doors before Dawn | ! Doors before Departure | ! Switch before Dawn | ! Switch before Departure | Dawn before Arrival | Dawn before Doors | Dawn before Switch | Departure before Arrival | Departure before Doors | Departure before Switch
+time,withdrawOrder,?a=Arrival ?b=Switch,,,! Switch before Arrival | ! Switch before Dawn | ! Switch before Departure | Arrival before Switch | Dawn before Switch | Departure before Switch
+time,withdrawOrder,?a=Arrival ?b=Doors,,,! Doors before Arrival | ! Doors before Dawn | ! Doors before Departure | Arrival before Doors | Dawn before Doors | Departure before Doors
+time,delay,?d=Departure ?a=Arrival,ArrivalAt 2027-01-01T00:25Z -> 2027-01-01T00:35Z,! Departure withinWindow Arrival,Departure withinWindow Arrival
+causality,retractCause,?a=Switch ?b=Light,,,Switch before Light | Switch causes Light
+probability-bands,revise,?e=Rain ?a=Likely ?b=Unlikely,RainChance 0.8 -> 0.35,! Rain meetsCutoff Likely | Rain assessedAs Unlikely | Rain reviewLevel Routine,Rain assessedAs Likely | Rain meetsCutoff Likely | Rain reviewLevel Extra | Rain revisedTo Unlikely
+intention,complete,?a=Mei ?t=Plant,,Mei finished Plant,Mei intends Plant | Mei plans Plant
+abstraction,withdrawDenial,?i=Kite ?k=Object,,,! Kite instanceOf Object
+event-roles,returnToGiver,?t=Swap ?b=Mara ?a=Alex,,Alex received Fan | Swap recipient Alex,Alex gaveTo Mara | Mara received Fan | Swap recipient Mara
+couriers,endShift,?c=Lian ?z=North,,,Lian covers North
+couriers,endShift,?c=Kai ?z=South,,,Kai covers South

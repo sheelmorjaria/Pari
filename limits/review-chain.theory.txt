@@ -1,0 +1,5 @@
+atoms A B
+world A B
+facts A
+R1 A -> B
+ask B

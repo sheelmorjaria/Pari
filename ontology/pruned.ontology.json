@@ -1,0 +1,2120 @@
+{
+  "format": "Pari 0.12 ontology",
+  "source": "lab Admissions\nagent Ada\ncoin Badge 1/2\ncoin Trained 1/2\ncoin Suspended 1/4\ncoin Morning 1/2\ncoin Escort 1/2\ncoin Briefed 1/2\ncause Gate Badge & Trained & !Suspended & Morning & Escort & Briefed\ncause Desk Badge & Trained & !Suspended & Morning & Escort & !Briefed\ncause Door Badge & Trained & !Suspended & Morning & !Escort & Briefed\ncause Hall Badge & Trained & !Suspended & Morning & !Escort & !Briefed\nask Qualified Badge & Trained\nask Cleared Badge & Trained & !Suspended\nask DayPass Badge & Trained & !Suspended & Morning\nask Guided Badge & Trained & !Suspended & Morning & Escort\nask Solo Badge & Trained & !Suspended & Morning & !Escort\nask Exit Gate | Door\n\nvalidate Admissions\ninvariant NeedsTraining Gate -> Trained\ninvariant Guarded Desk -> Escort\npossible Alone Door & !Escort\nexpect DayRate DayPass eq 3/32\nexpect GuidedRate Guided eq 3/64\nexpect ExitRate Exit eq 3/64\njustify Basis Guided",
+  "limit": 16,
+  "prune": true,
+  "csv": "generation,Badge,Trained,Suspended,Morning,Escort,Briefed,outcome\n1,1,1,0,0,0,0,1\n1,1,1,0,0,0,1,1\n1,1,1,0,0,1,0,1\n1,1,1,0,0,1,1,1\n1,1,1,0,1,0,0,1\n1,1,1,0,1,0,1,1\n1,1,1,0,1,1,0,1\n1,1,1,0,1,1,1,1\n1,1,1,1,0,0,0,0\n1,1,1,1,0,0,1,0\n1,1,1,1,0,1,0,0\n1,1,1,1,0,1,1,0\n1,1,1,1,1,0,0,0\n1,1,1,1,1,0,1,0\n1,1,1,1,1,1,0,0\n1,1,1,1,1,1,1,0\n1,1,0,0,0,0,0,0\n1,1,0,0,0,0,1,0\n1,1,0,0,0,1,0,0\n1,1,0,0,0,1,1,0\n1,1,0,0,1,0,0,0\n1,1,0,0,1,0,1,0\n1,1,0,0,1,1,0,0\n1,1,0,0,1,1,1,0\n1,0,1,0,0,0,0,0\n1,0,1,0,0,0,1,0\n1,0,1,0,0,1,0,0\n1,0,1,0,0,1,1,0\n1,0,1,0,1,0,0,0\n1,0,1,0,1,0,1,0\n1,0,1,0,1,1,0,0\n1,0,1,0,1,1,1,0\n2,1,1,0,0,0,0,1\n2,1,1,0,0,0,1,1\n2,1,1,0,0,1,0,1\n2,1,1,0,0,1,1,1\n2,1,1,0,1,0,0,1\n2,1,1,0,1,0,1,1\n2,1,1,0,1,1,0,1\n2,1,1,0,1,1,1,1\n2,1,1,1,0,0,0,0\n2,1,1,1,0,0,1,0\n2,1,1,1,0,1,0,0\n2,1,1,1,0,1,1,0\n2,1,1,1,1,0,0,0\n2,1,1,1,1,0,1,0\n2,1,1,1,1,1,0,0\n2,1,1,1,1,1,1,0\n2,1,0,0,0,0,0,0\n2,1,0,0,0,0,1,0\n2,1,0,0,0,1,0,0\n2,1,0,0,0,1,1,0\n2,1,0,0,1,0,0,0\n2,1,0,0,1,0,1,0\n2,1,0,0,1,1,0,0\n2,1,0,0,1,1,1,0\n2,0,1,0,0,0,0,0\n2,0,1,0,0,0,1,0\n2,0,1,0,0,1,0,0\n2,0,1,0,0,1,1,0\n2,0,1,0,1,0,0,0\n2,0,1,0,1,0,1,0\n2,0,1,0,1,1,0,0\n2,0,1,0,1,1,1,0\n3,1,1,0,0,0,0,0\n3,1,1,0,0,0,1,0\n3,1,1,0,0,1,0,0\n3,1,1,0,0,1,1,0\n3,1,1,0,1,0,0,1\n3,1,1,0,1,0,1,1\n3,1,1,0,1,1,0,1\n3,1,1,0,1,1,1,1\n3,1,1,1,0,0,0,0\n3,1,1,1,0,0,1,0\n3,1,1,1,0,1,0,0\n3,1,1,1,0,1,1,0\n3,1,1,1,1,0,0,0\n3,1,1,1,1,0,1,0\n3,1,1,1,1,1,0,0\n3,1,1,1,1,1,1,0\n3,1,0,0,0,0,0,0\n3,1,0,0,0,0,1,0\n3,1,0,0,0,1,0,0\n3,1,0,0,0,1,1,0\n3,1,0,0,1,0,0,0\n3,1,0,0,1,0,1,0\n3,1,0,0,1,1,0,0\n3,1,0,0,1,1,1,0\n3,0,1,0,0,0,0,0\n3,0,1,0,0,0,1,0\n3,0,1,0,0,1,0,0\n3,0,1,0,0,1,1,0\n3,0,1,0,1,0,0,0\n3,0,1,0,1,0,1,0\n3,0,1,0,1,1,0,0\n3,0,1,0,1,1,1,0\n4,1,1,0,0,0,0,0\n4,1,1,0,0,0,1,0\n4,1,1,0,0,1,0,0\n4,1,1,0,0,1,1,0\n4,1,1,0,1,0,0,1\n4,1,1,0,1,0,1,1\n4,1,1,0,1,1,0,1\n4,1,1,0,1,1,1,1\n4,1,1,1,0,0,0,0\n4,1,1,1,0,0,1,0\n4,1,1,1,0,1,0,0\n4,1,1,1,0,1,1,0\n4,1,1,1,1,0,0,0\n4,1,1,1,1,0,1,0\n4,1,1,1,1,1,0,0\n4,1,1,1,1,1,1,0\n4,1,0,0,0,0,0,0\n4,1,0,0,0,0,1,0\n4,1,0,0,0,1,0,0\n4,1,0,0,0,1,1,0\n4,1,0,0,1,0,0,0\n4,1,0,0,1,0,1,0\n4,1,0,0,1,1,0,0\n4,1,0,0,1,1,1,0\n4,0,1,0,0,0,0,0\n4,0,1,0,0,0,1,0\n4,0,1,0,0,1,0,0\n4,0,1,0,0,1,1,0\n4,0,1,0,1,0,0,0\n4,0,1,0,1,0,1,0\n4,0,1,0,1,1,0,0\n4,0,1,0,1,1,1,0\n5,1,1,0,0,0,0,0\n5,1,1,0,0,0,1,0\n5,1,1,0,0,1,0,0\n5,1,1,0,0,1,1,0\n5,1,1,0,1,0,0,0\n5,1,1,0,1,0,1,0\n5,1,1,0,1,1,0,0\n5,1,1,0,1,1,1,0\n5,1,1,1,0,0,0,0\n5,1,1,1,0,0,1,0\n5,1,1,1,0,1,0,0\n5,1,1,1,0,1,1,0\n5,1,1,1,1,0,0,0\n5,1,1,1,1,0,1,0\n5,1,1,1,1,1,0,0\n5,1,1,1,1,1,1,0\n5,1,0,0,0,0,0,0\n5,1,0,0,0,0,1,0\n5,1,0,0,0,1,0,0\n5,1,0,0,0,1,1,0\n5,1,0,0,1,0,0,0\n5,1,0,0,1,0,1,0\n5,1,0,0,1,1,0,0\n5,1,0,0,1,1,1,0\n5,0,1,0,0,0,0,0\n5,0,1,0,0,0,1,0\n5,0,1,0,0,1,0,0\n5,0,1,0,0,1,1,0\n5,0,1,0,1,0,0,0\n5,0,1,0,1,0,1,0\n5,0,1,0,1,1,0,0\n5,0,1,0,1,1,1,0\n6,1,1,0,0,0,0,0\n6,1,1,0,0,0,1,0\n6,1,1,0,0,1,0,0\n6,1,1,0,0,1,1,0\n6,1,1,0,1,0,0,0\n6,1,1,0,1,0,1,0\n6,1,1,0,1,1,0,0\n6,1,1,0,1,1,1,0\n6,1,1,1,0,0,0,0\n6,1,1,1,0,0,1,0\n6,1,1,1,0,1,0,0\n6,1,1,1,0,1,1,0\n6,1,1,1,1,0,0,0\n6,1,1,1,1,0,1,0\n6,1,1,1,1,1,0,0\n6,1,1,1,1,1,1,0\n6,1,0,0,0,0,0,0\n6,1,0,0,0,0,1,0\n6,1,0,0,0,1,0,0\n6,1,0,0,0,1,1,0\n6,1,0,0,1,0,0,0\n6,1,0,0,1,0,1,0\n6,1,0,0,1,1,0,0\n6,1,0,0,1,1,1,0\n6,0,1,0,0,0,0,0\n6,0,1,0,0,0,1,0\n6,0,1,0,0,1,0,0\n6,0,1,0,0,1,1,0\n6,0,1,0,1,0,0,0\n6,0,1,0,1,0,1,0\n6,0,1,0,1,1,0,0\n6,0,1,0,1,1,1,0\n7,1,1,0,0,0,0,1\n7,1,1,0,0,0,1,1\n7,1,1,0,0,1,0,1\n7,1,1,0,0,1,1,1\n7,1,1,0,1,0,0,1\n7,1,1,0,1,0,1,1\n7,1,1,0,1,1,0,1\n7,1,1,0,1,1,1,1\n7,1,1,1,0,0,0,0\n7,1,1,1,0,0,1,0\n7,1,1,1,0,1,0,0\n7,1,1,1,0,1,1,0\n7,1,1,1,1,0,0,0\n7,1,1,1,1,0,1,0\n7,1,1,1,1,1,0,0\n7,1,1,1,1,1,1,0\n7,1,0,0,0,0,0,0\n7,1,0,0,0,0,1,0\n7,1,0,0,0,1,0,0\n7,1,0,0,0,1,1,0\n7,1,0,0,1,0,0,0\n7,1,0,0,1,0,1,0\n7,1,0,0,1,1,0,0\n7,1,0,0,1,1,1,0\n7,0,1,0,0,0,0,0\n7,0,1,0,0,0,1,0\n7,0,1,0,0,1,0,0\n7,0,1,0,0,1,1,0\n7,0,1,0,1,0,0,0\n7,0,1,0,1,0,1,0\n7,0,1,0,1,1,0,0\n7,0,1,0,1,1,1,0\n8,1,1,0,0,0,0,1\n8,1,1,0,0,0,1,1\n8,1,1,0,0,1,0,1\n8,1,1,0,0,1,1,1\n8,1,1,0,1,0,0,1\n8,1,1,0,1,0,1,1\n8,1,1,0,1,1,0,1\n8,1,1,0,1,1,1,1\n8,1,1,1,0,0,0,0\n8,1,1,1,0,0,1,0\n8,1,1,1,0,1,0,0\n8,1,1,1,0,1,1,0\n8,1,1,1,1,0,0,0\n8,1,1,1,1,0,1,0\n8,1,1,1,1,1,0,0\n8,1,1,1,1,1,1,0\n8,1,0,0,0,0,0,0\n8,1,0,0,0,0,1,0\n8,1,0,0,0,1,0,0\n8,1,0,0,0,1,1,0\n8,1,0,0,1,0,0,0\n8,1,0,0,1,0,1,0\n8,1,0,0,1,1,0,0\n8,1,0,0,1,1,1,0\n8,0,1,0,0,0,0,0\n8,0,1,0,0,0,1,0\n8,0,1,0,0,1,0,0\n8,0,1,0,0,1,1,0\n8,0,1,0,1,0,0,0\n8,0,1,0,1,0,1,0\n8,0,1,0,1,1,0,0\n8,0,1,0,1,1,1,0",
+  "expanded": "lab Admissions\nagent Ada\ncoin Badge 1/2\ncoin Trained 1/2\ncoin Suspended 1/4\ncoin Morning 1/2\ncoin Escort 1/2\ncoin Briefed 1/2\ncause Gate Badge & Trained & !Suspended & Morning & Escort & Briefed\ncause Desk Badge & Trained & !Suspended & Morning & Escort & !Briefed\ncause Door Badge & Trained & !Suspended & Morning & !Escort & Briefed\ncause Hall Badge & Trained & !Suspended & Morning & !Escort & !Briefed\nask Qualified Badge & Trained\nask Cleared Badge & Trained & !Suspended\nask DayPass Badge & Trained & !Suspended & Morning\nask Guided Badge & Trained & !Suspended & Morning & Escort\nask Solo Badge & Trained & !Suspended & Morning & !Escort\nask Exit Gate | Door\n\nvalidate Admissions\ninvariant NeedsTraining Gate -> Trained\ninvariant Guarded Desk -> Escort\npossible Alone Door & !Escort\nexpect DayRate DayPass eq 3/32\nexpect GuidedRate Guided eq 3/64\nexpect ExitRate Exit eq 3/64\njustify Basis Guided",
+  "text": "concept IsCleared = Badge & Trained & !Suspended\nconcept IsDayPass = IsCleared & Morning\nconcept IsGuided = IsDayPass & Escort\nconcept IsSolo = IsDayPass & !Escort\n\nlab Admissions\nagent Ada\ncoin Badge 1/2\ncoin Trained 1/2\ncoin Suspended 1/4\ncoin Morning 1/2\ncoin Escort 1/2\ncoin Briefed 1/2\ncause Gate IsGuided & Briefed\ncause Desk IsGuided & !Briefed\ncause Door IsSolo & Briefed\ncause Hall IsSolo & !Briefed\nask Qualified Badge & Trained\nask Cleared IsCleared\nask DayPass IsDayPass\nask Guided IsGuided\nask Solo IsSolo\nask Exit Gate | Door\n\nvalidate Admissions\ninvariant NeedsTraining Gate -> Trained\ninvariant Guarded Desk -> Escort\npossible Alone Door & !Escort\nexpect DayRate DayPass eq 3/32\nexpect GuidedRate Guided eq 3/64\nexpect ExitRate Exit eq 3/64\njustify Basis Guided",
+  "history": [
+    {
+      "index": 0,
+      "action": "source",
+      "changed": [],
+      "terms": 0,
+      "depth": 0,
+      "classes": 0,
+      "edges": 0,
+      "nodes": 171,
+      "saved": 0,
+      "bytes": 903,
+      "marks": 252,
+      "worlds": 1,
+      "comparisons": 0,
+      "status": "pass",
+      "errors": 40,
+      "baseline": 40
+    },
+    {
+      "index": 1,
+      "action": "form",
+      "changed": [
+        "IsQualified"
+      ],
+      "terms": 1,
+      "depth": 1,
+      "classes": 1,
+      "edges": 0,
+      "nodes": 158,
+      "saved": 13,
+      "bytes": 906,
+      "marks": 263,
+      "worlds": 4,
+      "comparisons": 4,
+      "status": "pass",
+      "errors": 40,
+      "baseline": 40
+    },
+    {
+      "index": 2,
+      "action": "form",
+      "changed": [
+        "IsCleared"
+      ],
+      "terms": 2,
+      "depth": 2,
+      "classes": 2,
+      "edges": 1,
+      "nodes": 140,
+      "saved": 31,
+      "bytes": 831,
+      "marks": 248,
+      "worlds": 8,
+      "comparisons": 16,
+      "status": "pass",
+      "errors": 32,
+      "baseline": 40
+    },
+    {
+      "index": 3,
+      "action": "form",
+      "changed": [
+        "IsDayPass"
+      ],
+      "terms": 3,
+      "depth": 3,
+      "classes": 3,
+      "edges": 2,
+      "nodes": 131,
+      "saved": 40,
+      "bytes": 801,
+      "marks": 251,
+      "worlds": 16,
+      "comparisons": 48,
+      "status": "pass",
+      "errors": 24,
+      "baseline": 40
+    },
+    {
+      "index": 4,
+      "action": "form",
+      "changed": [
+        "IsGuided",
+        "IsSolo"
+      ],
+      "terms": 5,
+      "depth": 4,
+      "classes": 5,
+      "edges": 4,
+      "nodes": 127,
+      "saved": 44,
+      "bytes": 807,
+      "marks": 273,
+      "worlds": 32,
+      "comparisons": 160,
+      "status": "pass",
+      "errors": 24,
+      "baseline": 40
+    },
+    {
+      "index": 5,
+      "action": "retire",
+      "changed": [
+        "IsQualified"
+      ],
+      "terms": 4,
+      "depth": 3,
+      "classes": 4,
+      "edges": 3,
+      "nodes": 126,
+      "saved": 45,
+      "bytes": 777,
+      "marks": 247,
+      "worlds": 32,
+      "comparisons": 128,
+      "status": "pass",
+      "errors": 24,
+      "baseline": 40
+    }
+  ],
+  "review": {
+    "measures": [
+      "nodes",
+      "bytes",
+      "marks",
+      "errors"
+    ],
+    "frontier": [
+      5
+    ],
+    "minimum": {
+      "nodes": 126,
+      "bytes": 777,
+      "marks": 247,
+      "errors": 24
+    },
+    "earliestBest": 3
+  },
+  "growth": {
+    "rounds": 4,
+    "limit": 16,
+    "prune": true,
+    "blocked": false,
+    "more": false,
+    "retired": 1
+  },
+  "archive": [
+    {
+      "name": "IsQualified",
+      "body": [
+        "and",
+        "Badge",
+        "Trained"
+      ],
+      "raw": [
+        "and",
+        "Badge",
+        "Trained"
+      ],
+      "step": 5,
+      "reason": "Inlining saves 1 nodes."
+    }
+  ],
+  "nodes": [
+    {
+      "name": "IsCleared",
+      "body": [
+        "and",
+        [
+          "and",
+          "Badge",
+          "Trained"
+        ],
+        [
+          "not",
+          "Suspended"
+        ]
+      ],
+      "deps": [],
+      "level": 1,
+      "raw": [
+        "and",
+        [
+          "and",
+          "Badge",
+          "Trained"
+        ],
+        [
+          "not",
+          "Suspended"
+        ]
+      ],
+      "fields": [
+        "Badge",
+        "Trained",
+        "Suspended"
+      ],
+      "references": 2,
+      "marginal": 2,
+      "steps": [
+        "Badge & Trained & !Suspended"
+      ]
+    },
+    {
+      "name": "IsDayPass",
+      "body": [
+        "and",
+        "IsCleared",
+        "Morning"
+      ],
+      "deps": [
+        "IsCleared"
+      ],
+      "level": 2,
+      "raw": [
+        "and",
+        [
+          "and",
+          [
+            "and",
+            "Badge",
+            "Trained"
+          ],
+          [
+            "not",
+            "Suspended"
+          ]
+        ],
+        "Morning"
+      ],
+      "fields": [
+        "Badge",
+        "Trained",
+        "Suspended",
+        "Morning"
+      ],
+      "references": 3,
+      "marginal": 1,
+      "steps": [
+        "IsCleared & Morning",
+        "Badge & Trained & !Suspended & Morning"
+      ]
+    },
+    {
+      "name": "IsGuided",
+      "body": [
+        "and",
+        "IsDayPass",
+        "Escort"
+      ],
+      "deps": [
+        "IsDayPass"
+      ],
+      "level": 3,
+      "raw": [
+        "and",
+        [
+          "and",
+          [
+            "and",
+            [
+              "and",
+              "Badge",
+              "Trained"
+            ],
+            [
+              "not",
+              "Suspended"
+            ]
+          ],
+          "Morning"
+        ],
+        "Escort"
+      ],
+      "fields": [
+        "Badge",
+        "Trained",
+        "Suspended",
+        "Morning",
+        "Escort"
+      ],
+      "references": 3,
+      "marginal": 1,
+      "steps": [
+        "IsDayPass & Escort",
+        "IsCleared & Morning & Escort",
+        "Badge & Trained & !Suspended & Morning & Escort"
+      ]
+    },
+    {
+      "name": "IsSolo",
+      "body": [
+        "and",
+        "IsDayPass",
+        [
+          "not",
+          "Escort"
+        ]
+      ],
+      "deps": [
+        "IsDayPass"
+      ],
+      "level": 3,
+      "raw": [
+        "and",
+        [
+          "and",
+          [
+            "and",
+            [
+              "and",
+              "Badge",
+              "Trained"
+            ],
+            [
+              "not",
+              "Suspended"
+            ]
+          ],
+          "Morning"
+        ],
+        [
+          "not",
+          "Escort"
+        ]
+      ],
+      "fields": [
+        "Badge",
+        "Trained",
+        "Suspended",
+        "Morning",
+        "Escort"
+      ],
+      "references": 3,
+      "marginal": 3,
+      "steps": [
+        "IsDayPass & !Escort",
+        "IsCleared & Morning & !Escort",
+        "Badge & Trained & !Suspended & Morning & !Escort"
+      ]
+    }
+  ],
+  "meaning": {
+    "inputs": [
+      "Badge",
+      "Escort",
+      "Morning",
+      "Suspended",
+      "Trained"
+    ],
+    "worlds": 32,
+    "classes": [
+      {
+        "name": "IsCleared",
+        "members": [
+          "IsCleared"
+        ],
+        "kind": "ordinary",
+        "trueCount": 4
+      },
+      {
+        "name": "IsDayPass",
+        "members": [
+          "IsDayPass"
+        ],
+        "kind": "ordinary",
+        "trueCount": 2
+      },
+      {
+        "name": "IsGuided",
+        "members": [
+          "IsGuided"
+        ],
+        "kind": "ordinary",
+        "trueCount": 1
+      },
+      {
+        "name": "IsSolo",
+        "members": [
+          "IsSolo"
+        ],
+        "kind": "ordinary",
+        "trueCount": 1
+      }
+    ],
+    "edges": [
+      {
+        "child": "IsDayPass",
+        "parent": "IsCleared"
+      },
+      {
+        "child": "IsGuided",
+        "parent": "IsDayPass"
+      },
+      {
+        "child": "IsSolo",
+        "parent": "IsDayPass"
+      }
+    ],
+    "pairs": [
+      {
+        "a": "IsCleared",
+        "b": "IsDayPass",
+        "relation": "broader",
+        "witnessAB": {
+          "Badge": true,
+          "Escort": false,
+          "Morning": false,
+          "Suspended": false,
+          "Trained": true
+        },
+        "witnessBA": null,
+        "both": {
+          "Badge": true,
+          "Escort": false,
+          "Morning": true,
+          "Suspended": false,
+          "Trained": true
+        },
+        "neither": {
+          "Badge": false,
+          "Escort": false,
+          "Morning": false,
+          "Suspended": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 2,
+          "onlyB": 0,
+          "both": 2,
+          "neither": 28
+        }
+      },
+      {
+        "a": "IsCleared",
+        "b": "IsGuided",
+        "relation": "broader",
+        "witnessAB": {
+          "Badge": true,
+          "Escort": false,
+          "Morning": false,
+          "Suspended": false,
+          "Trained": true
+        },
+        "witnessBA": null,
+        "both": {
+          "Badge": true,
+          "Escort": true,
+          "Morning": true,
+          "Suspended": false,
+          "Trained": true
+        },
+        "neither": {
+          "Badge": false,
+          "Escort": false,
+          "Morning": false,
+          "Suspended": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 3,
+          "onlyB": 0,
+          "both": 1,
+          "neither": 28
+        }
+      },
+      {
+        "a": "IsCleared",
+        "b": "IsSolo",
+        "relation": "broader",
+        "witnessAB": {
+          "Badge": true,
+          "Escort": false,
+          "Morning": false,
+          "Suspended": false,
+          "Trained": true
+        },
+        "witnessBA": null,
+        "both": {
+          "Badge": true,
+          "Escort": false,
+          "Morning": true,
+          "Suspended": false,
+          "Trained": true
+        },
+        "neither": {
+          "Badge": false,
+          "Escort": false,
+          "Morning": false,
+          "Suspended": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 3,
+          "onlyB": 0,
+          "both": 1,
+          "neither": 28
+        }
+      },
+      {
+        "a": "IsDayPass",
+        "b": "IsGuided",
+        "relation": "broader",
+        "witnessAB": {
+          "Badge": true,
+          "Escort": false,
+          "Morning": true,
+          "Suspended": false,
+          "Trained": true
+        },
+        "witnessBA": null,
+        "both": {
+          "Badge": true,
+          "Escort": true,
+          "Morning": true,
+          "Suspended": false,
+          "Trained": true
+        },
+        "neither": {
+          "Badge": false,
+          "Escort": false,
+          "Morning": false,
+          "Suspended": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 1,
+          "onlyB": 0,
+          "both": 1,
+          "neither": 30
+        }
+      },
+      {
+        "a": "IsDayPass",
+        "b": "IsSolo",
+        "relation": "broader",
+        "witnessAB": {
+          "Badge": true,
+          "Escort": true,
+          "Morning": true,
+          "Suspended": false,
+          "Trained": true
+        },
+        "witnessBA": null,
+        "both": {
+          "Badge": true,
+          "Escort": false,
+          "Morning": true,
+          "Suspended": false,
+          "Trained": true
+        },
+        "neither": {
+          "Badge": false,
+          "Escort": false,
+          "Morning": false,
+          "Suspended": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 1,
+          "onlyB": 0,
+          "both": 1,
+          "neither": 30
+        }
+      },
+      {
+        "a": "IsGuided",
+        "b": "IsSolo",
+        "relation": "disjoint",
+        "witnessAB": {
+          "Badge": true,
+          "Escort": true,
+          "Morning": true,
+          "Suspended": false,
+          "Trained": true
+        },
+        "witnessBA": {
+          "Badge": true,
+          "Escort": false,
+          "Morning": true,
+          "Suspended": false,
+          "Trained": true
+        },
+        "both": null,
+        "neither": {
+          "Badge": false,
+          "Escort": false,
+          "Morning": false,
+          "Suspended": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 1,
+          "onlyB": 1,
+          "both": 0,
+          "neither": 30
+        }
+      }
+    ]
+  },
+  "quotient": {
+    "tree": [
+      [
+        "lab",
+        "Admissions"
+      ],
+      [
+        "agent",
+        "Ada"
+      ],
+      [
+        "coin",
+        "Badge",
+        "1/2"
+      ],
+      [
+        "coin",
+        "Trained",
+        "1/2"
+      ],
+      [
+        "coin",
+        "Suspended",
+        "1/4"
+      ],
+      [
+        "coin",
+        "Morning",
+        "1/2"
+      ],
+      [
+        "coin",
+        "Escort",
+        "1/2"
+      ],
+      [
+        "coin",
+        "Briefed",
+        "1/2"
+      ],
+      [
+        "cause",
+        "Gate",
+        [
+          "and",
+          "IsGuided",
+          "Briefed"
+        ]
+      ],
+      [
+        "cause",
+        "Desk",
+        [
+          "and",
+          "IsGuided",
+          [
+            "not",
+            "Briefed"
+          ]
+        ]
+      ],
+      [
+        "cause",
+        "Door",
+        [
+          "and",
+          "IsSolo",
+          "Briefed"
+        ]
+      ],
+      [
+        "cause",
+        "Hall",
+        [
+          "and",
+          "IsSolo",
+          [
+            "not",
+            "Briefed"
+          ]
+        ]
+      ],
+      [
+        "ask",
+        "Qualified",
+        [
+          "and",
+          "Badge",
+          "Trained"
+        ]
+      ],
+      [
+        "ask",
+        "Cleared",
+        "IsCleared"
+      ],
+      [
+        "ask",
+        "DayPass",
+        "IsDayPass"
+      ],
+      [
+        "ask",
+        "Guided",
+        "IsGuided"
+      ],
+      [
+        "ask",
+        "Solo",
+        "IsSolo"
+      ],
+      [
+        "ask",
+        "Exit",
+        [
+          "or",
+          "Gate",
+          "Door"
+        ]
+      ],
+      [
+        "validate",
+        "Admissions"
+      ],
+      [
+        "invariant",
+        "NeedsTraining",
+        [
+          "implies",
+          "Gate",
+          "Trained"
+        ]
+      ],
+      [
+        "invariant",
+        "Guarded",
+        [
+          "implies",
+          "Desk",
+          "Escort"
+        ]
+      ],
+      [
+        "possible",
+        "Alone",
+        [
+          "and",
+          "Door",
+          [
+            "not",
+            "Escort"
+          ]
+        ]
+      ],
+      [
+        "expect",
+        "DayRate",
+        [
+          "eq",
+          "DayPass",
+          "3/32"
+        ]
+      ],
+      [
+        "expect",
+        "GuidedRate",
+        [
+          "eq",
+          "Guided",
+          "3/64"
+        ]
+      ],
+      [
+        "expect",
+        "ExitRate",
+        [
+          "eq",
+          "Exit",
+          "3/64"
+        ]
+      ],
+      [
+        "justify",
+        "Basis",
+        "Guided"
+      ]
+    ],
+    "defs": [
+      {
+        "name": "IsCleared",
+        "body": [
+          "and",
+          [
+            "and",
+            "Badge",
+            "Trained"
+          ],
+          [
+            "not",
+            "Suspended"
+          ]
+        ]
+      },
+      {
+        "name": "IsDayPass",
+        "body": [
+          "and",
+          "IsCleared",
+          "Morning"
+        ]
+      },
+      {
+        "name": "IsGuided",
+        "body": [
+          "and",
+          "IsDayPass",
+          "Escort"
+        ]
+      },
+      {
+        "name": "IsSolo",
+        "body": [
+          "and",
+          "IsDayPass",
+          [
+            "not",
+            "Escort"
+          ]
+        ]
+      }
+    ],
+    "removed": [],
+    "patches": []
+  },
+  "proof": {
+    "grammar": true,
+    "geometry": true,
+    "symbols": true,
+    "expansion": true,
+    "report": true,
+    "ledger": true,
+    "comparisons": 128
+  },
+  "checks": {
+    "format": "Pari validation 0.9",
+    "name": "Admissions",
+    "title": "Admissions",
+    "mode": "lab",
+    "domain": "all",
+    "ok": true,
+    "status": "pass",
+    "text": "lab Admissions\nagent Ada\ncoin Badge 1/2\ncoin Trained 1/2\ncoin Suspended 1/4\ncoin Morning 1/2\ncoin Escort 1/2\ncoin Briefed 1/2\ncause Gate Badge & Trained & !Suspended & Morning & Escort & Briefed\ncause Desk Badge & Trained & !Suspended & Morning & Escort & !Briefed\ncause Door Badge & Trained & !Suspended & Morning & !Escort & Briefed\ncause Hall Badge & Trained & !Suspended & Morning & !Escort & !Briefed\nask Qualified Badge & Trained\nask Cleared Badge & Trained & !Suspended\nask DayPass Badge & Trained & !Suspended & Morning\nask Guided Badge & Trained & !Suspended & Morning & Escort\nask Solo Badge & Trained & !Suspended & Morning & !Escort\nask Exit Gate | Door\n\nvalidate Admissions\ninvariant NeedsTraining Gate -> Trained\ninvariant Guarded Desk -> Escort\npossible Alone Door & !Escort\nexpect DayRate DayPass eq 3/32\nexpect GuidedRate Guided eq 3/64\nexpect ExitRate Exit eq 3/64\njustify Basis Guided",
+    "runs": [
+      {
+        "agent": "Ada",
+        "status": "pass",
+        "verified": true,
+        "admissible": 64,
+        "retained": 64,
+        "mean": {},
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "NeedsTraining",
+            "op": "invariant",
+            "statement": "invariant NeedsTraining Gate -> Trained",
+            "status": "pass",
+            "message": "All 64 cases agree.",
+            "witness": null,
+            "tests": 64
+          },
+          {
+            "id": "Guarded",
+            "op": "invariant",
+            "statement": "invariant Guarded Desk -> Escort",
+            "status": "pass",
+            "message": "All 64 cases agree.",
+            "witness": null,
+            "tests": 64
+          },
+          {
+            "id": "Alone",
+            "op": "possible",
+            "statement": "possible Alone Door & !Escort",
+            "status": "pass",
+            "message": "1 satisfying cases. First witness C54.",
+            "witness": {
+              "id": "C54",
+              "values": {
+                "Badge": true,
+                "Trained": true,
+                "Suspended": false,
+                "Morning": true,
+                "Escort": false,
+                "Briefed": true,
+                "Gate": false,
+                "Desk": false,
+                "Door": true,
+                "Hall": false
+              },
+              "ranges": {},
+              "mass": "3/128",
+              "actual": true,
+              "comparison": null
+            },
+            "tests": 64
+          },
+          {
+            "id": "DayRate",
+            "op": "expect",
+            "statement": "expect DayRate DayPass eq 3/32",
+            "status": "pass",
+            "message": "DayPass = 3/32.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "GuidedRate",
+            "op": "expect",
+            "statement": "expect GuidedRate Guided eq 3/64",
+            "status": "pass",
+            "message": "Guided = 3/64.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "ExitRate",
+            "op": "expect",
+            "statement": "expect ExitRate Exit eq 3/64",
+            "status": "pass",
+            "message": "Exit = 3/64.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Basis",
+            "op": "justify",
+            "statement": "justify Basis Guided",
+            "status": "pass",
+            "message": "Guided uses 2 of 64 cases. Matched mass 3/64 divided by eligible mass 1 gives 3/64.",
+            "witness": null,
+            "tests": 64
+          }
+        ],
+        "queries": [
+          {
+            "id": "Qualified",
+            "formula": "Badge & Trained",
+            "condition": null,
+            "p": "1/4",
+            "count": 64,
+            "yes": 16,
+            "numerator": "1/4",
+            "denominator": "1",
+            "examples": [
+              "C49",
+              "C50",
+              "C51"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Cleared",
+            "formula": "Badge & Trained & !Suspended",
+            "condition": null,
+            "p": "3/16",
+            "count": 64,
+            "yes": 8,
+            "numerator": "3/16",
+            "denominator": "1",
+            "examples": [
+              "C49",
+              "C50",
+              "C51"
+            ],
+            "verified": true
+          },
+          {
+            "id": "DayPass",
+            "formula": "Badge & Trained & !Suspended & Morning",
+            "condition": null,
+            "p": "3/32",
+            "count": 64,
+            "yes": 4,
+            "numerator": "3/32",
+            "denominator": "1",
+            "examples": [
+              "C53",
+              "C54",
+              "C55"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Guided",
+            "formula": "Badge & Trained & !Suspended & Morning & Escort",
+            "condition": null,
+            "p": "3/64",
+            "count": 64,
+            "yes": 2,
+            "numerator": "3/64",
+            "denominator": "1",
+            "examples": [
+              "C55",
+              "C56"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Solo",
+            "formula": "Badge & Trained & !Suspended & Morning & !Escort",
+            "condition": null,
+            "p": "3/64",
+            "count": 64,
+            "yes": 2,
+            "numerator": "3/64",
+            "denominator": "1",
+            "examples": [
+              "C53",
+              "C54"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Exit",
+            "formula": "Gate | Door",
+            "condition": null,
+            "p": "3/64",
+            "count": 64,
+            "yes": 2,
+            "numerator": "3/64",
+            "denominator": "1",
+            "examples": [
+              "C54",
+              "C56"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      }
+    ],
+    "exchange": {
+      "ledger": [],
+      "deliveries": []
+    }
+  },
+  "forecastVocabulary": [
+    {
+      "name": "IsQualified",
+      "body": [
+        "and",
+        "Badge",
+        "Trained"
+      ]
+    },
+    {
+      "name": "IsCleared",
+      "body": [
+        "and",
+        [
+          "and",
+          "Badge",
+          "Trained"
+        ],
+        [
+          "not",
+          "Suspended"
+        ]
+      ]
+    },
+    {
+      "name": "IsDayPass",
+      "body": [
+        "and",
+        [
+          "and",
+          [
+            "and",
+            "Badge",
+            "Trained"
+          ],
+          [
+            "not",
+            "Suspended"
+          ]
+        ],
+        "Morning"
+      ]
+    },
+    {
+      "name": "IsGuided",
+      "body": [
+        "and",
+        [
+          "and",
+          [
+            "and",
+            [
+              "and",
+              "Badge",
+              "Trained"
+            ],
+            [
+              "not",
+              "Suspended"
+            ]
+          ],
+          "Morning"
+        ],
+        "Escort"
+      ]
+    },
+    {
+      "name": "IsSolo",
+      "body": [
+        "and",
+        [
+          "and",
+          [
+            "and",
+            [
+              "and",
+              "Badge",
+              "Trained"
+            ],
+            [
+              "not",
+              "Suspended"
+            ]
+          ],
+          "Morning"
+        ],
+        [
+          "not",
+          "Escort"
+        ]
+      ]
+    }
+  ],
+  "evidence": {
+    "features": [
+      "Badge",
+      "Trained",
+      "Suspended",
+      "Morning",
+      "Escort",
+      "Briefed"
+    ],
+    "rows": 256,
+    "policy": {
+      "weights": [
+        64,
+        16,
+        4,
+        1
+      ],
+      "minRows": 8,
+      "minEach": 2,
+      "margin": 0.05
+    },
+    "generations": [
+      {
+        "generation": 1,
+        "n": 32,
+        "errors": 8,
+        "baselineErrors": 8,
+        "gain": 0,
+        "accuracy": 0.75,
+        "baselineAccuracy": 0.75,
+        "before": null,
+        "after": "IsCleared",
+        "forecastVersion": null,
+        "version": 1,
+        "action": "adopt",
+        "reason": "IsCleared beats the best constant by 25.00 percentage points.",
+        "baseline": 0,
+        "nextBaseline": 0,
+        "positives": 8,
+        "repeat": 0,
+        "effectiveRows": 32,
+        "constantLoss": 0.25,
+        "scores": [
+          {
+            "name": "IsQualified",
+            "errors": 8,
+            "loss": 0.25,
+            "margin": 0,
+            "support": 16,
+            "yes": 16,
+            "no": 16,
+            "enough": true,
+            "viable": false,
+            "eligible": false
+          },
+          {
+            "name": "IsCleared",
+            "errors": 0,
+            "loss": 0,
+            "margin": 0.25,
+            "support": 8,
+            "yes": 8,
+            "no": 24,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          },
+          {
+            "name": "IsDayPass",
+            "errors": 4,
+            "loss": 0.125,
+            "margin": 0.125,
+            "support": 4,
+            "yes": 4,
+            "no": 28,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          },
+          {
+            "name": "IsGuided",
+            "errors": 6,
+            "loss": 0.1875,
+            "margin": 0.0625,
+            "support": 2,
+            "yes": 2,
+            "no": 30,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          },
+          {
+            "name": "IsSolo",
+            "errors": 6,
+            "loss": 0.1875,
+            "margin": 0.0625,
+            "support": 2,
+            "yes": 2,
+            "no": 30,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          }
+        ]
+      },
+      {
+        "generation": 2,
+        "n": 32,
+        "errors": 0,
+        "baselineErrors": 8,
+        "gain": 8,
+        "accuracy": 1,
+        "baselineAccuracy": 0.75,
+        "before": "IsCleared",
+        "after": "IsCleared",
+        "forecastVersion": 1,
+        "version": 1,
+        "action": "retain",
+        "reason": "The current condition still beats the best constant. No supported alternative improves on it by five percentage points.",
+        "baseline": 0,
+        "nextBaseline": 0,
+        "positives": 8,
+        "repeat": 32,
+        "effectiveRows": 40,
+        "constantLoss": 0.25,
+        "scores": [
+          {
+            "name": "IsQualified",
+            "errors": 8,
+            "loss": 0.25,
+            "margin": 0,
+            "support": 20,
+            "yes": 20,
+            "no": 20,
+            "enough": true,
+            "viable": false,
+            "eligible": false
+          },
+          {
+            "name": "IsCleared",
+            "errors": 0,
+            "loss": 0,
+            "margin": 0.25,
+            "support": 10,
+            "yes": 10,
+            "no": 30,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          },
+          {
+            "name": "IsDayPass",
+            "errors": 4,
+            "loss": 0.125,
+            "margin": 0.125,
+            "support": 5,
+            "yes": 5,
+            "no": 35,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          },
+          {
+            "name": "IsGuided",
+            "errors": 6,
+            "loss": 0.1875,
+            "margin": 0.0625,
+            "support": 2.5,
+            "yes": 2.5,
+            "no": 37.5,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          },
+          {
+            "name": "IsSolo",
+            "errors": 6,
+            "loss": 0.1875,
+            "margin": 0.0625,
+            "support": 2.5,
+            "yes": 2.5,
+            "no": 37.5,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          }
+        ]
+      },
+      {
+        "generation": 3,
+        "n": 32,
+        "errors": 4,
+        "baselineErrors": 4,
+        "gain": 0,
+        "accuracy": 0.875,
+        "baselineAccuracy": 0.875,
+        "before": "IsCleared",
+        "after": "IsDayPass",
+        "forecastVersion": 1,
+        "version": 2,
+        "action": "revise",
+        "reason": "IsDayPass reduces weighted error by 6.55 percentage points against IsCleared.",
+        "baseline": 0,
+        "nextBaseline": 0,
+        "positives": 4,
+        "repeat": 32,
+        "effectiveRows": 42,
+        "constantLoss": 0.15476190476190477,
+        "scores": [
+          {
+            "name": "IsQualified",
+            "errors": 12,
+            "loss": 0.34523809523809523,
+            "margin": -0.19047619047619047,
+            "support": 21,
+            "yes": 21,
+            "no": 21,
+            "enough": true,
+            "viable": false,
+            "eligible": false
+          },
+          {
+            "name": "IsCleared",
+            "errors": 4,
+            "loss": 0.09523809523809523,
+            "margin": 0.05952380952380952,
+            "support": 10.5,
+            "yes": 10.5,
+            "no": 31.5,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          },
+          {
+            "name": "IsDayPass",
+            "errors": 0,
+            "loss": 0.02976190476190476,
+            "margin": 0.125,
+            "support": 5.25,
+            "yes": 5.25,
+            "no": 36.75,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          },
+          {
+            "name": "IsGuided",
+            "errors": 2,
+            "loss": 0.09226190476190477,
+            "margin": 0.0625,
+            "support": 2.625,
+            "yes": 2.625,
+            "no": 39.375,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          },
+          {
+            "name": "IsSolo",
+            "errors": 2,
+            "loss": 0.09226190476190477,
+            "margin": 0.0625,
+            "support": 2.625,
+            "yes": 2.625,
+            "no": 39.375,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          }
+        ]
+      },
+      {
+        "generation": 4,
+        "n": 32,
+        "errors": 0,
+        "baselineErrors": 4,
+        "gain": 4,
+        "accuracy": 1,
+        "baselineAccuracy": 0.875,
+        "before": "IsDayPass",
+        "after": "IsDayPass",
+        "forecastVersion": 2,
+        "version": 2,
+        "action": "retain",
+        "reason": "The current condition still beats the best constant. No supported alternative improves on it by five percentage points.",
+        "baseline": 0,
+        "nextBaseline": 0,
+        "positives": 4,
+        "repeat": 32,
+        "effectiveRows": 42.5,
+        "constantLoss": 0.1323529411764706,
+        "scores": [
+          {
+            "name": "IsQualified",
+            "errors": 12,
+            "loss": 0.36764705882352944,
+            "margin": -0.23529411764705882,
+            "support": 21.25,
+            "yes": 21.25,
+            "no": 21.25,
+            "enough": true,
+            "viable": false,
+            "eligible": false
+          },
+          {
+            "name": "IsCleared",
+            "errors": 4,
+            "loss": 0.11764705882352941,
+            "margin": 0.014705882352941176,
+            "support": 10.625,
+            "yes": 10.625,
+            "no": 31.875,
+            "enough": true,
+            "viable": true,
+            "eligible": false
+          },
+          {
+            "name": "IsDayPass",
+            "errors": 0,
+            "loss": 0.007352941176470588,
+            "margin": 0.125,
+            "support": 5.3125,
+            "yes": 5.3125,
+            "no": 37.1875,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          },
+          {
+            "name": "IsGuided",
+            "errors": 2,
+            "loss": 0.06985294117647059,
+            "margin": 0.0625,
+            "support": 2.65625,
+            "yes": 2.65625,
+            "no": 39.84375,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          },
+          {
+            "name": "IsSolo",
+            "errors": 2,
+            "loss": 0.06985294117647059,
+            "margin": 0.0625,
+            "support": 2.65625,
+            "yes": 2.65625,
+            "no": 39.84375,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          }
+        ]
+      },
+      {
+        "generation": 5,
+        "n": 32,
+        "errors": 4,
+        "baselineErrors": 0,
+        "gain": -4,
+        "accuracy": 0.875,
+        "baselineAccuracy": 1,
+        "before": "IsDayPass",
+        "after": null,
+        "forecastVersion": 2,
+        "version": null,
+        "action": "retire",
+        "reason": "The current condition no longer beats the best constant.",
+        "baseline": 0,
+        "nextBaseline": 0,
+        "positives": 0,
+        "repeat": 32,
+        "effectiveRows": 42.5,
+        "constantLoss": 0.03235294117647059,
+        "scores": [
+          {
+            "name": "IsQualified",
+            "errors": 16,
+            "loss": 0.4676470588235294,
+            "margin": -0.43529411764705883,
+            "support": 21.25,
+            "yes": 21.25,
+            "no": 21.25,
+            "enough": true,
+            "viable": false,
+            "eligible": false
+          },
+          {
+            "name": "IsCleared",
+            "errors": 8,
+            "loss": 0.21764705882352942,
+            "margin": -0.18529411764705883,
+            "support": 10.625,
+            "yes": 10.625,
+            "no": 31.875,
+            "enough": true,
+            "viable": false,
+            "eligible": false
+          },
+          {
+            "name": "IsDayPass",
+            "errors": 4,
+            "loss": 0.09558823529411764,
+            "margin": -0.06323529411764706,
+            "support": 5.3125,
+            "yes": 5.3125,
+            "no": 37.1875,
+            "enough": true,
+            "viable": false,
+            "eligible": false
+          },
+          {
+            "name": "IsGuided",
+            "errors": 2,
+            "loss": 0.06397058823529411,
+            "margin": -0.03161764705882353,
+            "support": 2.65625,
+            "yes": 2.65625,
+            "no": 39.84375,
+            "enough": true,
+            "viable": false,
+            "eligible": false
+          },
+          {
+            "name": "IsSolo",
+            "errors": 2,
+            "loss": 0.06397058823529411,
+            "margin": -0.03161764705882353,
+            "support": 2.65625,
+            "yes": 2.65625,
+            "no": 39.84375,
+            "enough": true,
+            "viable": false,
+            "eligible": false
+          }
+        ]
+      },
+      {
+        "generation": 6,
+        "n": 32,
+        "errors": 0,
+        "baselineErrors": 0,
+        "gain": 0,
+        "accuracy": 1,
+        "baselineAccuracy": 1,
+        "before": null,
+        "after": null,
+        "forecastVersion": null,
+        "version": null,
+        "action": "wait",
+        "reason": "No supported condition beats the best constant by five percentage points.",
+        "baseline": 0,
+        "nextBaseline": 0,
+        "positives": 0,
+        "repeat": 32,
+        "effectiveRows": 42.5,
+        "constantLoss": 0.007352941176470588,
+        "scores": [
+          {
+            "name": "IsQualified",
+            "errors": 16,
+            "loss": 0.49264705882352944,
+            "margin": -0.4852941176470588,
+            "support": 21.25,
+            "yes": 21.25,
+            "no": 21.25,
+            "enough": true,
+            "viable": false,
+            "eligible": false
+          },
+          {
+            "name": "IsCleared",
+            "errors": 8,
+            "loss": 0.2426470588235294,
+            "margin": -0.23529411764705882,
+            "support": 10.625,
+            "yes": 10.625,
+            "no": 31.875,
+            "enough": true,
+            "viable": false,
+            "eligible": false
+          },
+          {
+            "name": "IsDayPass",
+            "errors": 4,
+            "loss": 0.11764705882352941,
+            "margin": -0.11029411764705882,
+            "support": 5.3125,
+            "yes": 5.3125,
+            "no": 37.1875,
+            "enough": true,
+            "viable": false,
+            "eligible": false
+          },
+          {
+            "name": "IsGuided",
+            "errors": 2,
+            "loss": 0.0625,
+            "margin": -0.05514705882352941,
+            "support": 2.65625,
+            "yes": 2.65625,
+            "no": 39.84375,
+            "enough": true,
+            "viable": false,
+            "eligible": false
+          },
+          {
+            "name": "IsSolo",
+            "errors": 2,
+            "loss": 0.0625,
+            "margin": -0.05514705882352941,
+            "support": 2.65625,
+            "yes": 2.65625,
+            "no": 39.84375,
+            "enough": true,
+            "viable": false,
+            "eligible": false
+          }
+        ]
+      },
+      {
+        "generation": 7,
+        "n": 32,
+        "errors": 8,
+        "baselineErrors": 8,
+        "gain": 0,
+        "accuracy": 0.75,
+        "baselineAccuracy": 0.75,
+        "before": null,
+        "after": "IsCleared",
+        "forecastVersion": null,
+        "version": 3,
+        "action": "reinstate",
+        "reason": "IsCleared beats the best constant by 12.94 percentage points.",
+        "baseline": 0,
+        "nextBaseline": 0,
+        "positives": 8,
+        "repeat": 32,
+        "effectiveRows": 42.5,
+        "constantLoss": 0.18970588235294117,
+        "scores": [
+          {
+            "name": "IsQualified",
+            "errors": 8,
+            "loss": 0.31029411764705883,
+            "margin": -0.12058823529411765,
+            "support": 21.25,
+            "yes": 21.25,
+            "no": 21.25,
+            "enough": true,
+            "viable": false,
+            "eligible": false
+          },
+          {
+            "name": "IsCleared",
+            "errors": 0,
+            "loss": 0.060294117647058824,
+            "margin": 0.12941176470588237,
+            "support": 10.625,
+            "yes": 10.625,
+            "no": 31.875,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          },
+          {
+            "name": "IsDayPass",
+            "errors": 4,
+            "loss": 0.12352941176470589,
+            "margin": 0.0661764705882353,
+            "support": 5.3125,
+            "yes": 5.3125,
+            "no": 37.1875,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          },
+          {
+            "name": "IsGuided",
+            "errors": 6,
+            "loss": 0.15661764705882353,
+            "margin": 0.03308823529411765,
+            "support": 2.65625,
+            "yes": 2.65625,
+            "no": 39.84375,
+            "enough": true,
+            "viable": true,
+            "eligible": false
+          },
+          {
+            "name": "IsSolo",
+            "errors": 6,
+            "loss": 0.15661764705882353,
+            "margin": 0.03308823529411765,
+            "support": 2.65625,
+            "yes": 2.65625,
+            "no": 39.84375,
+            "enough": true,
+            "viable": true,
+            "eligible": false
+          }
+        ]
+      },
+      {
+        "generation": 8,
+        "n": 32,
+        "errors": 0,
+        "baselineErrors": 8,
+        "gain": 8,
+        "accuracy": 1,
+        "baselineAccuracy": 0.75,
+        "before": "IsCleared",
+        "after": "IsCleared",
+        "forecastVersion": 3,
+        "version": 3,
+        "action": "retain",
+        "reason": "The current condition still beats the best constant. No supported alternative improves on it by five percentage points.",
+        "baseline": 0,
+        "nextBaseline": 0,
+        "positives": 8,
+        "repeat": 32,
+        "effectiveRows": 42.5,
+        "constantLoss": 0.23529411764705882,
+        "scores": [
+          {
+            "name": "IsQualified",
+            "errors": 8,
+            "loss": 0.2647058823529412,
+            "margin": -0.029411764705882353,
+            "support": 21.25,
+            "yes": 21.25,
+            "no": 21.25,
+            "enough": true,
+            "viable": false,
+            "eligible": false
+          },
+          {
+            "name": "IsCleared",
+            "errors": 0,
+            "loss": 0.014705882352941176,
+            "margin": 0.22058823529411764,
+            "support": 10.625,
+            "yes": 10.625,
+            "no": 31.875,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          },
+          {
+            "name": "IsDayPass",
+            "errors": 4,
+            "loss": 0.125,
+            "margin": 0.11029411764705882,
+            "support": 5.3125,
+            "yes": 5.3125,
+            "no": 37.1875,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          },
+          {
+            "name": "IsGuided",
+            "errors": 6,
+            "loss": 0.1801470588235294,
+            "margin": 0.05514705882352941,
+            "support": 2.65625,
+            "yes": 2.65625,
+            "no": 39.84375,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          },
+          {
+            "name": "IsSolo",
+            "errors": 6,
+            "loss": 0.1801470588235294,
+            "margin": 0.05514705882352941,
+            "support": 2.65625,
+            "yes": 2.65625,
+            "no": 39.84375,
+            "enough": true,
+            "viable": true,
+            "eligible": true
+          }
+        ]
+      }
+    ],
+    "versions": [
+      {
+        "version": 1,
+        "name": "IsCleared",
+        "body": [
+          "and",
+          [
+            "and",
+            "Badge",
+            "Trained"
+          ],
+          [
+            "not",
+            "Suspended"
+          ]
+        ],
+        "formula": "Badge & Trained & !Suspended",
+        "from": 1,
+        "action": "adopt",
+        "reason": "IsCleared beats the best constant by 25.00 percentage points.",
+        "predecessor": null,
+        "until": 3,
+        "endReason": "IsDayPass reduces weighted error by 6.55 percentage points against IsCleared."
+      },
+      {
+        "version": 2,
+        "name": "IsDayPass",
+        "body": [
+          "and",
+          [
+            "and",
+            [
+              "and",
+              "Badge",
+              "Trained"
+            ],
+            [
+              "not",
+              "Suspended"
+            ]
+          ],
+          "Morning"
+        ],
+        "formula": "Badge & Trained & !Suspended & Morning",
+        "from": 3,
+        "action": "revise",
+        "reason": "IsDayPass reduces weighted error by 6.55 percentage points against IsCleared.",
+        "predecessor": 1,
+        "until": 5,
+        "endReason": "The current condition no longer beats the best constant."
+      },
+      {
+        "version": 3,
+        "name": "IsCleared",
+        "body": [
+          "and",
+          [
+            "and",
+            "Badge",
+            "Trained"
+          ],
+          [
+            "not",
+            "Suspended"
+          ]
+        ],
+        "formula": "Badge & Trained & !Suspended",
+        "from": 7,
+        "action": "reinstate",
+        "reason": "IsCleared beats the best constant by 12.94 percentage points.",
+        "predecessor": null,
+        "until": null,
+        "endReason": null
+      }
+    ],
+    "states": [
+      {
+        "name": "IsQualified",
+        "latest": null,
+        "state": "candidate"
+      },
+      {
+        "name": "IsCleared",
+        "latest": 3,
+        "state": "active"
+      },
+      {
+        "name": "IsDayPass",
+        "latest": 2,
+        "state": "retired"
+      },
+      {
+        "name": "IsGuided",
+        "latest": null,
+        "state": "candidate"
+      },
+      {
+        "name": "IsSolo",
+        "latest": null,
+        "state": "candidate"
+      }
+    ],
+    "active": "IsCleared",
+    "skipped": [],
+    "totals": {
+      "n": 256,
+      "errors": 24,
+      "baselineErrors": 40,
+      "gain": 16,
+      "accuracy": 0.90625,
+      "baselineAccuracy": 0.84375
+    },
+    "warnings": [
+      "224 rows repeat input patterns from a previous generation."
+    ],
+    "repeated": 224,
+    "verified": true
+  },
+  "versions": [
+    {
+      "version": 1,
+      "name": "ForecastV1",
+      "body": [
+        "and",
+        [
+          "and",
+          "Badge",
+          "Trained"
+        ],
+        [
+          "not",
+          "Suspended"
+        ]
+      ],
+      "formula": "Badge & Trained & !Suspended",
+      "from": 1,
+      "action": "adopt",
+      "reason": "IsCleared beats the best constant by 25.00 percentage points.",
+      "predecessor": null,
+      "until": 3,
+      "endReason": "IsDayPass reduces weighted error by 6.55 percentage points against IsCleared.",
+      "definition": "concept ForecastV1 = IsCleared",
+      "defs": [
+        {
+          "name": "IsQualified",
+          "body": [
+            "and",
+            "Badge",
+            "Trained"
+          ]
+        },
+        {
+          "name": "IsCleared",
+          "body": [
+            "and",
+            "IsQualified",
+            [
+              "not",
+              "Suspended"
+            ]
+          ]
+        },
+        {
+          "name": "ForecastV1",
+          "body": "IsCleared"
+        }
+      ],
+      "binding": "IsCleared"
+    },
+    {
+      "version": 2,
+      "name": "ForecastV2",
+      "body": [
+        "and",
+        [
+          "and",
+          [
+            "and",
+            "Badge",
+            "Trained"
+          ],
+          [
+            "not",
+            "Suspended"
+          ]
+        ],
+        "Morning"
+      ],
+      "formula": "Badge & Trained & !Suspended & Morning",
+      "from": 3,
+      "action": "revise",
+      "reason": "IsDayPass reduces weighted error by 6.55 percentage points against IsCleared.",
+      "predecessor": 1,
+      "until": 5,
+      "endReason": "The current condition no longer beats the best constant.",
+      "definition": "concept ForecastV2 = IsDayPass",
+      "defs": [
+        {
+          "name": "IsQualified",
+          "body": [
+            "and",
+            "Badge",
+            "Trained"
+          ]
+        },
+        {
+          "name": "IsCleared",
+          "body": [
+            "and",
+            "IsQualified",
+            [
+              "not",
+              "Suspended"
+            ]
+          ]
+        },
+        {
+          "name": "IsDayPass",
+          "body": [
+            "and",
+            "IsCleared",
+            "Morning"
+          ]
+        },
+        {
+          "name": "ForecastV2",
+          "body": "IsDayPass"
+        }
+      ],
+      "binding": "IsDayPass"
+    },
+    {
+      "version": 3,
+      "name": "ForecastV3",
+      "body": [
+        "and",
+        [
+          "and",
+          "Badge",
+          "Trained"
+        ],
+        [
+          "not",
+          "Suspended"
+        ]
+      ],
+      "formula": "Badge & Trained & !Suspended",
+      "from": 7,
+      "action": "reinstate",
+      "reason": "IsCleared beats the best constant by 12.94 percentage points.",
+      "predecessor": null,
+      "until": null,
+      "endReason": null,
+      "definition": "concept ForecastV3 = IsCleared",
+      "defs": [
+        {
+          "name": "IsQualified",
+          "body": [
+            "and",
+            "Badge",
+            "Trained"
+          ]
+        },
+        {
+          "name": "IsCleared",
+          "body": [
+            "and",
+            "IsQualified",
+            [
+              "not",
+              "Suspended"
+            ]
+          ]
+        },
+        {
+          "name": "ForecastV3",
+          "body": "IsCleared"
+        }
+      ],
+      "binding": "IsCleared"
+    }
+  ]
+}

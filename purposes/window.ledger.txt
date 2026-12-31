@@ -1,0 +1,8 @@
+features Reserve
+target Riders floor 4
+learn L1 0 -> 0
+learn L2 1 -> 5
+learn L3 2 -> 6
+learn L4 3 -> 1
+check K1 2 -> 5
+check K2 4 -> 0

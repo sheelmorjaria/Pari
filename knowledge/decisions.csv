@@ -1,0 +1,18 @@
+example,rule,early_ties,check_loss,repeat_loss,transfer,query,answer,causal_status,spelling_changes_winner
+echo,K37,K37 K40,52,32,true,Open,1,undetermined,true
+hidden,K40,K40 K44,27,28,false,Open,withheld,undetermined,true
+independent,K05,K05 K09 K21 K25 K37 K41,25,29,true,Open,1,undetermined,true
+sparse,K16,K16,46,43,true,Open,withheld,undetermined,true
+shift,K37,K37 K40,52,244,false,Open,withheld,undetermined,true
+dispute,K37,K37 K40,52,32,true,Open,1,undetermined,true
+origin,K21,K21 K24 K37 K40,38,29,true,Open,1,undetermined,true
+switch-invariant,K37,K37 K40,52,32,true,Open,1,supported,true
+switch-challenge,K37,K37 K40,52,32,true,Open,1,supported,true
+switch-direct,K37,K37 K40,52,32,true,Open,1,supported,true
+switch-confounded,K37,K37 K40,52,32,true,Open,1,refuted,true
+switch-partial,K37,K37 K40,52,32,true,Open,1,supported,true
+switch-clash,K37,K37 K40,52,32,true,Open,1,conflict,true
+switch-revision,K37,K37 K40,52,32,true,Open,1,refuted,true
+cost-six,K39,K39,60,39,false,Open,withheld,undetermined,true
+survey,K37,K37 K40,52,32,true,Open,1,undetermined,false
+successor,K41,K41 K42 K43 K44 K45 K46 K47 K48,96,96,false,Open,withheld,undetermined,true

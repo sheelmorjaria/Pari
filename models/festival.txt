@@ -1,0 +1,30 @@
+# pack festival@0.6
+type Event capsule
+type Tool diamond
+type Person circle
+
+object Doors Event
+object Reading Event
+object Music Event
+object Close Event
+object Lin Person
+object Saw Tool
+
+relation before Event Event solid
+relation usesTool Event Tool solid
+relation mayUse Person Tool double
+relation canAssist Person Event double
+
+tell Doors before Reading
+tell Reading before Music
+tell Music before Close
+tell Reading usesTool Saw
+
+rule order: ?a before ?b & ?b before ?c -> ?a before ?c
+rule reverse: ?a before ?b -> ! ?b before ?a
+rule staffEvent: ?p mayUse ?t & ?e usesTool ?t -> ?p canAssist ?e
+action releaseTool: ?e usesTool ?t -> remove ?e usesTool ?t
+
+ask Doors before Close
+ask Music before Reading
+ask Lin canAssist Reading

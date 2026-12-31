@@ -1,0 +1,7 @@
+# pack hire-register@0.6
+type Hirer diamond
+type Asset box
+object Jo Hirer
+object Camera Asset
+relation rents Hirer Asset dashed
+tell Jo rents Camera

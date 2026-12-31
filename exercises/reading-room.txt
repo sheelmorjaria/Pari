@@ -1,0 +1,12 @@
+type Reader circle
+type Member diamond extends Reader
+type Book box
+object Noor Member
+object Atlas Book
+relation requests Reader Book dashed
+relation holds Reader Book solid
+relation onLoanTo Book Reader double
+rule loan: ?r holds ?b -> ?b onLoanTo ?r
+action issue: ?r requests ?b -> remove ?r requests ?b & add ?r holds ?b
+tell Noor requests Atlas
+want Atlas onLoanTo Noor

@@ -1,0 +1,17 @@
+lab Distinctions
+agent Bea
+coin Badge 1/2
+coin Banned 1/4
+coin Trained 1/2
+ask First Badge & !Banned
+ask Second !Banned & Badge
+ask Third !(Banned | !Badge)
+ask A !Banned & Badge & Trained
+ask B Trained & (Badge & !Banned)
+ask Soft Badge | !Banned
+ask Rejected Badge & Banned
+
+validate Compare
+expect Same First eq 3/8
+expect Both A eq 3/16
+invariant Safe Badge & !Banned -> Badge

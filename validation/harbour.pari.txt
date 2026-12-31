@@ -1,0 +1,22 @@
+lab Harbour
+agent Noor
+agent Ivo
+prior Noor Rate 1 1
+prior Ivo Rate 2 2
+sample Dock Noor Rate 8 2
+send Noor Ivo Dock
+uniform Tide 0 10 m
+threshold High Tide ge 6
+coin Ready $Rate
+cause Open High | Ready
+cause Leave Open & Ready
+ask Departure Leave
+ask Gate Open
+ask GivenOpen Leave given Open
+decide Sail Departure ge 2/3
+
+validate HarbourRules
+invariant Safety Leave -> Open
+possible Waiting Open & !Leave
+equivalent Link Leave == (Open & Ready)
+justify Trace Departure

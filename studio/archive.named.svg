@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="606" height="1180" viewBox="0 0 606 1180">
+<rect x="12" y="12" width="151" height="48" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,30.5 29.5,25 40.5,25 46,30.5 46,47 24,47" fill="#25598c"/>
+<text x="104.5" y="36" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Archive</text>
+<rect x="12" y="72" width="107" height="48" rx="8" fill="#f4effa" stroke="#714b93" stroke-width="1.8"/>
+<polygon points="24,107 26.2,100.4 31.7,97.1 28.4,92.7 28.4,88.3 32.8,85 37.2,85 41.6,88.3 41.6,92.7 38.3,97.1 43.8,100.4 46,107" fill="#714b93"/>
+<text x="82.5" y="96" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Ada</text>
+<rect x="12" y="132" width="96" height="48" rx="8" fill="#f4effa" stroke="#714b93" stroke-width="1.8"/>
+<polygon points="24,167 26.2,160.4 31.7,157.1 28.4,152.7 28.4,148.3 32.8,145 37.2,145 41.6,148.3 41.6,152.7 38.3,157.1 43.8,160.4 46,167" fill="#714b93"/>
+<text x="77" y="156" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Bo</text>
+<rect x="12" y="192" width="177" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,205 31.7,205 35,210.5 38.3,205 46,205 46,227 38.3,227 35,219.3 31.7,227 24,227" fill="#006b59"/>
+<text x="88" y="216" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Pass</text>
+<text x="152.5" y="216" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">3/4</text>
+<rect x="12" y="252" width="188" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,265 31.7,265 35,270.5 38.3,265 46,265 46,287 38.3,287 35,279.3 31.7,287 24,287" fill="#006b59"/>
+<text x="93.5" y="276" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Staff</text>
+<text x="163.5" y="276" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/2</text>
+<rect x="12" y="312" width="338" height="64" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,333 33.9,333 46,344 33.9,355 24,355 36.1,344" fill="#006b59"/>
+<text x="93.5" y="344" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Entry</text>
+<rect x="139" y="320" width="199" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="222,333 228.6,333 233,344 237.4,333 244,333 235.2,355 230.8,355" fill="#006b59"/>
+<text x="181" y="344" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Pass</text>
+<text x="290.5" y="344" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Staff</text>
+<rect x="12" y="388" width="385" height="80" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,417 46,417 46,421.4 29.5,421.4 29.5,434.6 46,434.6 46,439 24,439 24,431.3 26.2,428 24,424.7" fill="#a04423"/>
+<text x="77" y="428" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Bo</text>
+<rect x="106" y="396" width="279" height="64" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="118,428 124.6,419.2 129,417 133.4,419.2 140,428 133.4,436.8 129,439 124.6,436.8" fill="#006b59"/>
+<text x="193" y="428" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Closed</text>
+<rect x="244" y="404" width="129" height="48" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="256,417 278,417 278,439 271.4,439 271.4,423.6 256,423.6" fill="#006b59"/>
+<text x="325.5" y="428" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Staff</text>
+<rect x="12" y="480" width="221" height="48" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,497.4 29.5,493 40.5,493 46,497.4 46,502.9 38.3,507.3 38.3,515 31.7,515 31.7,504 39.4,500.7 39.4,498.5 30.6,498.5 30.6,501.8 24,501.8" fill="#25598c"/>
+<text x="99" y="504" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Access</text>
+<text x="185.5" y="504" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Entry</text>
+<rect x="12" y="540" width="338" height="64" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,561 31.7,561 35,566.5 38.3,561 46,561 46,574.2 24,583" fill="#006b59"/>
+<text x="93.5" y="572" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Visit</text>
+<rect x="139" y="548" width="199" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="266,568.7 244,561 244,566.5 253.9,569.8 244,573.1 244,576.4 261.6,576.4 261.6,578.6 244,578.6 244,583 266,583" fill="#006b59"/>
+<text x="192" y="572" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Access</text>
+<text x="301.5" y="572" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/3</text>
+<rect x="12" y="616" width="195" height="48" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,640 28.4,635.6 32.8,641.1 41.6,629 46,633.4 32.8,651" fill="#a04423"/>
+<text x="126.5" y="640" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">AccessRules</text>
+<rect x="12" y="676" width="349" height="64" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,697 29.5,697 32.8,705.8 37.2,705.8 40.5,697 46,697 37.2,719 32.8,719" fill="#a04423"/>
+<text x="99" y="708" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Permit</text>
+<rect x="150" y="684" width="199" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="244,704.7 256.1,704.7 256.1,697 266,708 256.1,719 256.1,711.3 244,711.3" fill="#006b59"/>
+<text x="197.5" y="708" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Entry</text>
+<text x="307" y="708" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Pass</text>
+<rect x="12" y="752" width="415" height="64" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,773 29.5,773 32.8,781.8 37.2,781.8 40.5,773 46,773 37.2,795 32.8,795" fill="#a04423"/>
+<text x="126.5" y="784" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Supervision</text>
+<rect x="205" y="760" width="210" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="299,780.7 311.1,780.7 311.1,773 321,784 311.1,795 311.1,787.3 299,787.3" fill="#006b59"/>
+<text x="252.5" y="784" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Entry</text>
+<text x="367.5" y="784" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Staff</text>
+<rect x="12" y="828" width="466" height="80" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,857 46,857 46,861.4 29.5,861.4 29.5,874.6 46,874.6 46,879 24,879 24,871.3 26.2,868 24,864.7" fill="#a04423"/>
+<text x="82.5" y="868" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Ada</text>
+<rect x="117" y="836" width="349" height="64" rx="12" fill="#fffefa" stroke="#a04423" stroke-width="1.4"/>
+<polygon points="129,857 135.6,861.4 140,857 144.4,861.4 151,857 151,873.5 145.5,879 134.5,879 129,873.5" fill="#a04423"/>
+<text x="204" y="868" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Normal</text>
+<rect x="255" y="844" width="199" height="48" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="360,857 382,857 382,863.6 364.4,863.6 364.4,872.4 382,872.4 382,879 360,879" fill="#006b59"/>
+<text x="308" y="868" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Access</text>
+<text x="417.5" y="868" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">3/8</text>
+<rect x="12" y="920" width="449" height="80" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,949 46,949 46,953.4 29.5,953.4 29.5,966.6 46,966.6 46,971 24,971 24,963.3 26.2,960 24,956.7" fill="#a04423"/>
+<text x="77" y="960" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Bo</text>
+<rect x="106" y="928" width="343" height="64" rx="12" fill="#fffefa" stroke="#a04423" stroke-width="1.4"/>
+<polygon points="118,949 124.6,953.4 129,949 133.4,953.4 140,949 140,965.5 134.5,971 123.5,971 118,965.5" fill="#a04423"/>
+<text x="198.5" y="960" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Closure</text>
+<rect x="255" y="936" width="182" height="48" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="360,949 382,949 382,955.6 364.4,955.6 364.4,964.4 382,964.4 382,971 360,971" fill="#006b59"/>
+<text x="308" y="960" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Access</text>
+<text x="409" y="960" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">0</text>
+<rect x="12" y="1012" width="582" height="96" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,1049 46,1049 46,1071 24,1071 24,1066.6 40.5,1066.6 40.5,1062.2 29.5,1062.2 29.5,1057.8 40.5,1057.8 40.5,1053.4 24,1053.4" fill="#a04423"/>
+<text x="88" y="1060" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Wait</text>
+<rect x="128" y="1020" width="454" height="80" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="408,1071 416.8,1049 421.2,1049 430,1071 423.4,1071 419,1060 414.6,1071" fill="#006b59"/>
+<rect x="140" y="1028" width="257" height="64" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="234,1071 242.8,1049 247.2,1049 256,1071 249.4,1071 245,1060 240.6,1071" fill="#006b59"/>
+<text x="187.5" y="1060" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Staff</text>
+<rect x="267" y="1036" width="118" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="279,1049 301,1049 301,1071 294.4,1071 294.4,1055.6 279,1055.6" fill="#006b59"/>
+<text x="343" y="1060" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Pass</text>
+<rect x="441" y="1036" width="129" height="48" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="453,1049 475,1049 475,1071 468.4,1071 468.4,1055.6 453,1055.6" fill="#006b59"/>
+<text x="522.5" y="1060" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Entry</text>
+<rect x="12" y="1120" width="221" height="48" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,1133 30.6,1137.4 35,1133 39.4,1137.4 46,1133 46,1146.2 24,1155" fill="#a04423"/>
+<text x="93.5" y="1144" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Trace</text>
+<text x="180" y="1144" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Access</text>
+</svg>

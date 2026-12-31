@@ -1,0 +1,97 @@
+{
+  "format": "Pari validation 0.9",
+  "name": "Crossing",
+  "title": "Imported",
+  "mode": "ensemble",
+  "domain": "all",
+  "ok": true,
+  "status": "pass",
+  "text": "context Harbour\nroles Person Event Place Record\ntype Person circle\ntype Event capsule\ntype Place hexagon\ntype Record box\nobject Noor Person\nobject Ivo Person\nobject Quay Place\nobject Tower Place\nobject Log Record\nobject Radio Record\nobject Open Event\nobject Leave Event\nallow occurs\nallow if\nallow possible\nallow plan\nallow belief\nallow report\nframe Noor Quay Log 2027-01-01T08:00Z 2027-01-01T09:00Z\nhappens S1 Open\nabsent S2 Leave\nscope Tide possible\n  take Open\n  if Pass Open -> Leave\nend\nscope Route plan Noor\n  happens S5 Leave\nend\nscope Tower belief Ivo\n  frame Ivo Tower Radio 2027-01-01T08:00Z 2027-01-01T08:30Z\n  happens S3 Leave\n  scope Echo belief Noor\n    absent S4 Leave\n  end\nend\n\nensemble Crossing in Tower\nvary Open Leave\nmass 00 2\nmass 01 0\nmass 10 3\nmass 11 5\nrequire Passage Leave -> Open\nquery Departure Leave\nquery ThroughGate Leave given Open\nquery Waiting Open & !Leave\nreport Manifest 2 !Leave\nsense Ping Leave 3/4 1/4\nobserve Gate Open\n\nvalidate Imported\njustify Q1 Departure\njustify Q2 ThroughGate\njustify Q3 Waiting",
+  "runs": [
+    {
+      "agent": "Ivo",
+      "status": "pass",
+      "verified": true,
+      "admissible": 3,
+      "retained": 2,
+      "mean": {},
+      "evidenceMass": null,
+      "checks": [
+        {
+          "id": "Q1",
+          "op": "justify",
+          "statement": "justify Q1 Departure",
+          "status": "pass",
+          "message": "Departure uses 1 of 2 cases. Matched mass 5/6 divided by eligible mass 1 gives 5/6.",
+          "witness": null,
+          "tests": 2
+        },
+        {
+          "id": "Q2",
+          "op": "justify",
+          "statement": "justify Q2 ThroughGate",
+          "status": "pass",
+          "message": "ThroughGate uses 1 of 2 cases. Matched mass 5/6 divided by eligible mass 1 gives 5/6.",
+          "witness": null,
+          "tests": 2
+        },
+        {
+          "id": "Q3",
+          "op": "justify",
+          "statement": "justify Q3 Waiting",
+          "status": "pass",
+          "message": "Waiting uses 1 of 2 cases. Matched mass 1/6 divided by eligible mass 1 gives 1/6.",
+          "witness": null,
+          "tests": 2
+        }
+      ],
+      "queries": [
+        {
+          "id": "Departure",
+          "formula": "Leave",
+          "condition": null,
+          "p": "5/6",
+          "count": 2,
+          "yes": 1,
+          "numerator": "5/6",
+          "denominator": "1",
+          "examples": [
+            "11"
+          ],
+          "verified": true
+        },
+        {
+          "id": "ThroughGate",
+          "formula": "Leave",
+          "condition": "Open",
+          "p": "5/6",
+          "count": 2,
+          "yes": 1,
+          "numerator": "5/6",
+          "denominator": "1",
+          "examples": [
+            "11"
+          ],
+          "verified": true
+        },
+        {
+          "id": "Waiting",
+          "formula": "Open & !Leave",
+          "condition": null,
+          "p": "1/6",
+          "count": 2,
+          "yes": 1,
+          "numerator": "1/6",
+          "denominator": "1",
+          "examples": [
+            "10"
+          ],
+          "verified": true
+        }
+      ],
+      "decisions": [],
+      "warnings": []
+    }
+  ],
+  "exchange": null
+}

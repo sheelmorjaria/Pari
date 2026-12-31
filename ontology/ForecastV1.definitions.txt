@@ -1,0 +1,3 @@
+concept IsQualified = Badge & Trained
+concept IsCleared = IsQualified & !Suspended
+concept ForecastV1 = IsCleared

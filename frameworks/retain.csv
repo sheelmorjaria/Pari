@@ -1,0 +1,9 @@
+id,phase,source,base.Lamp,event
+S1,study,First,0,0
+S2,study,First,1,1
+S3,choose,Second,0,0
+S4,choose,Second,1,1
+S5,check,Third,0,0
+S6,check,Third,1,1
+S7,repeat,Fourth,0,0
+S8,repeat,Fourth,1,1

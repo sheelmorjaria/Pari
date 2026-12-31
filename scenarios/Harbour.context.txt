@@ -1,0 +1,31 @@
+context Harbour
+roles Person Event Place Record
+frame Noor Quay Log 2027-01-01T08:00Z 2027-01-01T09:00Z
+
+type Person circle
+type Event capsule
+type Place hexagon
+type Record box
+object Noor Person
+object Quay Place
+object Log Record
+object Signal Event
+object Open Event
+object Leave Event
+
+allow time before Event Event
+allow cause triggers Event Event
+allow intent intends Person Event
+allow link permits Event Event
+allow probability
+allow if
+allow confidence
+at Signal 2027-01-01T08:05Z
+at Open 2027-01-01T08:07Z
+
+say S1 Signal before Open
+say S2 Signal triggers Open
+chance S3 Leave 0.72 given Open
+say S4 Noor intends Leave
+if S5 Signal triggers Open -> Open permits Leave
+confidence S6 Noor S2 4

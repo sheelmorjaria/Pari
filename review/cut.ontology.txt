@@ -1,0 +1,10 @@
+concept PariProposed = Heat & Dry
+
+lab PariStudy
+agent PariObserver
+coin Heat 1/2
+coin Dry 1/2
+ask PariQuestion PariProposed
+
+validate PariReading
+expect PariCount PariQuestion eq 1/4

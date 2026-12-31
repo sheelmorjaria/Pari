@@ -1,0 +1,114 @@
+{
+  "scene": {
+    "id": "Bridges",
+    "features": [
+      {
+        "id": "EastFast",
+        "cost": 1
+      },
+      {
+        "id": "EastDry",
+        "cost": 2
+      },
+      {
+        "id": "Split",
+        "cost": 1
+      }
+    ],
+    "actions": [
+      "East",
+      "West"
+    ],
+    "outcomes": [
+      "FastDry",
+      "FastWet",
+      "SlowDry",
+      "SlowWet"
+    ],
+    "worlds": [
+      {
+        "id": "W00",
+        "weight": 1,
+        "bits": "000",
+        "results": [
+          "SlowWet",
+          "FastDry"
+        ]
+      },
+      {
+        "id": "W01",
+        "weight": 1,
+        "bits": "011",
+        "results": [
+          "SlowDry",
+          "FastWet"
+        ]
+      },
+      {
+        "id": "W10",
+        "weight": 1,
+        "bits": "101",
+        "results": [
+          "FastWet",
+          "SlowDry"
+        ]
+      },
+      {
+        "id": "W11",
+        "weight": 1,
+        "bits": "110",
+        "results": [
+          "FastDry",
+          "SlowWet"
+        ]
+      }
+    ],
+    "goals": [
+      {
+        "id": "Courier",
+        "scores": [
+          12,
+          12,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "Archivist",
+        "scores": [
+          10,
+          0,
+          10,
+          0
+        ]
+      }
+    ]
+  },
+  "origin": null,
+  "start": "Courier",
+  "depth": 1,
+  "steps": [],
+  "report": {
+    "world": "W10",
+    "literal": "EastFast",
+    "claims": [
+      {
+        "id": "EastFast",
+        "bit": 1
+      }
+    ],
+    "kind": "account",
+    "action": "East",
+    "rival": "West"
+  },
+  "seen": [
+    "W00",
+    "W11"
+  ],
+  "demos": [
+    {
+      "world": "W11",
+      "action": "East"
+    }
+  ]
+}

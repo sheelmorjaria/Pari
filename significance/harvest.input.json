@@ -1,0 +1,173 @@
+{
+  "scene": {
+    "id": "Orchard",
+    "actions": [
+      "Harvest",
+      "Wait",
+      "Cover"
+    ],
+    "features": [
+      {
+        "id": "Ripe",
+        "cost": 1
+      },
+      {
+        "id": "Rain",
+        "cost": 1
+      },
+      {
+        "id": "Wind",
+        "cost": 1
+      }
+    ],
+    "outcomes": [
+      "Premium",
+      "Sale",
+      "Spoilt",
+      "Covered",
+      "Unripe"
+    ],
+    "worlds": [
+      {
+        "id": "Plot0",
+        "weight": 3,
+        "bits": "000",
+        "results": [
+          "Unripe",
+          "Premium",
+          "Covered"
+        ]
+      },
+      {
+        "id": "Plot1",
+        "weight": 1,
+        "bits": "001",
+        "results": [
+          "Unripe",
+          "Spoilt",
+          "Unripe"
+        ]
+      },
+      {
+        "id": "Plot2",
+        "weight": 2,
+        "bits": "010",
+        "results": [
+          "Unripe",
+          "Spoilt",
+          "Covered"
+        ]
+      },
+      {
+        "id": "Plot3",
+        "weight": 2,
+        "bits": "011",
+        "results": [
+          "Unripe",
+          "Spoilt",
+          "Unripe"
+        ]
+      },
+      {
+        "id": "Plot4",
+        "weight": 4,
+        "bits": "100",
+        "results": [
+          "Sale",
+          "Premium",
+          "Covered"
+        ]
+      },
+      {
+        "id": "Plot5",
+        "weight": 1,
+        "bits": "101",
+        "results": [
+          "Sale",
+          "Spoilt",
+          "Unripe"
+        ]
+      },
+      {
+        "id": "Plot6",
+        "weight": 1,
+        "bits": "110",
+        "results": [
+          "Sale",
+          "Spoilt",
+          "Covered"
+        ]
+      },
+      {
+        "id": "Plot7",
+        "weight": 2,
+        "bits": "111",
+        "results": [
+          "Sale",
+          "Spoilt",
+          "Unripe"
+        ]
+      }
+    ],
+    "goals": [
+      {
+        "id": "Quality",
+        "scores": [
+          18,
+          9,
+          -6,
+          6,
+          0
+        ]
+      },
+      {
+        "id": "Waste",
+        "scores": [
+          5,
+          5,
+          -20,
+          4,
+          0
+        ]
+      },
+      {
+        "id": "Now",
+        "scores": [
+          0,
+          8,
+          0,
+          0,
+          4
+        ]
+      }
+    ]
+  },
+  "origin": null,
+  "start": "Quality",
+  "depth": 2,
+  "steps": [
+    {
+      "kind": "experience",
+      "action": "Harvest",
+      "outcome": "Sale"
+    }
+  ],
+  "report": {
+    "world": "Plot0",
+    "literal": "Ripe",
+    "claims": [
+      {
+        "id": "Ripe",
+        "bit": 0
+      }
+    ],
+    "kind": "choice",
+    "action": "Harvest",
+    "rival": "Wait"
+  },
+  "seen": [
+    "Plot0",
+    "Plot7"
+  ],
+  "demos": []
+}

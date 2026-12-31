@@ -1,0 +1,41 @@
+# pack overnight-shipment@0.6
+# Quantities are in the same unit in each comparison.
+type Parcel box
+type Vehicle hexagon
+type Window capsule
+type Review diamond
+object Crate Parcel
+object Van Vehicle
+object Opening Window
+object Check Review
+relation fits Parcel Vehicle solid
+relation meets Vehicle Window dashed
+relation passes Vehicle Review solid
+relation onSchedule Parcel Window double
+relation qualifies Parcel Review double
+
+value BoxCount number 3
+value UnitsPerBox number 4 unit
+calc Total multiply BoxCount UnitsPerBox
+value Capacity number 15 unit
+test fit: Total le Capacity -> Crate fits Van
+
+value Depart instant 2026-12-31T23:50Z
+value Arrive instant 2027-01-01T00:25Z
+value Allowance duration 40
+calc Journey elapsed Depart Arrive
+calc Latest shift Depart Allowance
+test window: Journey le Allowance -> Van meets Opening
+
+# For this example only, assume the two success events are independent.
+value StartOK probability 0.90
+value RouteOK probability 0.80
+calc Success independentBoth StartOK RouteOK
+calc Failure complement Success
+value Threshold probability 0.70
+test reliability: Success ge Threshold -> Van passes Check
+
+rule timetable: ?p fits ?v & ?v meets ?w -> ?p onSchedule ?w
+rule qualifyLoad: ?p fits ?v & ?v passes ?r -> ?p qualifies ?r
+ask Crate onSchedule Opening
+want Crate qualifies Check

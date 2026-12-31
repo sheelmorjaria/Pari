@@ -1,0 +1,4 @@
+units = guarded
+vote = unanimous(units)
+conclude if support > opposition and support >= 2 and opposition <= 2
+otherwise abstain

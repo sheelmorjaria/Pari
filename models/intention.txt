@@ -1,0 +1,24 @@
+# pack intention@0.6
+type Person circle
+type Event capsule
+type Task box extends Event
+type Band triangle
+
+object Mei Person
+object Plant Task
+object Likely Band
+
+relation intends Person Task dashed
+relation finished Person Task solid
+relation plans Person Task double
+relation assessedAs Event Band dashed
+
+tell Mei intends Plant
+tell Plant assessedAs Likely
+deny Mei finished Plant
+
+rule plan: ?a intends ?t -> ?a plans ?t
+action complete: ?a intends ?t -> remove ?a intends ?t & add ?a finished ?t
+
+ask Mei plans Plant
+want Mei finished Plant

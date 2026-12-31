@@ -1,0 +1,2 @@
+distance = matakive
+strength = clip(0.96 - 0.03 * distance,0,1)

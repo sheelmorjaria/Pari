@@ -1,0 +1,6 @@
+depth 1
+ask Same 1
+acts A B C
+world W0 1 0 0 3 3
+world W1 1 0 3 0 3
+world W2 1 0 3 3 0

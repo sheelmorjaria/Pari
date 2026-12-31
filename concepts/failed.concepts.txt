@@ -1,0 +1,24 @@
+concept BadTraNoSu = Badge & Trained & !Suspended
+
+lab Contradiction
+agent Ada
+coin Badge 1/2
+coin Trained 1/2
+coin Suspended 1/4
+coin Morning 1/2
+coin Escort 1/2
+cause Front BadTraNoSu & Morning
+cause Back BadTraNoSu & !Morning
+cause Archive BadTraNoSu & Escort
+cause Solo BadTraNoSu & !Escort
+ask Eligible BadTraNoSu
+ask InMorning BadTraNoSu given Morning
+ask InArchive Archive
+
+validate DoorPolicy
+invariant FrontGate Front -> Badge
+invariant NoSuspension Archive -> !Suspended
+possible CanEnter Front & !Escort
+invariant TooStrong Front -> Escort
+expect Chance InArchive eq 3/32
+justify Trace Eligible

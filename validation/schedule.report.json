@@ -1,0 +1,215 @@
+{
+  "format": "Pari validation 0.9",
+  "name": "Limits",
+  "title": "Schedule",
+  "mode": "lab",
+  "domain": "all",
+  "ok": true,
+  "status": "pass",
+  "text": "lab Limits\nagent Noor\nagent Ivo\nprior Noor Rate 1 1\nprior Ivo Rate 1 1\nsample Harbour Noor Rate 2 1\nsample Station Ivo Rate 1 2\ncoin OnTime $Rate\nuniform Arrival 0 12 min\nthreshold Early Arrival lt 6\ncause Catch Early & OnTime\nask Trip Catch\nask GivenEarly Catch given Early\n\nvalidate Schedule\ninvariant NeedEarly Catch -> Early\npossible Waiting Early & !Catch\njustify Exact Trip",
+  "runs": [
+    {
+      "agent": "Noor",
+      "status": "pass",
+      "verified": true,
+      "admissible": 10,
+      "retained": 10,
+      "mean": {
+        "Arrival": "6"
+      },
+      "evidenceMass": "1",
+      "checks": [
+        {
+          "id": "NeedEarly",
+          "op": "invariant",
+          "statement": "invariant NeedEarly Catch -> Early",
+          "status": "pass",
+          "message": "All 10 cases agree.",
+          "witness": null,
+          "tests": 10
+        },
+        {
+          "id": "Waiting",
+          "op": "possible",
+          "statement": "possible Waiting Early & !Catch",
+          "status": "pass",
+          "message": "2 satisfying cases. First witness C1.",
+          "witness": {
+            "id": "C1",
+            "values": {
+              "OnTime": false,
+              "Early": true,
+              "Catch": false
+            },
+            "ranges": {
+              "Arrival": "{0}"
+            },
+            "mass": "0",
+            "actual": true,
+            "comparison": null
+          },
+          "tests": 10
+        },
+        {
+          "id": "Exact",
+          "op": "justify",
+          "statement": "justify Exact Trip",
+          "status": "pass",
+          "message": "Trip uses 2 of 10 cases. Matched mass 3/10 divided by eligible mass 1 gives 3/10.",
+          "witness": null,
+          "tests": 10
+        }
+      ],
+      "queries": [
+        {
+          "id": "Trip",
+          "formula": "Catch",
+          "condition": null,
+          "p": "3/10",
+          "count": 10,
+          "yes": 2,
+          "numerator": "3/10",
+          "denominator": "1",
+          "examples": [
+            "C6",
+            "C7"
+          ],
+          "verified": true
+        },
+        {
+          "id": "GivenEarly",
+          "formula": "Catch",
+          "condition": "Early",
+          "p": "3/5",
+          "count": 4,
+          "yes": 2,
+          "numerator": "3/10",
+          "denominator": "1/2",
+          "examples": [
+            "C6",
+            "C7"
+          ],
+          "verified": true
+        }
+      ],
+      "decisions": [],
+      "warnings": []
+    },
+    {
+      "agent": "Ivo",
+      "status": "pass",
+      "verified": true,
+      "admissible": 10,
+      "retained": 10,
+      "mean": {
+        "Arrival": "6"
+      },
+      "evidenceMass": "1",
+      "checks": [
+        {
+          "id": "NeedEarly",
+          "op": "invariant",
+          "statement": "invariant NeedEarly Catch -> Early",
+          "status": "pass",
+          "message": "All 10 cases agree.",
+          "witness": null,
+          "tests": 10
+        },
+        {
+          "id": "Waiting",
+          "op": "possible",
+          "statement": "possible Waiting Early & !Catch",
+          "status": "pass",
+          "message": "2 satisfying cases. First witness C1.",
+          "witness": {
+            "id": "C1",
+            "values": {
+              "OnTime": false,
+              "Early": true,
+              "Catch": false
+            },
+            "ranges": {
+              "Arrival": "{0}"
+            },
+            "mass": "0",
+            "actual": true,
+            "comparison": null
+          },
+          "tests": 10
+        },
+        {
+          "id": "Exact",
+          "op": "justify",
+          "statement": "justify Exact Trip",
+          "status": "pass",
+          "message": "Trip uses 2 of 10 cases. Matched mass 1/5 divided by eligible mass 1 gives 1/5.",
+          "witness": null,
+          "tests": 10
+        }
+      ],
+      "queries": [
+        {
+          "id": "Trip",
+          "formula": "Catch",
+          "condition": null,
+          "p": "1/5",
+          "count": 10,
+          "yes": 2,
+          "numerator": "1/5",
+          "denominator": "1",
+          "examples": [
+            "C6",
+            "C7"
+          ],
+          "verified": true
+        },
+        {
+          "id": "GivenEarly",
+          "formula": "Catch",
+          "condition": "Early",
+          "p": "2/5",
+          "count": 4,
+          "yes": 2,
+          "numerator": "1/5",
+          "denominator": "1/2",
+          "examples": [
+            "C6",
+            "C7"
+          ],
+          "verified": true
+        }
+      ],
+      "decisions": [],
+      "warnings": []
+    }
+  ],
+  "exchange": {
+    "ledger": [
+      {
+        "agent": "Noor",
+        "parameter": "Rate",
+        "alpha": 1,
+        "beta": 1,
+        "successes": 2,
+        "failures": 1,
+        "ids": [
+          "Harbour"
+        ],
+        "mean": "3/5"
+      },
+      {
+        "agent": "Ivo",
+        "parameter": "Rate",
+        "alpha": 1,
+        "beta": 1,
+        "successes": 1,
+        "failures": 2,
+        "ids": [
+          "Station"
+        ],
+        "mean": "2/5"
+      }
+    ],
+    "deliveries": []
+  }
+}

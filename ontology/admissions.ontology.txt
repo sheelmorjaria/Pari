@@ -1,0 +1,33 @@
+concept IsQualified = Badge & Trained
+concept IsCleared = IsQualified & !Suspended
+concept IsDayPass = IsCleared & Morning
+concept IsGuided = IsDayPass & Escort
+concept IsSolo = IsDayPass & !Escort
+
+lab Admissions
+agent Ada
+coin Badge 1/2
+coin Trained 1/2
+coin Suspended 1/4
+coin Morning 1/2
+coin Escort 1/2
+coin Briefed 1/2
+cause Gate IsGuided & Briefed
+cause Desk IsGuided & !Briefed
+cause Door IsSolo & Briefed
+cause Hall IsSolo & !Briefed
+ask Qualified IsQualified
+ask Cleared IsCleared
+ask DayPass IsDayPass
+ask Guided IsGuided
+ask Solo IsSolo
+ask Exit Gate | Door
+
+validate Admissions
+invariant NeedsTraining Gate -> Trained
+invariant Guarded Desk -> Escort
+possible Alone Door & !Escort
+expect DayRate DayPass eq 3/32
+expect GuidedRate Guided eq 3/64
+expect ExitRate Exit eq 3/64
+justify Basis Guided

@@ -1,0 +1,20 @@
+concept XPeOrOvNoS(Arg1) = Arg1 & (Permit | Override) & !Storm
+
+lab Islands
+agent Kim
+coin Permit 1/2
+coin Override 1/3
+coin Storm 1/4
+coin Reef 1/2
+coin Headland 1/2
+coin Cove 1/2
+cause Near XPeOrOvNoS(Reef)
+cause Far XPeOrOvNoS(Headland)
+cause Inlet XPeOrOvNoS(Cove)
+ask Trip Near & Far
+ask Passage Inlet
+
+validate Channels
+expect Joint Trip eq 1/8
+invariant Wind Far -> !Storm
+justify Trace Trip

@@ -1,0 +1,742 @@
+{
+  "validity": {
+    "axes": [
+      {
+        "name": "Lamp",
+        "role": "base"
+      },
+      {
+        "name": "EastNear1",
+        "role": "space"
+      }
+    ],
+    "rows": [
+      {
+        "key": "00",
+        "v": {
+          "Lamp": 0,
+          "EastNear1": 0
+        },
+        "from": "0",
+        "to": "0",
+        "same": true,
+        "fromDecision": 0,
+        "toDecision": 0,
+        "decisionSame": true,
+        "error": "0"
+      },
+      {
+        "key": "01",
+        "v": {
+          "Lamp": 0,
+          "EastNear1": 1
+        },
+        "from": "0",
+        "to": "1/4",
+        "same": false,
+        "fromDecision": 0,
+        "toDecision": 0,
+        "decisionSame": true,
+        "error": "1/4"
+      },
+      {
+        "key": "10",
+        "v": {
+          "Lamp": 1,
+          "EastNear1": 0
+        },
+        "from": "1",
+        "to": "1/4",
+        "same": false,
+        "fromDecision": 1,
+        "toDecision": 0,
+        "decisionSame": false,
+        "error": "3/4"
+      },
+      {
+        "key": "11",
+        "v": {
+          "Lamp": 1,
+          "EastNear1": 1
+        },
+        "from": "1",
+        "to": "1",
+        "same": true,
+        "fromDecision": 1,
+        "toDecision": 1,
+        "decisionSame": true,
+        "error": "0"
+      }
+    ],
+    "total": 4,
+    "same": 2,
+    "changed": 2,
+    "decisionSame": 3,
+    "decisionChanged": 1,
+    "exact": false,
+    "decisionExact": false,
+    "valid": {
+      "count": 2,
+      "formula": "!Lamp & !EastNear1 | Lamp & EastNear1",
+      "cubes": [
+        {
+          "pattern": "00",
+          "formula": "!Lamp & !EastNear1",
+          "count": 1
+        },
+        {
+          "pattern": "11",
+          "formula": "Lamp & EastNear1",
+          "count": 1
+        }
+      ]
+    },
+    "decisionValid": {
+      "count": 3,
+      "formula": "!Lamp | Lamp & EastNear1",
+      "cubes": [
+        {
+          "pattern": "0*",
+          "formula": "!Lamp",
+          "count": 2
+        },
+        {
+          "pattern": "11",
+          "formula": "Lamp & EastNear1",
+          "count": 1
+        }
+      ]
+    },
+    "lost": {
+      "count": 2,
+      "formula": "!Lamp & EastNear1 | Lamp & !EastNear1",
+      "cubes": [
+        {
+          "pattern": "01",
+          "formula": "!Lamp & EastNear1",
+          "count": 1
+        },
+        {
+          "pattern": "10",
+          "formula": "Lamp & !EastNear1",
+          "count": 1
+        }
+      ]
+    },
+    "decisionLost": {
+      "count": 1,
+      "formula": "Lamp & !EastNear1",
+      "cubes": [
+        {
+          "pattern": "10",
+          "formula": "Lamp & !EastNear1",
+          "count": 1
+        }
+      ]
+    },
+    "first": {
+      "key": "01",
+      "v": {
+        "Lamp": 0,
+        "EastNear1": 1
+      },
+      "from": "0",
+      "to": "1/4",
+      "same": false,
+      "fromDecision": 0,
+      "toDecision": 0,
+      "decisionSame": true,
+      "error": "1/4"
+    },
+    "firstDecision": {
+      "key": "10",
+      "v": {
+        "Lamp": 1,
+        "EastNear1": 0
+      },
+      "from": "1",
+      "to": "1/4",
+      "same": false,
+      "fromDecision": 1,
+      "toDecision": 0,
+      "decisionSame": false,
+      "error": "3/4"
+    },
+    "mae": "1/4",
+    "mse": "5/32",
+    "maxError": "3/4"
+  },
+  "projection": {
+    "model": {
+      "task": "event",
+      "kind": "binary",
+      "axes": [
+        {
+          "name": "Lamp",
+          "role": "base"
+        }
+      ],
+      "values": [
+        "0",
+        "1"
+      ]
+    },
+    "report": {
+      "axes": [
+        {
+          "name": "Lamp",
+          "role": "base"
+        },
+        {
+          "name": "EastNear1",
+          "role": "space"
+        }
+      ],
+      "rows": [
+        {
+          "key": "00",
+          "v": {
+            "Lamp": 0,
+            "EastNear1": 0
+          },
+          "from": "0",
+          "to": "0",
+          "same": true,
+          "fromDecision": 0,
+          "toDecision": 0,
+          "decisionSame": true,
+          "error": "0"
+        },
+        {
+          "key": "01",
+          "v": {
+            "Lamp": 0,
+            "EastNear1": 1
+          },
+          "from": "1/4",
+          "to": "0",
+          "same": false,
+          "fromDecision": 0,
+          "toDecision": 0,
+          "decisionSame": true,
+          "error": "1/4"
+        },
+        {
+          "key": "10",
+          "v": {
+            "Lamp": 1,
+            "EastNear1": 0
+          },
+          "from": "1/4",
+          "to": "1",
+          "same": false,
+          "fromDecision": 0,
+          "toDecision": 1,
+          "decisionSame": false,
+          "error": "3/4"
+        },
+        {
+          "key": "11",
+          "v": {
+            "Lamp": 1,
+            "EastNear1": 1
+          },
+          "from": "1",
+          "to": "1",
+          "same": true,
+          "fromDecision": 1,
+          "toDecision": 1,
+          "decisionSame": true,
+          "error": "0"
+        }
+      ],
+      "total": 4,
+      "same": 2,
+      "changed": 2,
+      "decisionSame": 3,
+      "decisionChanged": 1,
+      "exact": false,
+      "decisionExact": false,
+      "valid": {
+        "count": 2,
+        "formula": "!Lamp & !EastNear1 | Lamp & EastNear1",
+        "cubes": [
+          {
+            "pattern": "00",
+            "formula": "!Lamp & !EastNear1",
+            "count": 1
+          },
+          {
+            "pattern": "11",
+            "formula": "Lamp & EastNear1",
+            "count": 1
+          }
+        ]
+      },
+      "decisionValid": {
+        "count": 3,
+        "formula": "!Lamp | Lamp & EastNear1",
+        "cubes": [
+          {
+            "pattern": "0*",
+            "formula": "!Lamp",
+            "count": 2
+          },
+          {
+            "pattern": "11",
+            "formula": "Lamp & EastNear1",
+            "count": 1
+          }
+        ]
+      },
+      "lost": {
+        "count": 2,
+        "formula": "!Lamp & EastNear1 | Lamp & !EastNear1",
+        "cubes": [
+          {
+            "pattern": "01",
+            "formula": "!Lamp & EastNear1",
+            "count": 1
+          },
+          {
+            "pattern": "10",
+            "formula": "Lamp & !EastNear1",
+            "count": 1
+          }
+        ]
+      },
+      "decisionLost": {
+        "count": 1,
+        "formula": "Lamp & !EastNear1",
+        "cubes": [
+          {
+            "pattern": "10",
+            "formula": "Lamp & !EastNear1",
+            "count": 1
+          }
+        ]
+      },
+      "first": {
+        "key": "01",
+        "v": {
+          "Lamp": 0,
+          "EastNear1": 1
+        },
+        "from": "1/4",
+        "to": "0",
+        "same": false,
+        "fromDecision": 0,
+        "toDecision": 0,
+        "decisionSame": true,
+        "error": "1/4"
+      },
+      "firstDecision": {
+        "key": "10",
+        "v": {
+          "Lamp": 1,
+          "EastNear1": 0
+        },
+        "from": "1/4",
+        "to": "1",
+        "same": false,
+        "fromDecision": 0,
+        "toDecision": 1,
+        "decisionSame": false,
+        "error": "3/4"
+      },
+      "mae": "1/4",
+      "mse": "5/32",
+      "maxError": "3/4"
+    },
+    "cells": [
+      {
+        "key": "0",
+        "source": [
+          "00",
+          "01"
+        ],
+        "mean": "1/8",
+        "value": "0",
+        "mixed": true,
+        "rounded": true
+      },
+      {
+        "key": "1",
+        "source": [
+          "10",
+          "11"
+        ],
+        "mean": "5/8",
+        "value": "1",
+        "mixed": true,
+        "rounded": true
+      }
+    ],
+    "removed": [
+      "EastNear1"
+    ],
+    "added": [],
+    "mixed": 2,
+    "rounded": 2,
+    "lossless": false,
+    "decisionLossless": false,
+    "averagingMse": "5/64",
+    "roundingMse": "5/64"
+  },
+  "lift": {
+    "model": {
+      "task": "event",
+      "kind": "chance",
+      "axes": [
+        {
+          "name": "Lamp",
+          "role": "base"
+        },
+        {
+          "name": "EastNear1",
+          "role": "space"
+        }
+      ],
+      "values": [
+        "0",
+        "0",
+        "1",
+        "1"
+      ]
+    },
+    "report": {
+      "axes": [
+        {
+          "name": "Lamp",
+          "role": "base"
+        },
+        {
+          "name": "EastNear1",
+          "role": "space"
+        }
+      ],
+      "rows": [
+        {
+          "key": "00",
+          "v": {
+            "Lamp": 0,
+            "EastNear1": 0
+          },
+          "from": "0",
+          "to": "0",
+          "same": true,
+          "fromDecision": 0,
+          "toDecision": 0,
+          "decisionSame": true,
+          "error": "0"
+        },
+        {
+          "key": "01",
+          "v": {
+            "Lamp": 0,
+            "EastNear1": 1
+          },
+          "from": "0",
+          "to": "0",
+          "same": true,
+          "fromDecision": 0,
+          "toDecision": 0,
+          "decisionSame": true,
+          "error": "0"
+        },
+        {
+          "key": "10",
+          "v": {
+            "Lamp": 1,
+            "EastNear1": 0
+          },
+          "from": "1",
+          "to": "1",
+          "same": true,
+          "fromDecision": 1,
+          "toDecision": 1,
+          "decisionSame": true,
+          "error": "0"
+        },
+        {
+          "key": "11",
+          "v": {
+            "Lamp": 1,
+            "EastNear1": 1
+          },
+          "from": "1",
+          "to": "1",
+          "same": true,
+          "fromDecision": 1,
+          "toDecision": 1,
+          "decisionSame": true,
+          "error": "0"
+        }
+      ],
+      "total": 4,
+      "same": 4,
+      "changed": 0,
+      "decisionSame": 4,
+      "decisionChanged": 0,
+      "exact": true,
+      "decisionExact": true,
+      "valid": {
+        "count": 4,
+        "formula": "always",
+        "cubes": [
+          {
+            "pattern": "**",
+            "formula": "always",
+            "count": 4
+          }
+        ]
+      },
+      "decisionValid": {
+        "count": 4,
+        "formula": "always",
+        "cubes": [
+          {
+            "pattern": "**",
+            "formula": "always",
+            "count": 4
+          }
+        ]
+      },
+      "lost": {
+        "count": 0,
+        "formula": "never",
+        "cubes": []
+      },
+      "decisionLost": {
+        "count": 0,
+        "formula": "never",
+        "cubes": []
+      },
+      "first": null,
+      "firstDecision": null,
+      "mae": "0",
+      "mse": "0",
+      "maxError": "0"
+    },
+    "cells": [
+      {
+        "key": "00",
+        "source": [
+          "0"
+        ],
+        "mean": "0",
+        "value": "0",
+        "mixed": false,
+        "rounded": false
+      },
+      {
+        "key": "01",
+        "source": [
+          "0"
+        ],
+        "mean": "0",
+        "value": "0",
+        "mixed": false,
+        "rounded": false
+      },
+      {
+        "key": "10",
+        "source": [
+          "1"
+        ],
+        "mean": "1",
+        "value": "1",
+        "mixed": false,
+        "rounded": false
+      },
+      {
+        "key": "11",
+        "source": [
+          "1"
+        ],
+        "mean": "1",
+        "value": "1",
+        "mixed": false,
+        "rounded": false
+      }
+    ],
+    "removed": [],
+    "added": [
+      "EastNear1"
+    ],
+    "mixed": 0,
+    "rounded": 0,
+    "lossless": true,
+    "decisionLossless": true,
+    "averagingMse": "0",
+    "roundingMse": "0"
+  },
+  "roundtrip": {
+    "axes": [
+      {
+        "name": "Lamp",
+        "role": "base"
+      },
+      {
+        "name": "EastNear1",
+        "role": "space"
+      }
+    ],
+    "rows": [
+      {
+        "key": "00",
+        "v": {
+          "Lamp": 0,
+          "EastNear1": 0
+        },
+        "from": "0",
+        "to": "0",
+        "same": true,
+        "fromDecision": 0,
+        "toDecision": 0,
+        "decisionSame": true,
+        "error": "0"
+      },
+      {
+        "key": "01",
+        "v": {
+          "Lamp": 0,
+          "EastNear1": 1
+        },
+        "from": "1/4",
+        "to": "0",
+        "same": false,
+        "fromDecision": 0,
+        "toDecision": 0,
+        "decisionSame": true,
+        "error": "1/4"
+      },
+      {
+        "key": "10",
+        "v": {
+          "Lamp": 1,
+          "EastNear1": 0
+        },
+        "from": "1/4",
+        "to": "1",
+        "same": false,
+        "fromDecision": 0,
+        "toDecision": 1,
+        "decisionSame": false,
+        "error": "3/4"
+      },
+      {
+        "key": "11",
+        "v": {
+          "Lamp": 1,
+          "EastNear1": 1
+        },
+        "from": "1",
+        "to": "1",
+        "same": true,
+        "fromDecision": 1,
+        "toDecision": 1,
+        "decisionSame": true,
+        "error": "0"
+      }
+    ],
+    "total": 4,
+    "same": 2,
+    "changed": 2,
+    "decisionSame": 3,
+    "decisionChanged": 1,
+    "exact": false,
+    "decisionExact": false,
+    "valid": {
+      "count": 2,
+      "formula": "!Lamp & !EastNear1 | Lamp & EastNear1",
+      "cubes": [
+        {
+          "pattern": "00",
+          "formula": "!Lamp & !EastNear1",
+          "count": 1
+        },
+        {
+          "pattern": "11",
+          "formula": "Lamp & EastNear1",
+          "count": 1
+        }
+      ]
+    },
+    "decisionValid": {
+      "count": 3,
+      "formula": "!Lamp | Lamp & EastNear1",
+      "cubes": [
+        {
+          "pattern": "0*",
+          "formula": "!Lamp",
+          "count": 2
+        },
+        {
+          "pattern": "11",
+          "formula": "Lamp & EastNear1",
+          "count": 1
+        }
+      ]
+    },
+    "lost": {
+      "count": 2,
+      "formula": "!Lamp & EastNear1 | Lamp & !EastNear1",
+      "cubes": [
+        {
+          "pattern": "01",
+          "formula": "!Lamp & EastNear1",
+          "count": 1
+        },
+        {
+          "pattern": "10",
+          "formula": "Lamp & !EastNear1",
+          "count": 1
+        }
+      ]
+    },
+    "decisionLost": {
+      "count": 1,
+      "formula": "Lamp & !EastNear1",
+      "cubes": [
+        {
+          "pattern": "10",
+          "formula": "Lamp & !EastNear1",
+          "count": 1
+        }
+      ]
+    },
+    "first": {
+      "key": "01",
+      "v": {
+        "Lamp": 0,
+        "EastNear1": 1
+      },
+      "from": "1/4",
+      "to": "0",
+      "same": false,
+      "fromDecision": 0,
+      "toDecision": 0,
+      "decisionSame": true,
+      "error": "1/4"
+    },
+    "firstDecision": {
+      "key": "10",
+      "v": {
+        "Lamp": 1,
+        "EastNear1": 0
+      },
+      "from": "1/4",
+      "to": "1",
+      "same": false,
+      "fromDecision": 0,
+      "toDecision": 1,
+      "decisionSame": false,
+      "error": "3/4"
+    },
+    "mae": "1/4",
+    "mse": "5/32",
+    "maxError": "3/4"
+  },
+  "transition": null
+}

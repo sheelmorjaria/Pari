@@ -1,0 +1,26 @@
+concept BadTraNoSu = Badge & Trained & !Suspended
+concept PoOrSpNoFa = (Power | Spare) & !Fault
+
+lab Rehearsal
+agent Jo
+coin Badge 1/2
+coin Trained 1/2
+coin Suspended 1/4
+coin Power 3/4
+coin Fault 1/5
+coin Spare 1/2
+coin Early 1/2
+cause Keys BadTraNoSu & Early
+cause Entry BadTraNoSu & !Early
+ask Person BadTraNoSu
+ask Later BadTraNoSu given !Early
+cause Main PoOrSpNoFa & Early
+cause Late PoOrSpNoFa & !Early
+ask Stage PoOrSpNoFa
+ask Ready PoOrSpNoFa given Early
+
+validate Studio
+expect Availability Stage eq 7/10
+expect Access Person eq 3/16
+invariant Protected Main -> !Fault
+possible Lights Late & Entry

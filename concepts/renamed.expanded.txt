@@ -1,0 +1,22 @@
+lab Access
+agent Ada
+coin Badge 1/2
+coin Trained 1/2
+coin Suspended 1/4
+coin Morning 1/2
+coin Escort 1/2
+cause Front Badge & Trained & !Suspended & Morning
+cause Back Badge & Trained & !Suspended & !Morning
+cause Archive Badge & Trained & !Suspended & Escort
+cause Solo Badge & Trained & !Suspended & !Escort
+ask Eligible Badge & Trained & !Suspended
+ask InMorning Badge & Trained & !Suspended given Morning
+ask InArchive Archive
+
+validate DoorPolicy
+invariant FrontGate Front -> Badge
+invariant NoSuspension Archive -> !Suspended
+possible CanEnter Front & !Escort
+expect Rate Eligible eq 3/16
+expect Chance InArchive eq 3/32
+justify Trace Eligible

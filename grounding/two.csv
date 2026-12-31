@@ -1,0 +1,7 @@
+batch,kind,control.Lamp,control.Open,control.Screen,control.Bypass,left.A,left.B,left.C,left.D,right.U,right.V,right.W,right.Z,outcome
+1,see,0,0,0,0,0,0,0,0,0,1,0,0,0
+1,see,0,0,1,1,0,0,1,1,1,1,1,0,0
+1,see,1,1,0,0,1,1,0,0,0,0,0,1,1
+1,see,1,1,1,1,1,1,1,1,1,0,1,1,0
+1,probe,0,0,0,1,0,0,0,1,0,1,1,0,0
+1,probe,0,1,0,0,0,1,0,0,0,1,0,1,0

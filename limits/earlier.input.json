@@ -1,0 +1,145 @@
+{
+  "proof": {
+    "atoms": [
+      "A",
+      "B"
+    ],
+    "actual": "11",
+    "facts": [],
+    "rules": [
+      {
+        "id": "R1",
+        "if": [
+          "A"
+        ],
+        "then": "B"
+      },
+      {
+        "id": "R2",
+        "if": [
+          "!A"
+        ],
+        "then": "B"
+      }
+    ],
+    "query": "B"
+  },
+  "contract": {
+    "self": true,
+    "total": true,
+    "loop": true
+  },
+  "audit": {
+    "validators": [
+      {
+        "id": "Shape",
+        "uses": [
+          "Draft"
+        ]
+      },
+      {
+        "id": "Meaning",
+        "uses": [
+          "Lexicon"
+        ]
+      }
+    ],
+    "worlds": [
+      {
+        "id": "Good",
+        "valid": 1,
+        "bits": "11",
+        "faults": []
+      },
+      {
+        "id": "BadShape",
+        "valid": 0,
+        "bits": "01",
+        "faults": []
+      },
+      {
+        "id": "BadMeaning",
+        "valid": 0,
+        "bits": "10",
+        "faults": []
+      }
+    ],
+    "selected": [
+      "Shape",
+      "Meaning"
+    ],
+    "trust": []
+  },
+  "reflection": {
+    "nodes": [
+      {
+        "id": "Verdict",
+        "op": "is",
+        "args": [
+          "Verdict"
+        ]
+      }
+    ],
+    "goal": "Verdict"
+  },
+  "language": {
+    "kind": "earlier",
+    "value": {
+      "question": "Is the selected line carrying a signal?",
+      "operators": [
+        "Route",
+        "Left",
+        "Right",
+        "Mismatch"
+      ],
+      "worlds": [
+        {
+          "id": "W000",
+          "target": 0,
+          "bits": "0000"
+        },
+        {
+          "id": "W001",
+          "target": 0,
+          "bits": "0011"
+        },
+        {
+          "id": "W010",
+          "target": 1,
+          "bits": "0101"
+        },
+        {
+          "id": "W011",
+          "target": 1,
+          "bits": "0110"
+        },
+        {
+          "id": "W100",
+          "target": 0,
+          "bits": "1000"
+        },
+        {
+          "id": "W101",
+          "target": 1,
+          "bits": "1011"
+        },
+        {
+          "id": "W110",
+          "target": 0,
+          "bits": "1101"
+        },
+        {
+          "id": "W111",
+          "target": 1,
+          "bits": "1110"
+        }
+      ],
+      "allowed": [
+        "Route"
+      ],
+      "budget": 2,
+      "steps": []
+    }
+  },
+  "steps": []
+}

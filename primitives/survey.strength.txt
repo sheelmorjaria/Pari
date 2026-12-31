@@ -1,0 +1,2 @@
+distance = L2(gap(x),gap(y))
+strength = clip(0.96 - 0.04 * distance,0,1)

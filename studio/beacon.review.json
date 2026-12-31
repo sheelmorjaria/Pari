@@ -1,0 +1,43 @@
+{
+  "source": "lab Beacon\nagent Jo\ncoin Power 1/2\ncoin Storm 1/2\ncause Lit Power & Storm\nobserve Outage !Power\nask Lights Lit\n\nvalidate Warning retained\ninvariant Trigger Storm & Power -> Lit\njustify Trace Lights",
+  "status": "pass",
+  "summary": "The model passes, but at least one implication has no triggering case.",
+  "warnings": [
+    "Jo / Trigger passes vacuously. Storm & Power is excluded by observations."
+  ],
+  "diagnostics": [],
+  "conflicts": [],
+  "vacuous": [
+    "Jo / Trigger"
+  ],
+  "redundant": [],
+  "examined": 1,
+  "limit": 32,
+  "skipped": 0,
+  "truncated": false,
+  "tied": [],
+  "distinguish": "",
+  "probe": null,
+  "candidates": [
+    {
+      "line": 5,
+      "before": "cause Lit Power & Storm",
+      "after": "cause Lit Power | Storm",
+      "note": "Change AND to OR. An implication passes vacuously.",
+      "id": "R1",
+      "status": "pass",
+      "score": 0,
+      "safe": false,
+      "gained": [],
+      "lost": [],
+      "remaining": [],
+      "vacuous": [
+        "Jo / Trigger"
+      ],
+      "changes": [
+        "Jo / Lights 0 → 1/2"
+      ],
+      "witness": "Jo / Power=no, Storm=yes. Current gives Lit=no. Trial gives Lit=yes."
+    }
+  ]
+}

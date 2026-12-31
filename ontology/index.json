@@ -1,0 +1,752 @@
+[
+  {
+    "id": "admissions",
+    "metrics": {
+      "index": 4,
+      "action": "form",
+      "changed": [
+        "IsGuided",
+        "IsSolo"
+      ],
+      "terms": 5,
+      "depth": 4,
+      "classes": 5,
+      "edges": 4,
+      "nodes": 127,
+      "saved": 44,
+      "bytes": 807,
+      "marks": 273,
+      "worlds": 32,
+      "comparisons": 160,
+      "status": "pass",
+      "errors": 24,
+      "baseline": 40
+    },
+    "review": {
+      "measures": [
+        "nodes",
+        "bytes",
+        "marks",
+        "errors"
+      ],
+      "frontier": [
+        2,
+        3,
+        4
+      ],
+      "minimum": {
+        "nodes": 127,
+        "bytes": 801,
+        "marks": 248,
+        "errors": 24
+      },
+      "earliestBest": 3
+    },
+    "history": [
+      {
+        "index": 0,
+        "action": "source",
+        "changed": [],
+        "terms": 0,
+        "depth": 0,
+        "classes": 0,
+        "edges": 0,
+        "nodes": 171,
+        "saved": 0,
+        "bytes": 903,
+        "marks": 252,
+        "worlds": 1,
+        "comparisons": 0,
+        "status": "pass",
+        "errors": 40,
+        "baseline": 40
+      },
+      {
+        "index": 1,
+        "action": "form",
+        "changed": [
+          "IsQualified"
+        ],
+        "terms": 1,
+        "depth": 1,
+        "classes": 1,
+        "edges": 0,
+        "nodes": 158,
+        "saved": 13,
+        "bytes": 906,
+        "marks": 263,
+        "worlds": 4,
+        "comparisons": 4,
+        "status": "pass",
+        "errors": 40,
+        "baseline": 40
+      },
+      {
+        "index": 2,
+        "action": "form",
+        "changed": [
+          "IsCleared"
+        ],
+        "terms": 2,
+        "depth": 2,
+        "classes": 2,
+        "edges": 1,
+        "nodes": 140,
+        "saved": 31,
+        "bytes": 831,
+        "marks": 248,
+        "worlds": 8,
+        "comparisons": 16,
+        "status": "pass",
+        "errors": 32,
+        "baseline": 40
+      },
+      {
+        "index": 3,
+        "action": "form",
+        "changed": [
+          "IsDayPass"
+        ],
+        "terms": 3,
+        "depth": 3,
+        "classes": 3,
+        "edges": 2,
+        "nodes": 131,
+        "saved": 40,
+        "bytes": 801,
+        "marks": 251,
+        "worlds": 16,
+        "comparisons": 48,
+        "status": "pass",
+        "errors": 24,
+        "baseline": 40
+      },
+      {
+        "index": 4,
+        "action": "form",
+        "changed": [
+          "IsGuided",
+          "IsSolo"
+        ],
+        "terms": 5,
+        "depth": 4,
+        "classes": 5,
+        "edges": 4,
+        "nodes": 127,
+        "saved": 44,
+        "bytes": 807,
+        "marks": 273,
+        "worlds": 32,
+        "comparisons": 160,
+        "status": "pass",
+        "errors": 24,
+        "baseline": 40
+      }
+    ]
+  },
+  {
+    "id": "pruned",
+    "metrics": {
+      "index": 5,
+      "action": "retire",
+      "changed": [
+        "IsQualified"
+      ],
+      "terms": 4,
+      "depth": 3,
+      "classes": 4,
+      "edges": 3,
+      "nodes": 126,
+      "saved": 45,
+      "bytes": 777,
+      "marks": 247,
+      "worlds": 32,
+      "comparisons": 128,
+      "status": "pass",
+      "errors": 24,
+      "baseline": 40
+    },
+    "review": {
+      "measures": [
+        "nodes",
+        "bytes",
+        "marks",
+        "errors"
+      ],
+      "frontier": [
+        5
+      ],
+      "minimum": {
+        "nodes": 126,
+        "bytes": 777,
+        "marks": 247,
+        "errors": 24
+      },
+      "earliestBest": 3
+    },
+    "history": [
+      {
+        "index": 0,
+        "action": "source",
+        "changed": [],
+        "terms": 0,
+        "depth": 0,
+        "classes": 0,
+        "edges": 0,
+        "nodes": 171,
+        "saved": 0,
+        "bytes": 903,
+        "marks": 252,
+        "worlds": 1,
+        "comparisons": 0,
+        "status": "pass",
+        "errors": 40,
+        "baseline": 40
+      },
+      {
+        "index": 1,
+        "action": "form",
+        "changed": [
+          "IsQualified"
+        ],
+        "terms": 1,
+        "depth": 1,
+        "classes": 1,
+        "edges": 0,
+        "nodes": 158,
+        "saved": 13,
+        "bytes": 906,
+        "marks": 263,
+        "worlds": 4,
+        "comparisons": 4,
+        "status": "pass",
+        "errors": 40,
+        "baseline": 40
+      },
+      {
+        "index": 2,
+        "action": "form",
+        "changed": [
+          "IsCleared"
+        ],
+        "terms": 2,
+        "depth": 2,
+        "classes": 2,
+        "edges": 1,
+        "nodes": 140,
+        "saved": 31,
+        "bytes": 831,
+        "marks": 248,
+        "worlds": 8,
+        "comparisons": 16,
+        "status": "pass",
+        "errors": 32,
+        "baseline": 40
+      },
+      {
+        "index": 3,
+        "action": "form",
+        "changed": [
+          "IsDayPass"
+        ],
+        "terms": 3,
+        "depth": 3,
+        "classes": 3,
+        "edges": 2,
+        "nodes": 131,
+        "saved": 40,
+        "bytes": 801,
+        "marks": 251,
+        "worlds": 16,
+        "comparisons": 48,
+        "status": "pass",
+        "errors": 24,
+        "baseline": 40
+      },
+      {
+        "index": 4,
+        "action": "form",
+        "changed": [
+          "IsGuided",
+          "IsSolo"
+        ],
+        "terms": 5,
+        "depth": 4,
+        "classes": 5,
+        "edges": 4,
+        "nodes": 127,
+        "saved": 44,
+        "bytes": 807,
+        "marks": 273,
+        "worlds": 32,
+        "comparisons": 160,
+        "status": "pass",
+        "errors": 24,
+        "baseline": 40
+      },
+      {
+        "index": 5,
+        "action": "retire",
+        "changed": [
+          "IsQualified"
+        ],
+        "terms": 4,
+        "depth": 3,
+        "classes": 4,
+        "edges": 3,
+        "nodes": 126,
+        "saved": 45,
+        "bytes": 777,
+        "marks": 247,
+        "worlds": 32,
+        "comparisons": 128,
+        "status": "pass",
+        "errors": 24,
+        "baseline": 40
+      }
+    ]
+  },
+  {
+    "id": "aliases",
+    "metrics": {
+      "index": 0,
+      "action": "source",
+      "changed": [
+        "Cleared",
+        "Ready",
+        "Unless",
+        "Qualified",
+        "Admitted",
+        "Lenient",
+        "Barred"
+      ],
+      "terms": 7,
+      "depth": 2,
+      "classes": 4,
+      "edges": 3,
+      "nodes": 94,
+      "saved": -15,
+      "bytes": 541,
+      "marks": 193,
+      "worlds": 8,
+      "comparisons": 56,
+      "status": "pass",
+      "errors": null,
+      "baseline": null
+    },
+    "review": {
+      "measures": [
+        "nodes",
+        "bytes",
+        "marks"
+      ],
+      "frontier": [
+        0
+      ],
+      "minimum": {
+        "nodes": 94,
+        "bytes": 541,
+        "marks": 193
+      },
+      "earliestBest": null
+    },
+    "history": [
+      {
+        "index": 0,
+        "action": "source",
+        "changed": [
+          "Cleared",
+          "Ready",
+          "Unless",
+          "Qualified",
+          "Admitted",
+          "Lenient",
+          "Barred"
+        ],
+        "terms": 7,
+        "depth": 2,
+        "classes": 4,
+        "edges": 3,
+        "nodes": 94,
+        "saved": -15,
+        "bytes": 541,
+        "marks": 193,
+        "worlds": 8,
+        "comparisons": 56,
+        "status": "pass",
+        "errors": null,
+        "baseline": null
+      }
+    ]
+  },
+  {
+    "id": "failed",
+    "metrics": {
+      "index": 4,
+      "action": "form",
+      "changed": [
+        "IsGuided",
+        "IsSolo"
+      ],
+      "terms": 5,
+      "depth": 4,
+      "classes": 5,
+      "edges": 4,
+      "nodes": 128,
+      "saved": 44,
+      "bytes": 808,
+      "marks": 275,
+      "worlds": 32,
+      "comparisons": 160,
+      "status": "fail",
+      "errors": null,
+      "baseline": null
+    },
+    "review": {
+      "measures": [
+        "nodes",
+        "bytes",
+        "marks"
+      ],
+      "frontier": [
+        2,
+        3,
+        4
+      ],
+      "minimum": {
+        "nodes": 128,
+        "bytes": 802,
+        "marks": 250
+      },
+      "earliestBest": null
+    },
+    "history": [
+      {
+        "index": 0,
+        "action": "source",
+        "changed": [],
+        "terms": 0,
+        "depth": 0,
+        "classes": 0,
+        "edges": 0,
+        "nodes": 172,
+        "saved": 0,
+        "bytes": 904,
+        "marks": 254,
+        "worlds": 1,
+        "comparisons": 0,
+        "status": "fail",
+        "errors": null,
+        "baseline": null
+      },
+      {
+        "index": 1,
+        "action": "form",
+        "changed": [
+          "IsQualified"
+        ],
+        "terms": 1,
+        "depth": 1,
+        "classes": 1,
+        "edges": 0,
+        "nodes": 159,
+        "saved": 13,
+        "bytes": 907,
+        "marks": 265,
+        "worlds": 4,
+        "comparisons": 4,
+        "status": "fail",
+        "errors": null,
+        "baseline": null
+      },
+      {
+        "index": 2,
+        "action": "form",
+        "changed": [
+          "IsCleared"
+        ],
+        "terms": 2,
+        "depth": 2,
+        "classes": 2,
+        "edges": 1,
+        "nodes": 141,
+        "saved": 31,
+        "bytes": 832,
+        "marks": 250,
+        "worlds": 8,
+        "comparisons": 16,
+        "status": "fail",
+        "errors": null,
+        "baseline": null
+      },
+      {
+        "index": 3,
+        "action": "form",
+        "changed": [
+          "IsDayPass"
+        ],
+        "terms": 3,
+        "depth": 3,
+        "classes": 3,
+        "edges": 2,
+        "nodes": 132,
+        "saved": 40,
+        "bytes": 802,
+        "marks": 253,
+        "worlds": 16,
+        "comparisons": 48,
+        "status": "fail",
+        "errors": null,
+        "baseline": null
+      },
+      {
+        "index": 4,
+        "action": "form",
+        "changed": [
+          "IsGuided",
+          "IsSolo"
+        ],
+        "terms": 5,
+        "depth": 4,
+        "classes": 5,
+        "edges": 4,
+        "nodes": 128,
+        "saved": 44,
+        "bytes": 808,
+        "marks": 275,
+        "worlds": 32,
+        "comparisons": 160,
+        "status": "fail",
+        "errors": null,
+        "baseline": null
+      }
+    ]
+  },
+  {
+    "id": "signals",
+    "metrics": {
+      "index": 0,
+      "action": "source",
+      "changed": [
+        "XPeOrOvNoSNorth",
+        "XPeOrOvNoSSouth",
+        "XPeOrOvNoSWest",
+        "XPeOrOvNoSEast",
+        "XPeOrOvNoSCentre"
+      ],
+      "terms": 5,
+      "depth": 1,
+      "classes": 5,
+      "edges": 0,
+      "nodes": 128,
+      "saved": -15,
+      "bytes": 746,
+      "marks": 218,
+      "worlds": 256,
+      "comparisons": 1280,
+      "status": "pass",
+      "errors": null,
+      "baseline": null
+    },
+    "review": {
+      "measures": [
+        "nodes",
+        "bytes",
+        "marks"
+      ],
+      "frontier": [
+        0
+      ],
+      "minimum": {
+        "nodes": 128,
+        "bytes": 746,
+        "marks": 218
+      },
+      "earliestBest": null
+    },
+    "history": [
+      {
+        "index": 0,
+        "action": "source",
+        "changed": [
+          "XPeOrOvNoSNorth",
+          "XPeOrOvNoSSouth",
+          "XPeOrOvNoSWest",
+          "XPeOrOvNoSEast",
+          "XPeOrOvNoSCentre"
+        ],
+        "terms": 5,
+        "depth": 1,
+        "classes": 5,
+        "edges": 0,
+        "nodes": 128,
+        "saved": -15,
+        "bytes": 746,
+        "marks": 218,
+        "worlds": 256,
+        "comparisons": 1280,
+        "status": "pass",
+        "errors": null,
+        "baseline": null
+      }
+    ]
+  },
+  {
+    "id": "empty",
+    "metrics": {
+      "index": 0,
+      "action": "source",
+      "changed": [],
+      "terms": 0,
+      "depth": 0,
+      "classes": 0,
+      "edges": 0,
+      "nodes": 31,
+      "saved": 0,
+      "bytes": 155,
+      "marks": 44,
+      "worlds": 1,
+      "comparisons": 0,
+      "status": "pass",
+      "errors": null,
+      "baseline": null
+    },
+    "review": {
+      "measures": [
+        "nodes",
+        "bytes",
+        "marks"
+      ],
+      "frontier": [
+        0
+      ],
+      "minimum": {
+        "nodes": 31,
+        "bytes": 155,
+        "marks": 44
+      },
+      "earliestBest": null
+    },
+    "history": [
+      {
+        "index": 0,
+        "action": "source",
+        "changed": [],
+        "terms": 0,
+        "depth": 0,
+        "classes": 0,
+        "edges": 0,
+        "nodes": 31,
+        "saved": 0,
+        "bytes": 155,
+        "marks": 44,
+        "worlds": 1,
+        "comparisons": 0,
+        "status": "pass",
+        "errors": null,
+        "baseline": null
+      }
+    ]
+  },
+  {
+    "id": "partial",
+    "metrics": {
+      "index": 2,
+      "action": "form",
+      "changed": [
+        "IsCleared"
+      ],
+      "terms": 2,
+      "depth": 2,
+      "classes": 2,
+      "edges": 1,
+      "nodes": 140,
+      "saved": 31,
+      "bytes": 831,
+      "marks": 248,
+      "worlds": 8,
+      "comparisons": 16,
+      "status": "pass",
+      "errors": 8,
+      "baseline": 16
+    },
+    "review": {
+      "measures": [
+        "nodes",
+        "bytes",
+        "marks",
+        "errors"
+      ],
+      "frontier": [
+        2
+      ],
+      "minimum": {
+        "nodes": 140,
+        "bytes": 831,
+        "marks": 248,
+        "errors": 8
+      },
+      "earliestBest": 2
+    },
+    "history": [
+      {
+        "index": 0,
+        "action": "source",
+        "changed": [],
+        "terms": 0,
+        "depth": 0,
+        "classes": 0,
+        "edges": 0,
+        "nodes": 171,
+        "saved": 0,
+        "bytes": 903,
+        "marks": 252,
+        "worlds": 1,
+        "comparisons": 0,
+        "status": "pass",
+        "errors": 16,
+        "baseline": 16
+      },
+      {
+        "index": 1,
+        "action": "form",
+        "changed": [
+          "IsQualified"
+        ],
+        "terms": 1,
+        "depth": 1,
+        "classes": 1,
+        "edges": 0,
+        "nodes": 158,
+        "saved": 13,
+        "bytes": 906,
+        "marks": 263,
+        "worlds": 4,
+        "comparisons": 4,
+        "status": "pass",
+        "errors": 16,
+        "baseline": 16
+      },
+      {
+        "index": 2,
+        "action": "form",
+        "changed": [
+          "IsCleared"
+        ],
+        "terms": 2,
+        "depth": 2,
+        "classes": 2,
+        "edges": 1,
+        "nodes": 140,
+        "saved": 31,
+        "bytes": 831,
+        "marks": 248,
+        "worlds": 8,
+        "comparisons": 16,
+        "status": "pass",
+        "errors": 8,
+        "baseline": 16
+      }
+    ]
+  }
+]

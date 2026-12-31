@@ -1,0 +1,13 @@
+id,kind,axes,cells,bytes,study,choose,check,repeat,frontier
+F1,binary,Lamp,2,39,1/4,1/4,1/4,1/4,true
+F2,chance,Lamp,2,43,11/64,11/64,11/64,11/64,true
+F3,binary,Lamp EastLt,4,69,3/16,5/16,3/16,5/16,true
+F4,chance,Lamp EastLt,4,75,17/120,17/80,17/120,17/80,true
+F5,binary,Lamp EastEq,4,69,1/4,1/4,1/4,1/4,false
+F6,chance,Lamp EastEq,4,76,7/48,7/48,7/48,7/48,false
+F7,binary,Lamp EastGt,4,69,1/4,1/4,1/4,1/4,false
+F8,chance,Lamp EastGt,4,78,41/240,11/60,41/240,11/60,false
+F9,binary,Lamp EastNear1,4,76,1/8,1/8,1/8,1/8,true
+F10,chance,Lamp EastNear1,4,80,3/32,3/32,3/32,3/32,true
+F11,binary,Lamp EastNear4,4,76,3/16,3/16,3/16,3/16,false
+F12,chance,Lamp EastNear4,4,82,7/48,7/48,7/48,7/48,false

@@ -1,0 +1,101 @@
+{
+  "source": "lab Access\nagent Maia\ncoin Badge 1/2\ncoin Code 1/2\ncoin Escort 1/2\ncoin Permit 1/2\ncause Enter Badge & Code | Escort & Permit\nask Admission Enter\n\nvalidate Audit\nexpect Rate Admission eq 13/16\ninvariant Staff Escort & Permit -> Enter\ninvariant Members Badge & Code -> Enter\njustify Explain Admission",
+  "status": "fail",
+  "summary": "2 alternatives pass. The existing tests cannot select a unique rule.",
+  "warnings": [],
+  "diagnostics": [
+    "Maia / Rate · fail. Admission = 7/16."
+  ],
+  "conflicts": [],
+  "vacuous": [],
+  "redundant": [],
+  "examined": 3,
+  "limit": 32,
+  "skipped": 0,
+  "truncated": false,
+  "tied": [
+    "R2",
+    "R3"
+  ],
+  "distinguish": "Maia / Badge=no, Code=no, Escort=no, Permit=yes. R2 gives Enter=no. R3 gives Enter=yes.",
+  "probe": {
+    "line": "for Maia possible Probe !Badge & !Code & !Escort & Permit & !Enter",
+    "results": [
+      {
+        "id": "R2",
+        "status": "pass"
+      },
+      {
+        "id": "R3",
+        "status": "fail"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "line": 7,
+      "before": "cause Enter Badge & Code | Escort & Permit",
+      "after": "cause Enter Badge | Code | Escort & Permit",
+      "note": "Change AND to OR. All agents pass the protected tests.",
+      "id": "R2",
+      "status": "pass",
+      "score": 1,
+      "safe": true,
+      "gained": [
+        "Maia / Rate"
+      ],
+      "lost": [],
+      "remaining": [],
+      "vacuous": [],
+      "changes": [
+        "Maia / Admission 7/16 → 13/16"
+      ],
+      "witness": "Maia / Badge=no, Code=yes, Escort=no, Permit=no. Current gives Enter=no. Trial gives Enter=yes."
+    },
+    {
+      "line": 7,
+      "before": "cause Enter Badge & Code | Escort & Permit",
+      "after": "cause Enter Badge & Code | (Escort | Permit)",
+      "note": "Change AND to OR. All agents pass the protected tests.",
+      "id": "R3",
+      "status": "pass",
+      "score": 1,
+      "safe": true,
+      "gained": [
+        "Maia / Rate"
+      ],
+      "lost": [],
+      "remaining": [],
+      "vacuous": [],
+      "changes": [
+        "Maia / Admission 7/16 → 13/16"
+      ],
+      "witness": "Maia / Badge=no, Code=no, Escort=no, Permit=yes. Current gives Enter=no. Trial gives Enter=yes."
+    },
+    {
+      "line": 7,
+      "before": "cause Enter Badge & Code | Escort & Permit",
+      "after": "cause Enter Badge & Code & (Escort & Permit)",
+      "note": "Change OR to AND. Earlier checks regress.",
+      "id": "R1",
+      "status": "fail",
+      "score": -2,
+      "safe": false,
+      "gained": [],
+      "lost": [
+        "Maia / Staff",
+        "Maia / Members"
+      ],
+      "remaining": [
+        "Maia / Rate · fail",
+        "Maia / Staff · fail",
+        "Maia / Members · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Maia / Admission 7/16 → 1/16"
+      ],
+      "witness": "Maia / Badge=no, Code=no, Escort=yes, Permit=yes. Current gives Enter=yes. Trial gives Enter=no."
+    }
+  ]
+}

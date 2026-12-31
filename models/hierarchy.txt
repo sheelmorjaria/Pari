@@ -1,0 +1,25 @@
+# pack hierarchy@0.6
+type Item box
+type Staff circle extends Item
+type Lead diamond extends Staff
+type Category triangle
+
+object Jia Staff
+object Ash Lead
+object Nia Lead
+object Supervisor Category
+
+relation reportsTo Staff Lead solid
+relation overseenBy Staff Lead double
+relation instanceOf Item Category solid
+
+tell Jia reportsTo Ash
+tell Ash reportsTo Nia
+tell Ash instanceOf Supervisor
+deny Nia reportsTo Ash
+
+rule directLead: ?s reportsTo ?l -> ?s overseenBy ?l
+rule leadChain: ?s overseenBy ?l & ?l reportsTo ?h & ?s != ?h -> ?s overseenBy ?h
+action vacatePost: ?s reportsTo ?l -> remove ?s reportsTo ?l
+
+ask Jia overseenBy Nia

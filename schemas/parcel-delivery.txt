@@ -1,0 +1,10 @@
+# pack parcel-delivery@0.6
+type Parcel box
+type Depot hexagon
+type Zone circle
+relation at Parcel Depot solid
+relation boundFor Parcel Depot dashed
+relation inZone Depot Zone solid
+relation within Parcel Zone double
+rule locate: ?p at ?d & ?d inZone ?z -> ?p within ?z
+action deliver: ?p at ?a & ?p boundFor ?b & ?a != ?b -> remove ?p at ?a & remove ?p boundFor ?b & add ?p at ?b

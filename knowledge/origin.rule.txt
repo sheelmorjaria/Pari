@@ -1,0 +1,4 @@
+units = origin
+vote = unanimous(units)
+conclude if support > opposition and support >= 2
+otherwise abstain

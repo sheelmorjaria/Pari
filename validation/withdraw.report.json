@@ -1,0 +1,291 @@
+{
+  "format": "Pari validation 0.9",
+  "name": "Harbour",
+  "title": "HarbourRules",
+  "mode": "lab",
+  "domain": "all",
+  "ok": true,
+  "status": "pass",
+  "text": "lab Harbour\nagent Noor\nagent Ivo\nprior Noor Rate 1 1\nprior Ivo Rate 2 2\nsample Dock Noor Rate 8 2\nsend Noor Ivo Dock\nuniform Tide 0 10 m\nthreshold High Tide ge 6\ncoin Ready $Rate\ncause Open High | Ready\ncause Leave Open & Ready\nask Departure Leave\nask Gate Open\nask GivenOpen Leave given Open\ndecide Sail Departure ge 2/3\ntrust Ivo Noor\nwithdraw Dock\n\nvalidate HarbourRules\ninvariant Safety Leave -> Open\npossible Waiting Open & !Leave\nequivalent Link Leave == (Open & Ready)\njustify Trace Departure",
+  "runs": [
+    {
+      "agent": "Noor",
+      "status": "pass",
+      "verified": true,
+      "admissible": 10,
+      "retained": 10,
+      "mean": {
+        "Tide": "5"
+      },
+      "evidenceMass": "1",
+      "checks": [
+        {
+          "id": "Safety",
+          "op": "invariant",
+          "statement": "invariant Safety Leave -> Open",
+          "status": "pass",
+          "message": "All 10 cases agree.",
+          "witness": null,
+          "tests": 10
+        },
+        {
+          "id": "Waiting",
+          "op": "possible",
+          "statement": "possible Waiting Open & !Leave",
+          "status": "pass",
+          "message": "3 satisfying cases. First witness C5.",
+          "witness": {
+            "id": "C5",
+            "values": {
+              "Ready": false,
+              "High": true,
+              "Open": true,
+              "Leave": false
+            },
+            "ranges": {
+              "Tide": "{6}"
+            },
+            "mass": "0",
+            "actual": true,
+            "comparison": null
+          },
+          "tests": 10
+        },
+        {
+          "id": "Link",
+          "op": "equivalent",
+          "statement": "equivalent Link Leave == (Open & Ready)",
+          "status": "pass",
+          "message": "All 10 cases agree.",
+          "witness": null,
+          "tests": 10
+        },
+        {
+          "id": "Trace",
+          "op": "justify",
+          "statement": "justify Trace Departure",
+          "status": "pass",
+          "message": "Departure uses 5 of 10 cases. Matched mass 1/2 divided by eligible mass 1 gives 1/2.",
+          "witness": null,
+          "tests": 10
+        }
+      ],
+      "queries": [
+        {
+          "id": "Departure",
+          "formula": "Leave",
+          "condition": null,
+          "p": "1/2",
+          "count": 10,
+          "yes": 5,
+          "numerator": "1/2",
+          "denominator": "1",
+          "examples": [
+            "C2",
+            "C4",
+            "C6"
+          ],
+          "verified": true
+        },
+        {
+          "id": "Gate",
+          "formula": "Open",
+          "condition": null,
+          "p": "7/10",
+          "count": 10,
+          "yes": 8,
+          "numerator": "7/10",
+          "denominator": "1",
+          "examples": [
+            "C2",
+            "C4",
+            "C5"
+          ],
+          "verified": true
+        },
+        {
+          "id": "GivenOpen",
+          "formula": "Leave",
+          "condition": "Open",
+          "p": "5/7",
+          "count": 8,
+          "yes": 5,
+          "numerator": "1/2",
+          "denominator": "7/10",
+          "examples": [
+            "C2",
+            "C4",
+            "C6"
+          ],
+          "verified": true
+        }
+      ],
+      "decisions": [
+        {
+          "id": "Sail",
+          "question": "Departure",
+          "op": "ge",
+          "target": "2/3",
+          "answer": false
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "agent": "Ivo",
+      "status": "pass",
+      "verified": true,
+      "admissible": 10,
+      "retained": 10,
+      "mean": {
+        "Tide": "5"
+      },
+      "evidenceMass": "1",
+      "checks": [
+        {
+          "id": "Safety",
+          "op": "invariant",
+          "statement": "invariant Safety Leave -> Open",
+          "status": "pass",
+          "message": "All 10 cases agree.",
+          "witness": null,
+          "tests": 10
+        },
+        {
+          "id": "Waiting",
+          "op": "possible",
+          "statement": "possible Waiting Open & !Leave",
+          "status": "pass",
+          "message": "3 satisfying cases. First witness C5.",
+          "witness": {
+            "id": "C5",
+            "values": {
+              "Ready": false,
+              "High": true,
+              "Open": true,
+              "Leave": false
+            },
+            "ranges": {
+              "Tide": "{6}"
+            },
+            "mass": "0",
+            "actual": true,
+            "comparison": null
+          },
+          "tests": 10
+        },
+        {
+          "id": "Link",
+          "op": "equivalent",
+          "statement": "equivalent Link Leave == (Open & Ready)",
+          "status": "pass",
+          "message": "All 10 cases agree.",
+          "witness": null,
+          "tests": 10
+        },
+        {
+          "id": "Trace",
+          "op": "justify",
+          "statement": "justify Trace Departure",
+          "status": "pass",
+          "message": "Departure uses 5 of 10 cases. Matched mass 1/2 divided by eligible mass 1 gives 1/2.",
+          "witness": null,
+          "tests": 10
+        }
+      ],
+      "queries": [
+        {
+          "id": "Departure",
+          "formula": "Leave",
+          "condition": null,
+          "p": "1/2",
+          "count": 10,
+          "yes": 5,
+          "numerator": "1/2",
+          "denominator": "1",
+          "examples": [
+            "C2",
+            "C4",
+            "C6"
+          ],
+          "verified": true
+        },
+        {
+          "id": "Gate",
+          "formula": "Open",
+          "condition": null,
+          "p": "7/10",
+          "count": 10,
+          "yes": 8,
+          "numerator": "7/10",
+          "denominator": "1",
+          "examples": [
+            "C2",
+            "C4",
+            "C5"
+          ],
+          "verified": true
+        },
+        {
+          "id": "GivenOpen",
+          "formula": "Leave",
+          "condition": "Open",
+          "p": "5/7",
+          "count": 8,
+          "yes": 5,
+          "numerator": "1/2",
+          "denominator": "7/10",
+          "examples": [
+            "C2",
+            "C4",
+            "C6"
+          ],
+          "verified": true
+        }
+      ],
+      "decisions": [
+        {
+          "id": "Sail",
+          "question": "Departure",
+          "op": "ge",
+          "target": "2/3",
+          "answer": false
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "exchange": {
+    "ledger": [
+      {
+        "agent": "Noor",
+        "parameter": "Rate",
+        "alpha": 1,
+        "beta": 1,
+        "successes": 0,
+        "failures": 0,
+        "ids": [],
+        "mean": "1/2"
+      },
+      {
+        "agent": "Ivo",
+        "parameter": "Rate",
+        "alpha": 2,
+        "beta": 2,
+        "successes": 0,
+        "failures": 0,
+        "ids": [],
+        "mean": "1/2"
+      }
+    ],
+    "deliveries": [
+      {
+        "from": "Noor",
+        "to": "Ivo",
+        "id": "Dock",
+        "status": "withdrawn",
+        "path": []
+      }
+    ]
+  }
+}

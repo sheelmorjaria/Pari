@@ -1,0 +1,1 @@
+{"goal":"PublisherTrusted","observations":[],"assumptions":[],"rules":[{"id":"R1","if":["Audit"],"then":"PublisherTrusted"}],"systems":[],"chains":[{"claim":"Audit","base":null,"anchor":null}]}

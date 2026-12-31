@@ -1,0 +1,21 @@
+id,pair,active,models,yes,no,answer,ordinaryDifferences,forcedDifferences,replacementDifferences,steps,study,check,conjunctions,keys
+relay,Direct Compact,Direct,16,8,8,open,0,4,32,0,120,192,2,1
+sparse,Direct Compact,Direct,64,32,32,open,0,0,0,0,120,192,2,1
+direct,Direct Compact,Direct,8,8,0,1,0,0,0,0,120,192,2,1
+resolved,Direct Compact,Direct,1,0,1,0,0,0,0,0,120,192,2,1
+conflict,Direct Compact,none,0,0,0,conflict,0,0,0,0,120,192,2,1
+empty,Direct Compact,Direct,4096,2048,2048,open,0,0,0,0,120,192,2,1
+compiled,Compact Compiled,Compact,16,8,8,open,0,0,32,0,120,192,2,1
+scout,Scout Consensus,Scout,16,8,8,open,0,4,32,0,120,192,2,1
+recall,Archive Direct,Direct,16,16,0,1,0,8,0,0,120,192,2,1
+history,Direct Compact,Direct,8,0,8,0,0,0,0,1,120,192,2,1
+revised,Direct Compact,Direct,8,8,0,1,0,0,0,1,120,192,2,1
+recoded,Compact Direct,Compact,16,8,8,open,0,4,32,0,120,192,2,1
+frozen,Direct Compact,Direct,16,8,8,open,0,4,32,0,120,0,2,1
+external,Direct Compact,Direct,16,8,8,open,0,4,32,0,5,4,1,1
+external-frozen,Direct Compact,Direct,16,8,8,open,0,4,32,0,5,0,1,1
+collision,Direct Compact,Direct,16,8,8,open,0,4,32,0,6,5,0,0
+shifted,Direct Compact,Direct,16,8,8,open,0,4,32,0,120,120,2,1
+stable,Direct Compact,Direct,16,8,8,open,0,4,32,0,120,120,2,1
+rewire,Direct Compact,Direct,16,8,8,open,0,4,32,0,120,192,3,2
+repeat,Direct Compact,Direct,16,8,8,open,0,4,32,0,120,192,0,0

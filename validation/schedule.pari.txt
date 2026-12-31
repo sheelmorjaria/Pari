@@ -1,0 +1,18 @@
+lab Limits
+agent Noor
+agent Ivo
+prior Noor Rate 1 1
+prior Ivo Rate 1 1
+sample Harbour Noor Rate 2 1
+sample Station Ivo Rate 1 2
+coin OnTime $Rate
+uniform Arrival 0 12 min
+threshold Early Arrival lt 6
+cause Catch Early & OnTime
+ask Trip Catch
+ask GivenEarly Catch given Early
+
+validate Schedule
+invariant NeedEarly Catch -> Early
+possible Waiting Early & !Catch
+justify Exact Trip

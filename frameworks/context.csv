@@ -1,0 +1,17 @@
+id,phase,source,base.Lamp,context.Team.a,context.Team.b,event
+S1,study,First,0,A0,B0,0
+S2,study,First,0,A0,A0,0
+S3,study,First,1,A0,B0,0
+S4,study,First,1,A0,A0,1
+S5,choose,Second,0,A1,B1,0
+S6,choose,Second,0,A1,A1,0
+S7,choose,Second,1,A1,B1,0
+S8,choose,Second,1,A1,A1,1
+S9,check,Third,0,A2,B2,0
+S10,check,Third,0,A2,A2,0
+S11,check,Third,1,A2,B2,0
+S12,check,Third,1,A2,A2,1
+S13,repeat,Fourth,0,A3,B3,0
+S14,repeat,Fourth,0,A3,A3,0
+S15,repeat,Fourth,1,A3,B3,0
+S16,repeat,Fourth,1,A3,A3,1

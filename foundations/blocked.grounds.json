@@ -1,0 +1,1 @@
+{"goal":"BulletinSound","observations":[],"assumptions":[],"rules":[{"id":"R1","if":["PublisherTrusted"],"then":"BulletinSound"},{"id":"R2","if":["BulletinSound","UnsignedRecord"],"then":"PublisherTrusted"}],"systems":[],"chains":[]}

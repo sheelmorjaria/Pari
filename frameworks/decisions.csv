@@ -1,0 +1,16 @@
+experiment,generation,rows,candidates,selected,kind,axes,decision,study,choose,check,repeat,exact,decisions,settings
+beacon,1,128,12,F10,chance,Lamp EastNear1,extend,3/32,3/32,3/32,3/32,2,3,4
+dimmer,1,8,2,F2,grade,Lamp,generalise,0,0,0,0,0,2,2
+chance,1,32,2,F2,chance,Lamp,generalise,3/16,3/16,3/16,3/16,0,2,2
+space,1,56,12,F9,binary,Lamp EastNear1,extend,0,0,0,0,3,3,4
+time,1,32,10,F3,binary,Lamp PulseLt,extend,0,0,0,0,3,3,4
+context,1,16,4,F3,binary,Lamp TeamSame,extend,0,0,0,0,3,3,4
+joint,1,240,80,F71,binary,Lamp EastNear1 PulseLt TeamSame,extend,0,0,0,0,13,13,16
+twins,1,48,14,F9,binary,Lamp EastLt,ambiguous,0,0,2/9,2/9,3,3,4
+probe,1,49,14,F3,binary,Lamp PulseLt,extend,0,0,0,0,3,3,4
+retain,1,8,2,F1,binary,Lamp,retain,0,0,0,0,2,2,2
+shift,1,128,12,F10,chance,Lamp EastNear1,quarantine,3/32,3/32,3/32,5/32,2,3,4
+copied,1,128,12,F10,chance,Lamp EastNear1,withheld,3/32,3/32,3/32,3/32,2,3,4
+prior,1,32,2,F2,chance,Heat Dry,generalise,3/16,3/16,3/16,3/16,1,4,4
+recovery,2,62,12,F1,binary,Lamp,retain,0,0,0,0,2,2,2
+inverted,1,8,2,F2,grade,Lamp,quarantine,0,0,0,1/4,0,2,2

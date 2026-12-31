@@ -1,0 +1,12 @@
+concept PariProposed = !Pump & (!Heat & Drain | Heat & !Drain) | Pump & !(!Heat & Drain | Heat & !Drain)
+
+lab PariStudy
+agent PariObserver
+coin Pump 1/2
+coin Heat 1/2
+coin Drain 1/2
+coin Vent 1/2
+ask PariQuestion PariProposed
+
+validate PariReading
+expect PariCount PariQuestion eq 8/16

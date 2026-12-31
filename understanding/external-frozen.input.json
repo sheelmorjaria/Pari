@@ -1,0 +1,97 @@
+{
+  "initial": {
+    "names": [
+      "Switch",
+      "Power",
+      "Relay",
+      "Lamp"
+    ],
+    "cases": [
+      {
+        "id": "C1",
+        "ab": "00",
+        "force": null,
+        "m": 0,
+        "y": 0
+      },
+      {
+        "id": "C2",
+        "ab": "01",
+        "force": null,
+        "m": 0,
+        "y": 0
+      },
+      {
+        "id": "C3",
+        "ab": "10",
+        "force": null,
+        "m": 0,
+        "y": 0
+      },
+      {
+        "id": "C4",
+        "ab": "11",
+        "force": null,
+        "m": 1,
+        "y": 1
+      }
+    ],
+    "query": {
+      "ab": "11",
+      "force": 0
+    }
+  },
+  "observations": [],
+  "pair": [
+    "Direct",
+    "Compact"
+  ],
+  "encoding": 22,
+  "study": {
+    "kind": "external",
+    "data": {
+      "features": [
+        "Recall",
+        "Proof",
+        "Transfer"
+      ],
+      "rows": [
+        {
+          "id": "S1",
+          "source": "North1",
+          "phase": "study",
+          "bits": "111",
+          "success": 1
+        },
+        {
+          "id": "S2",
+          "source": "North2",
+          "phase": "study",
+          "bits": "011",
+          "success": 1
+        },
+        {
+          "id": "S3",
+          "source": "North3",
+          "phase": "study",
+          "bits": "110",
+          "success": 0
+        },
+        {
+          "id": "S4",
+          "source": "North4",
+          "phase": "study",
+          "bits": "101",
+          "success": 0
+        },
+        {
+          "id": "S5",
+          "source": "North5",
+          "phase": "study",
+          "bits": "000",
+          "success": 0
+        }
+      ]
+    }
+  }
+}

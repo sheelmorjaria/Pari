@@ -1,0 +1,3 @@
+frame event chance
+base Lamp
+values 1/4 3/4

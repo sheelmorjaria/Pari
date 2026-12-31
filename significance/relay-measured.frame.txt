@@ -1,0 +1,6 @@
+depth 1
+ask NaturalM 1
+ask YwhenM0 2
+ask YwhenM1 2
+acts SayZero SayOne Defer
+world M101 8 101 10 0 4

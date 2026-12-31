@@ -1,0 +1,512 @@
+--- 0.4/gallery.txt
++++ 0.5/gallery.txt
+@@ -1,29 +1,46 @@
+-# A curator's catalogue
+ type Artist circle
+ type Work box
+-type Room hexagon
++type Thing circle
++type Region hexagon extends Thing
++type Place hexagon extends Region
++type Room box extends Place
++type Site diamond extends Place
++type Station box
++
+ object Mira Artist
+ object Sol Artist
+ object Tide Work
+ object Echo Work
+ object East Room
+ object West Room
++object Dune Station
++object Vale Station
++object Mill Site
+ 
+ relation made Artist Work solid
+ relation hangsIn Work Room dashed
+ relation exhibitsIn Artist Room double
+ relation createdBy Work Artist solid
++relation nearStation Room Station solid
++relation reaches Station Station dashed
++relation onward Room Station double
++relation inside Thing Region solid
+ 
+ tell Mira made Tide
+ tell Sol made Echo
+ tell Tide hangsIn East
+ tell Echo hangsIn West
+ deny Mira exhibitsIn West
++tell East nearStation Dune
++tell East inside Mill
+ 
+ rule exhibit: ?a made ?w & ?w hangsIn ?r -> ?a exhibitsIn ?r
+-rule credit: ?a made ?w -> ?w createdBy ?a
++rule artworkCredit: ?a made ?w -> ?w createdBy ?a
++rule routeFromRoom: ?r nearStation ?s & ?s reaches ?d -> ?r onward ?d
++action takeDown: ?w hangsIn ?r -> remove ?w hangsIn ?r & add ! ?w hangsIn ?r
+ 
+ ask Mira exhibitsIn East
+ ask Sol exhibitsIn East
+ ask Tide createdBy Mira
+ want Mira exhibitsIn West
++ask East onward Vale
+--- 0.4/rail-network.txt
++++ 0.5/rail-network.txt
+@@ -1,16 +1,21 @@
+ type Station box
++
+ object Dune Station
+ object Hill Station
+ object Port Station
+ object Vale Station
++
+ relation direct Station Station solid
+ relation reaches Station Station dashed
+ 
+ tell Dune direct Hill
+ tell Hill direct Port
+ tell Port direct Vale
++deny Vale reaches Dune
++
+ rule start: ?a direct ?b -> ?a reaches ?b
+-rule extend: ?a reaches ?b & ?b direct ?c & ?a != ?c -> ?a reaches ?c
++rule railPath: ?a reaches ?b & ?b direct ?c & ?a != ?c -> ?a reaches ?c
++action closeLink: ?a direct ?b -> remove ?a direct ?b & add ! ?a direct ?b
+ 
+ ask Dune reaches Vale
+ ask Vale reaches Dune
+--- 0.4/workshop.txt
++++ 0.5/workshop.txt
+@@ -1,10 +1,12 @@
+ type Person circle
+ type Fellow diamond extends Person
+-type Tool box
++type Tool diamond
++
+ object Ari Fellow
+ object Lin Person
+ object Lathe Tool
+ object Saw Tool
++
+ relation trained Person Tool solid
+ relation suspended Person Tool dashed
+ relation mayUse Person Tool double
+@@ -12,8 +14,11 @@
+ tell Ari trained Lathe
+ tell Ari suspended Lathe
+ tell Lin trained Saw
++deny Lin trained Lathe
++
+ rule qualify: ?p trained ?t -> ?p mayUse ?t
+ rule stop: ?p suspended ?t -> ! ?p mayUse ?t
++action reinstate: ?p suspended ?t -> remove ?p suspended ?t
+ 
+ ask Ari mayUse Lathe
+ ask Lin mayUse Lathe
+--- 0.4/festival.txt
++++ 0.5/festival.txt
+@@ -1,13 +1,29 @@
+ type Event capsule
++type Tool diamond
++type Person circle
++
+ object Doors Event
+ object Reading Event
+ object Music Event
+ object Close Event
++object Lin Person
++object Saw Tool
++
+ relation before Event Event solid
++relation usesTool Event Tool solid
++relation mayUse Person Tool double
++relation canAssist Person Event double
++
+ tell Doors before Reading
+ tell Reading before Music
+ tell Music before Close
++tell Reading usesTool Saw
++
+ rule order: ?a before ?b & ?b before ?c -> ?a before ?c
+ rule reverse: ?a before ?b -> ! ?b before ?a
++rule staffEvent: ?p mayUse ?t & ?e usesTool ?t -> ?p canAssist ?e
++action releaseTool: ?e usesTool ?t -> remove ?e usesTool ?t
++
+ ask Doors before Close
+ ask Music before Reading
++ask Lin canAssist Reading
+--- 0.4/greenhouse.txt
++++ 0.5/greenhouse.txt
+@@ -3,6 +3,7 @@
+ type SeedTray capsule extends Container
+ type Region hexagon extends Thing
+ type House diamond extends Region
++
+ object Tray SeedTray
+ object Bay Region
+ object Glass House
+@@ -10,11 +11,17 @@
+ relation inside Thing Region solid
+ relation locatedIn Thing House double
+ relation monitored Container House dashed
++relation needsMonitor Container House dashed
++
+ tell Tray inside Bay
+ tell Bay inside Glass
+-rule nest: ?a inside ?b & ?b inside ?c -> ?a inside ?c
+ tell Bay locatedIn Glass
+-rule extend: ?a inside ?b & ?b locatedIn ?h -> ?a locatedIn ?h
++tell Tray needsMonitor Glass
++
++rule nest: ?a inside ?b & ?b inside ?c & ?a != ?c -> ?a inside ?c
++rule houseLocation: ?a inside ?b & ?b locatedIn ?h -> ?a locatedIn ?h
++action monitor: ?t needsMonitor ?h & ?t locatedIn ?h -> remove ?t needsMonitor ?h & add ?t monitored ?h
++
+ ask Tray inside Glass
+ ask Tray locatedIn Glass
+ want Tray monitored Glass
+--- 0.4/parcel-delivery.txt
++++ 0.5/parcel-delivery.txt
+@@ -1,12 +1,13 @@
+-# A parcel is at a depot. Each depot in this example lies in one zone.
+ type Parcel box
+ type Depot hexagon
+ type Zone circle
++
+ object Fern Parcel
+ object Pier Depot
+ object Park Depot
+ object North Zone
+ object South Zone
++
+ relation at Parcel Depot solid
+ relation boundFor Parcel Depot dashed
+ relation inZone Depot Zone solid
+--- 0.4/tool-lending.txt
++++ 0.5/tool-lending.txt
+@@ -1,24 +1,37 @@
+ type Reader circle
+ type Tool diamond
+ type Branch hexagon
++type Person circle
++
+ object Ava Reader
+ object Leo Reader
+ object Drill Tool
+ object Saw Tool
+ object River Branch
++object Press Tool
++
+ relation holds Reader Tool solid
+ relation requests Reader Tool dashed
+ relation storedAt Tool Branch solid
+ relation belongsTo Tool Branch double
+ relation responsible Reader Tool double
++relation mayUse Person Tool double
++relation hasOptionAt Person Branch double
++
+ tell Drill belongsTo River
+ tell Saw belongsTo River
+ tell Saw storedAt River
+ tell Drill storedAt River
+ tell Ava requests Drill
+ tell Leo requests Saw
++tell Press belongsTo River
++tell Press storedAt River
++deny Ava requests Saw
++
+ rule custody: ?r holds ?t -> ?r responsible ?t
+ action lend: ?r requests ?t & ?t storedAt ?b -> remove ?t storedAt ?b & remove ?r requests ?t & add ?r holds ?t
+ action returnTool: ?r holds ?t & ?t belongsTo ?b -> remove ?r holds ?t & add ?t storedAt ?b
++rule optionAt: ?p mayUse ?t & ?t storedAt ?b -> ?p hasOptionAt ?b
++
+ ask Ava responsible Drill
+ ask Leo responsible Saw
+--- 0.4/editorial-review.txt
++++ 0.5/editorial-review.txt
+@@ -1,20 +1,34 @@
+-# Only an explicit clearance is a publishing credential in this example.
+ type Person circle
+ type Editor diamond extends Person
+ type Article box
++type Tool diamond
++type Branch hexagon
++
+ object Inez Editor
+ object Luca Person
+ object Opal Article
++object Press Tool
++object River Branch
++
+ relation wrote Person Article solid
+ relation reviewing Editor Article dashed
+ relation cleared Editor Article solid
+ relation canRelease Editor Article double
+ relation released Editor Article double
+ relation published Person Article solid
++relation needs Article Tool solid
++relation storedAt Tool Branch solid
++relation printableAt Article Branch double
++
+ tell Luca wrote Opal
+ tell Inez reviewing Opal
++tell Opal needs Press
++
+ rule permit: ?e cleared ?w -> ?e canRelease ?w
+-rule credit: ?a wrote ?w & ?e released ?w -> ?a published ?w
++rule publishCredit: ?a wrote ?w & ?e released ?w -> ?a published ?w
+ action accept: ?e reviewing ?w -> remove ?e reviewing ?w & add ?e cleared ?w
+ action publish: ?e canRelease ?w -> add ?e released ?w
++rule printingSite: ?a needs ?t & ?t storedAt ?b -> ?a printableAt ?b
++
+ want Luca published Opal
++ask Opal printableAt River
+--- 0.4/containment.txt
++++ 0.5/containment.txt
+@@ -1,12 +1,23 @@
+-# Complete containment can be nested transitively.
+-type Place hexagon
++type Thing circle
++type Region hexagon extends Thing
++type Place hexagon extends Region
+ type Room box extends Place
+ type Site diamond extends Place
++type House diamond extends Region
++
+ object Loft Room
+ object Mill Site
+ object Valley Place
+-relation inside Place Place solid
++object Glass House
++
++relation inside Thing Region solid
++
+ tell Loft inside Mill
+ tell Mill inside Valley
++tell Glass inside Mill
++deny Valley inside Mill
++
+ rule nest: ?a inside ?b & ?b inside ?c & ?a != ?c -> ?a inside ?c
++action detach: ?x inside ?y -> remove ?x inside ?y
++
+ ask Loft inside Valley
+--- 0.4/hierarchy.txt
++++ 0.5/hierarchy.txt
+@@ -1,12 +1,24 @@
+-type Staff circle
++type Item box
++type Staff circle extends Item
+ type Lead diamond extends Staff
++type Category triangle
++
+ object Jia Staff
+ object Ash Lead
+ object Nia Lead
++object Supervisor Category
++
+ relation reportsTo Staff Lead solid
+ relation overseenBy Staff Lead double
++relation instanceOf Item Category solid
++
+ tell Jia reportsTo Ash
+ tell Ash reportsTo Nia
++tell Ash instanceOf Supervisor
++deny Nia reportsTo Ash
++
+ rule directLead: ?s reportsTo ?l -> ?s overseenBy ?l
+ rule leadChain: ?s overseenBy ?l & ?l reportsTo ?h & ?s != ?h -> ?s overseenBy ?h
++action vacatePost: ?s reportsTo ?l -> remove ?s reportsTo ?l
++
+ ask Jia overseenBy Nia
+--- 0.4/time.txt
++++ 0.5/time.txt
+@@ -1,11 +1,21 @@
+ type Event capsule
++
+ object Dawn Event
+ object Departure Event
+ object Arrival Event
++object Switch Event
++object Doors Event
++
+ relation before Event Event solid
++
+ tell Dawn before Departure
+ tell Departure before Arrival
+-rule earlier: ?a before ?b & ?b before ?c -> ?a before ?c
+-rule strict: ?a before ?b -> ! ?b before ?a
++tell Arrival before Switch
++tell Arrival before Doors
++
++rule order: ?a before ?b & ?b before ?c -> ?a before ?c
++rule reverse: ?a before ?b -> ! ?b before ?a
++action withdrawOrder: ?a before ?b -> remove ?a before ?b
++
+ ask Dawn before Arrival
+ ask Arrival before Dawn
+--- 0.4/causality.txt
++++ 0.5/causality.txt
+@@ -1,11 +1,18 @@
+ type Event capsule
++
+ object Switch Event
+ object Light Event
+ object Bell Event
++
+ relation causes Event Event double
+ relation before Event Event solid
++
+ tell Switch causes Light
+ tell Light before Bell
++deny Switch causes Bell
++
+ rule precedence: ?a causes ?b -> ?a before ?b
++action retractCause: ?a causes ?b -> remove ?a causes ?b
++
+ ask Switch before Light
+ ask Light causes Bell
+--- 0.4/probability-bands.txt
++++ 0.5/probability-bands.txt
+@@ -1,14 +1,25 @@
+ type Event capsule
+ type Band triangle
+ type Review box
++
+ object Rain Event
+ object Likely Band
+ object Routine Review
+ object Extra Review
++object Unlikely Band
++
+ relation assessedAs Event Band dashed
+ relation callsFor Band Review solid
+ relation reviewLevel Event Review double
++relation revisedTo Event Band dashed
++
+ tell Rain assessedAs Likely
+ tell Likely callsFor Extra
++tell Rain revisedTo Unlikely
++tell Unlikely callsFor Routine
++deny Rain reviewLevel Extra
++
+ rule handling: ?e assessedAs ?b & ?b callsFor ?r -> ?e reviewLevel ?r
++action revise: ?e assessedAs ?a & ?e revisedTo ?b & ?a != ?b -> remove ?e assessedAs ?a & remove ?e revisedTo ?b & add ?e assessedAs ?b
++
+ ask Rain reviewLevel Extra
+--- 0.4/intention.txt
++++ 0.5/intention.txt
+@@ -1,12 +1,23 @@
+ type Person circle
+-type Task box
++type Event capsule
++type Task box extends Event
++type Band triangle
++
+ object Mei Person
+ object Plant Task
++object Likely Band
++
+ relation intends Person Task dashed
+ relation finished Person Task solid
+ relation plans Person Task double
++relation assessedAs Event Band dashed
++
+ tell Mei intends Plant
++tell Plant assessedAs Likely
++deny Mei finished Plant
++
+ rule plan: ?a intends ?t -> ?a plans ?t
+ action complete: ?a intends ?t -> remove ?a intends ?t & add ?a finished ?t
++
+ ask Mei plans Plant
+ want Mei finished Plant
+--- 0.4/abstraction.txt
++++ 0.5/abstraction.txt
+@@ -1,11 +1,24 @@
+ type Item box
+ type Category triangle
++
+ object Kite Item
+ object Toy Category
+ object Object Category
++object Supervisor Category
++object Worker Category
++object Keepsake Category
++object Fan Item
++
+ relation instanceOf Item Category solid
+ relation narrower Category Category double
++
+ tell Kite instanceOf Toy
+ tell Toy narrower Object
++tell Supervisor narrower Worker
++tell Fan instanceOf Keepsake
++deny Kite instanceOf Object
++
+ rule generalise: ?i instanceOf ?k & ?k narrower ?g -> ?i instanceOf ?g
++action withdrawDenial: ?i instanceOf ?k & ! ?i instanceOf ?k -> remove ! ?i instanceOf ?k
++
+ ask Kite instanceOf Object
+--- 0.4/event-roles.txt
++++ 0.5/event-roles.txt
+@@ -1,19 +1,29 @@
+ type Person circle
+-type Gift box
++type Item box
++type Category triangle
+ type Transfer hexagon
++
+ object Alex Person
+ object Mara Person
+-object Fan Gift
++object Fan Item
+ object Swap Transfer
++
+ relation giver Transfer Person solid
+ relation recipient Transfer Person solid
+-relation item Transfer Gift solid
+-relation received Person Gift double
++relation item Transfer Item solid
++relation received Person Item double
+ relation gaveTo Person Person double
++relation instanceOf Item Category solid
++relation receivedKind Person Category double
++
+ tell Swap giver Alex
+ tell Swap recipient Mara
+ tell Swap item Fan
++
+ rule receive: ?e recipient ?who & ?e item ?what -> ?who received ?what
+ rule handover: ?e giver ?a & ?e recipient ?b & ?a != ?b -> ?a gaveTo ?b
++rule receivedCategory: ?p received ?i & ?i instanceOf ?k -> ?p receivedKind ?k
++action returnToGiver: ?t recipient ?b & ?t giver ?a & ?a != ?b -> remove ?t recipient ?b & add ?t recipient ?a
++
+ ask Mara received Fan
+ ask Alex gaveTo Mara
+--- 0.4/couriers.txt
++++ 0.5/couriers.txt
+@@ -1,17 +1,23 @@
+-# Each courier handles parcels currently within their zone.
+ type Parcel box
+ type Zone circle
+ type Courier diamond
++
+ object Fern Parcel
+ object North Zone
+ object South Zone
+ object Lian Courier
+ object Kai Courier
++
+ relation within Parcel Zone double
+ relation covers Courier Zone solid
+ relation handles Courier Parcel double
++
+ tell Lian covers North
+ tell Kai covers South
++deny Lian covers South
++
+ rule assign: ?p within ?z & ?c covers ?z -> ?c handles ?p
++action endShift: ?c covers ?z -> remove ?c covers ?z
++
+ ask Lian handles Fern
+ want Kai handles Fern

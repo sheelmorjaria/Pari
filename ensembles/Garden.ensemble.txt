@@ -1,0 +1,34 @@
+context Garden
+roles Person Event Place Source
+type Person circle
+type Event capsule
+type Place hexagon
+type Source box
+object Mei Person
+object Garden Place
+object Gauge Source
+object Rain Event
+object Sprinkler Event
+object Wet Event
+allow belief
+allow possible
+allow occurs
+allow if
+frame Mei Garden Gauge 2027-05-01T06:00Z 2027-05-01T07:00Z
+scope Forecast belief Mei
+  absent Dry Rain
+  if Shower Rain -> Wet
+end
+
+ensemble Dew in Forecast
+vary Rain Sprinkler Wet
+independent Rain 1/4
+independent Sprinkler 1/3
+independent Wet 1/2
+require Mechanism Rain | Sprinkler -> Wet
+require OnlySources Wet -> Rain | Sprinkler
+observe Patch Wet
+query Rainfall Rain
+query Watering Sprinkler
+query Both Rain & Sprinkler
+query Alone Rain given !Sprinkler

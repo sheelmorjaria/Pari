@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="923" height="1294" viewBox="0 0 923 1294">
+<rect x="12" y="12" width="899" height="96" rx="8" fill="#edf4fb" stroke="#734c92" stroke-width="1.8"/>
+<polygon points="24,49 32.8,49 35,52.3 37.2,49 46,49 46,67.7 38.3,67.7 35,71 31.7,67.7 24,67.7 24,54.5 27.3,54.5 27.3,64.4 31.7,64.4 31.7,53.4 24,53.4" fill="#734c92"/>
+<circle cx="81" cy="60" r="21" fill="#fffefa" stroke="#066756" stroke-width="1.6"/><polygon points="76.8,51.18 79.53,45.51 81,44.88 82.47,45.51 86.04,49.5 89.61,50.34 91.5,51.6 92.34,53.7 91.29,57.69 94.23,61.68 94.44,63.15 93.6,64.2 89.4,66.72 89.19,71.76 87.51,73.44 85.2,73.86 81,70.71 76.8,73.86 74.49,73.44 72.81,71.76 71.55,67.56 68.4,65.88 66.93,63.15 67.14,60.21 69.03,57.27 68.4,53.91 69.66,50.97 72.18,49.08" fill="#066756"/><polygon points="74.7,66.3 79.74,53.7 82.26,53.7 87.3,66.3 83.52,66.3 81,60 78.48,66.3" fill="#fffefa"/><circle cx="68.603" cy="72.397" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/><circle cx="63.465" cy="60" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/>
+<text x="177" y="60" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">XPeOrOvNoS</text>
+<text x="280" y="60" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Arg1</text>
+<rect x="320" y="20" width="579" height="80" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="725,71 733.8,49 738.2,49 747,71 740.4,71 736,60 731.6,71" fill="#006b59"/>
+<rect x="332" y="28" width="382" height="64" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="415,71 423.8,49 428.2,49 437,71 430.4,71 426,60 421.6,71" fill="#006b59"/>
+<text x="374" y="60" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Arg1</text>
+<rect x="448" y="36" width="254" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="553,49 559.6,49 564,60 568.4,49 575,49 566.2,71 561.8,71" fill="#006b59"/>
+<text x="501" y="60" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Permit</text>
+<text x="638" y="60" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Override</text>
+<rect x="758" y="36" width="129" height="48" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="770,49 792,49 792,71 785.4,71 785.4,55.6 770,55.6" fill="#006b59"/>
+<text x="839.5" y="60" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Storm</text>
+<rect x="12" y="120" width="151" height="48" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,138.5 29.5,133 40.5,133 46,138.5 46,155 24,155" fill="#25598c"/>
+<text x="104.5" y="144" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Islands</text>
+<rect x="12" y="180" width="107" height="48" rx="8" fill="#f4effa" stroke="#714b93" stroke-width="1.8"/>
+<polygon points="24,215 26.2,208.4 31.7,205.1 28.4,200.7 28.4,196.3 32.8,193 37.2,193 41.6,196.3 41.6,200.7 38.3,205.1 43.8,208.4 46,215" fill="#714b93"/>
+<text x="82.5" y="204" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Kim</text>
+<rect x="12" y="240" width="199" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,253 31.7,253 35,258.5 38.3,253 46,253 46,275 38.3,275 35,267.3 31.7,275 24,275" fill="#006b59"/>
+<text x="99" y="264" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Permit</text>
+<text x="174.5" y="264" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/2</text>
+<rect x="12" y="300" width="221" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,313 31.7,313 35,318.5 38.3,313 46,313 46,335 38.3,335 35,327.3 31.7,335 24,335" fill="#006b59"/>
+<text x="110" y="324" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Override</text>
+<text x="196.5" y="324" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/3</text>
+<rect x="12" y="360" width="188" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,373 31.7,373 35,378.5 38.3,373 46,373 46,395 38.3,395 35,387.3 31.7,395 24,395" fill="#006b59"/>
+<text x="93.5" y="384" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Storm</text>
+<text x="163.5" y="384" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/4</text>
+<rect x="12" y="420" width="177" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,433 31.7,433 35,438.5 38.3,433 46,433 46,455 38.3,455 35,447.3 31.7,455 24,455" fill="#006b59"/>
+<text x="88" y="444" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Reef</text>
+<text x="152.5" y="444" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/2</text>
+<rect x="12" y="480" width="221" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,493 31.7,493 35,498.5 38.3,493 46,493 46,515 38.3,515 35,507.3 31.7,515 24,515" fill="#006b59"/>
+<text x="110" y="504" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Headland</text>
+<text x="196.5" y="504" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/2</text>
+<rect x="12" y="540" width="177" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,553 31.7,553 35,558.5 38.3,553 46,553 46,575 38.3,575 35,567.3 31.7,575 24,575" fill="#006b59"/>
+<text x="88" y="564" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Cove</text>
+<text x="152.5" y="564" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/2</text>
+<rect x="12" y="600" width="268" height="78" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,628 33.9,628 46,639 33.9,650 24,650 36.1,639" fill="#006b59"/>
+<text x="88" y="639" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Near</text>
+<rect x="128" y="608" width="140" height="62" rx="12" fill="#fffefa" stroke="#734c92" stroke-width="1.4"/>
+<circle cx="163" cy="639" r="21" fill="#fffefa" stroke="#066756" stroke-width="1.6"/><polygon points="158.8,630.18 161.53,624.51 163,623.88 164.47,624.51 168.04,628.5 171.61,629.34 173.5,630.6 174.34,632.7 173.29,636.69 176.23,640.68 176.44,642.15 175.6,643.2 171.4,645.72 171.19,650.76 169.51,652.44 167.2,652.86 163,649.71 158.8,652.86 156.49,652.44 154.81,650.76 153.55,646.56 150.4,644.88 148.93,642.15 149.14,639.21 151.03,636.27 150.4,632.91 151.66,629.97 154.18,628.08" fill="#066756"/><polygon points="156.7,645.3 161.74,632.7 164.26,632.7 169.3,645.3 165.52,645.3 163,639 160.48,645.3" fill="#fffefa"/><circle cx="150.603" cy="651.397" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/><circle cx="145.465" cy="639" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/>
+<text x="226" y="639" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Reef</text>
+<rect x="12" y="690" width="301" height="78" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,718 33.9,718 46,729 33.9,740 24,740 36.1,729" fill="#006b59"/>
+<text x="82.5" y="729" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Far</text>
+<rect x="117" y="698" width="184" height="62" rx="12" fill="#fffefa" stroke="#734c92" stroke-width="1.4"/>
+<circle cx="152" cy="729" r="21" fill="#fffefa" stroke="#066756" stroke-width="1.6"/><polygon points="147.8,720.18 150.53,714.51 152,713.88 153.47,714.51 157.04,718.5 160.61,719.34 162.5,720.6 163.34,722.7 162.29,726.69 165.23,730.68 165.44,732.15 164.6,733.2 160.4,735.72 160.19,740.76 158.51,742.44 156.2,742.86 152,739.71 147.8,742.86 145.49,742.44 143.81,740.76 142.55,736.56 139.4,734.88 137.93,732.15 138.14,729.21 140.03,726.27 139.4,722.91 140.66,719.97 143.18,718.08" fill="#066756"/><polygon points="145.7,735.3 150.74,722.7 153.26,722.7 158.3,735.3 154.52,735.3 152,729 149.48,735.3" fill="#fffefa"/><circle cx="139.603" cy="741.397" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/><circle cx="134.465" cy="729" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/>
+<text x="237" y="729" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Headland</text>
+<rect x="12" y="780" width="279" height="78" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,808 33.9,808 46,819 33.9,830 24,830 36.1,819" fill="#006b59"/>
+<text x="93.5" y="819" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Inlet</text>
+<rect x="139" y="788" width="140" height="62" rx="12" fill="#fffefa" stroke="#734c92" stroke-width="1.4"/>
+<circle cx="174" cy="819" r="21" fill="#fffefa" stroke="#066756" stroke-width="1.6"/><polygon points="169.8,810.18 172.53,804.51 174,803.88 175.47,804.51 179.04,808.5 182.61,809.34 184.5,810.6 185.34,812.7 184.29,816.69 187.23,820.68 187.44,822.15 186.6,823.2 182.4,825.72 182.19,830.76 180.51,832.44 178.2,832.86 174,829.71 169.8,832.86 167.49,832.44 165.81,830.76 164.55,826.56 161.4,824.88 159.93,822.15 160.14,819.21 162.03,816.27 161.4,812.91 162.66,809.97 165.18,808.08" fill="#066756"/><polygon points="167.7,825.3 172.74,812.7 175.26,812.7 180.3,825.3 176.52,825.3 174,819 171.48,825.3" fill="#fffefa"/><circle cx="161.603" cy="831.397" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/><circle cx="156.465" cy="819" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/>
+<text x="237" y="819" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Cove</text>
+<rect x="12" y="870" width="305" height="64" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,895.4 29.5,891 40.5,891 46,895.4 46,900.9 38.3,905.3 38.3,913 31.7,913 31.7,902 39.4,898.7 39.4,896.5 30.6,896.5 30.6,899.8 24,899.8" fill="#25598c"/>
+<text x="88" y="902" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Trip</text>
+<rect x="128" y="878" width="177" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="211,913 219.8,891 224.2,891 233,913 226.4,913 222,902 217.6,913" fill="#006b59"/>
+<text x="170" y="902" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Near</text>
+<text x="268.5" y="902" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Far</text>
+<rect x="12" y="946" width="232" height="48" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,963.4 29.5,959 40.5,959 46,963.4 46,968.9 38.3,973.3 38.3,981 31.7,981 31.7,970 39.4,966.7 39.4,964.5 30.6,964.5 30.6,967.8 24,967.8" fill="#25598c"/>
+<text x="104.5" y="970" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Passage</text>
+<text x="196.5" y="970" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Inlet</text>
+<rect x="12" y="1006" width="162" height="48" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,1030 28.4,1025.6 32.8,1031.1 41.6,1019 46,1023.4 32.8,1041" fill="#a04423"/>
+<text x="110" y="1030" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Channels</text>
+<rect x="12" y="1066" width="316" height="64" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,1087 30.6,1091.4 35,1087 39.4,1091.4 46,1087 46,1103.5 40.5,1109 29.5,1109 24,1103.5" fill="#a04423"/>
+<text x="93.5" y="1098" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Joint</text>
+<rect x="139" y="1074" width="177" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="222,1087 244,1087 244,1093.6 226.4,1093.6 226.4,1102.4 244,1102.4 244,1109 222,1109" fill="#006b59"/>
+<text x="181" y="1098" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Trip</text>
+<text x="279.5" y="1098" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/8</text>
+<rect x="12" y="1142" width="374" height="80" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,1171 29.5,1171 32.8,1179.8 37.2,1179.8 40.5,1171 46,1171 37.2,1193 32.8,1193" fill="#a04423"/>
+<text x="88" y="1182" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Wind</text>
+<rect x="128" y="1150" width="246" height="64" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="200,1178.7 212.1,1178.7 212.1,1171 222,1182 212.1,1193 212.1,1185.3 200,1185.3" fill="#006b59"/>
+<text x="164.5" y="1182" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Far</text>
+<rect x="233" y="1158" width="129" height="48" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="245,1171 267,1171 267,1193 260.4,1193 260.4,1177.6 245,1177.6" fill="#006b59"/>
+<text x="314.5" y="1182" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Storm</text>
+<rect x="12" y="1234" width="199" height="48" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,1247 30.6,1251.4 35,1247 39.4,1251.4 46,1247 46,1260.2 24,1269" fill="#a04423"/>
+<text x="93.5" y="1258" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Trace</text>
+<text x="169" y="1258" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Trip</text>
+</svg>

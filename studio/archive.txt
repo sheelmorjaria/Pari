@@ -1,0 +1,17 @@
+lab Archive
+agent Ada
+agent Bo
+coin Pass 3/4
+coin Staff 1/2
+cause Entry Pass | Staff
+for Bo observe Closed !Staff
+ask Access Entry
+decide Visit Access ge 1/3
+
+validate AccessRules
+invariant Permit Entry -> Pass
+invariant Supervision Entry -> Staff
+for Ada expect Normal Access eq 3/8
+for Bo expect Closure Access eq 0
+possible Wait Staff & !Pass & !Entry
+justify Trace Access

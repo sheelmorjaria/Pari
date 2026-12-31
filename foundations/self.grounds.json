@@ -1,0 +1,1 @@
+{"goal":"Certified","observations":[],"assumptions":[],"rules":[{"id":"R1","if":["Certified"],"then":"Certified"}],"systems":[],"chains":[]}

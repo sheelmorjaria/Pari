@@ -1,0 +1,462 @@
+{
+  "format": "Pari 0.11 concept audit",
+  "base": "lab Short\nagent Ada\ncoin Rain 1/3\ncoin Cold 1/2\nask Both Rain & Cold\nask Still Rain & Cold given Cold\n\nvalidate Small\nexpect Rate Both eq 1/6\njustify Conditional Still",
+  "compact": "concept RaiCol = Rain & Cold\n\nlab Short\nagent Ada\ncoin Rain 1/3\ncoin Cold 1/2\nask Both RaiCol\nask Still RaiCol given Cold\n\nvalidate Small\nexpect Rate Both eq 1/6\njustify Conditional Still",
+  "csv": "split,Rain,Cold,outcome\ntrain,0,0,0\ntrain,0,1,0\ntrain,1,0,0\ntrain,1,1,1\ntrain,0,0,0\ntrain,0,1,0\ntrain,1,0,0\ntrain,1,1,1\ntrain,0,0,0\ntrain,0,1,0\ntrain,1,0,0\ntrain,1,1,1\ntest,0,0,0\ntest,0,1,0\ntest,1,0,0\ntest,1,1,1",
+  "definitions": [
+    {
+      "name": "RaiCol",
+      "params": [],
+      "body": [
+        "and",
+        "Rain",
+        "Cold"
+      ]
+    }
+  ],
+  "selection": [
+    {
+      "name": "RaiCol",
+      "uses": [
+        {
+          "path": [
+            4,
+            2
+          ],
+          "args": []
+        },
+        {
+          "path": [
+            5,
+            2,
+            1
+          ],
+          "args": []
+        }
+      ],
+      "definitionCost": 5,
+      "gain": -1
+    }
+  ],
+  "proof": {
+    "tree": true,
+    "text": true,
+    "geometry": true,
+    "symbols": true,
+    "report": true,
+    "protected": true,
+    "bindings": 1,
+    "cases": 4
+  },
+  "metrics": {
+    "structure": {
+      "before": 32,
+      "after": 33,
+      "saved": -1
+    },
+    "text": {
+      "before": 167,
+      "after": 187,
+      "saved": -20
+    },
+    "graphic": {
+      "before": 45,
+      "after": 56,
+      "saved": -11
+    },
+    "svgBytes": {
+      "before": 6285,
+      "after": 7773,
+      "saved": -1488
+    },
+    "sourceNodes": {
+      "before": 32,
+      "after": 28,
+      "saved": 4
+    },
+    "definitionNodes": 5,
+    "clauses": 2,
+    "references": 2,
+    "operations": {
+      "before": 2,
+      "after": 1,
+      "saved": 1
+    }
+  },
+  "explanation": [
+    {
+      "name": "RaiCol",
+      "instances": 4,
+      "contexts": [
+        {
+          "agent": "Ada",
+          "label": "RaiCol",
+          "args": [],
+          "fields": [
+            "Rain",
+            "Cold"
+          ],
+          "total": 4,
+          "yes": 1,
+          "reused": 2,
+          "positive": {
+            "id": "C4",
+            "values": {
+              "Rain": true,
+              "Cold": true
+            }
+          },
+          "negative": {
+            "id": "C1",
+            "values": {
+              "Rain": false,
+              "Cold": false
+            }
+          },
+          "sufficientTrue": {
+            "facts": {
+              "Rain": true,
+              "Cold": true
+            },
+            "completions": 1,
+            "tested": 4
+          },
+          "sufficientFalse": {
+            "facts": {
+              "Rain": false
+            },
+            "completions": 2,
+            "tested": 4
+          }
+        }
+      ],
+      "clauseNumbers": [
+        5,
+        6
+      ],
+      "operations": {
+        "before": 2,
+        "after": 1,
+        "saved": 1
+      },
+      "inputs": [
+        "Rain",
+        "Cold"
+      ],
+      "constant": false
+    }
+  ],
+  "checks": {
+    "format": "Pari validation 0.9",
+    "name": "Short",
+    "title": "Small",
+    "mode": "lab",
+    "domain": "all",
+    "ok": true,
+    "status": "pass",
+    "text": "lab Short\nagent Ada\ncoin Rain 1/3\ncoin Cold 1/2\nask Both Rain & Cold\nask Still Rain & Cold given Cold\n\nvalidate Small\nexpect Rate Both eq 1/6\njustify Conditional Still",
+    "runs": [
+      {
+        "agent": "Ada",
+        "status": "pass",
+        "verified": true,
+        "admissible": 4,
+        "retained": 4,
+        "mean": {},
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "Rate",
+            "op": "expect",
+            "statement": "expect Rate Both eq 1/6",
+            "status": "pass",
+            "message": "Both = 1/6.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Conditional",
+            "op": "justify",
+            "statement": "justify Conditional Still",
+            "status": "pass",
+            "message": "Still uses 1 of 2 cases. Matched mass 1/6 divided by eligible mass 1/2 gives 1/3.",
+            "witness": null,
+            "tests": 2
+          }
+        ],
+        "queries": [
+          {
+            "id": "Both",
+            "formula": "Rain & Cold",
+            "condition": null,
+            "p": "1/6",
+            "count": 4,
+            "yes": 1,
+            "numerator": "1/6",
+            "denominator": "1",
+            "examples": [
+              "C4"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Still",
+            "formula": "Rain & Cold",
+            "condition": "Cold",
+            "p": "1/3",
+            "count": 2,
+            "yes": 1,
+            "numerator": "1/6",
+            "denominator": "1/2",
+            "examples": [
+              "C4"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      }
+    ],
+    "exchange": {
+      "ledger": [],
+      "deliveries": []
+    }
+  },
+  "prediction": {
+    "train": 12,
+    "test": 4,
+    "features": [
+      "Rain",
+      "Cold"
+    ],
+    "repeat": 4,
+    "baseline": {
+      "feature": "Rain",
+      "concept": null,
+      "brier": 0.1328125,
+      "exact": "17/128",
+      "errors": 1,
+      "trainBrier": 0.1328125,
+      "trainExact": "17/128",
+      "leaves": [
+        {
+          "path": [
+            "!Rain"
+          ],
+          "train": 6,
+          "positive": 0,
+          "test": 2,
+          "probability": "1/8"
+        },
+        {
+          "path": [
+            "Rain"
+          ],
+          "train": 6,
+          "positive": 3,
+          "test": 2,
+          "probability": "1/2"
+        }
+      ]
+    },
+    "augmented": {
+      "feature": "RaiCol",
+      "concept": "RaiCol",
+      "brier": 0.016198347107438015,
+      "exact": "49/3025",
+      "errors": 0,
+      "trainBrier": 0.016198347107438015,
+      "trainExact": "49/3025",
+      "leaves": [
+        {
+          "path": [
+            "!RaiCol"
+          ],
+          "train": 9,
+          "positive": 0,
+          "test": 3,
+          "probability": "1/11"
+        },
+        {
+          "path": [
+            "RaiCol"
+          ],
+          "train": 3,
+          "positive": 3,
+          "test": 1,
+          "probability": "4/5"
+        }
+      ]
+    },
+    "tree": {
+      "feature": "Rain",
+      "concept": null,
+      "brier": 0.0278125,
+      "exact": "89/3200",
+      "errors": 0,
+      "trainBrier": 0.0278125,
+      "trainExact": "89/3200",
+      "leaves": [
+        {
+          "path": [
+            "!Rain"
+          ],
+          "train": 6,
+          "positive": 0,
+          "test": 2,
+          "probability": "1/8"
+        },
+        {
+          "path": [
+            "Rain",
+            "!Cold"
+          ],
+          "train": 3,
+          "positive": 0,
+          "test": 1,
+          "probability": "1/5"
+        },
+        {
+          "path": [
+            "Rain",
+            "Cold"
+          ],
+          "train": 3,
+          "positive": 3,
+          "test": 1,
+          "probability": "4/5"
+        }
+      ]
+    },
+    "expanded": {
+      "feature": "Rain & Cold",
+      "concept": null,
+      "brier": 0.016198347107438015,
+      "exact": "49/3025",
+      "errors": 0,
+      "trainBrier": 0.016198347107438015,
+      "trainExact": "49/3025",
+      "leaves": [
+        {
+          "path": [
+            "!Rain & Cold"
+          ],
+          "train": 9,
+          "positive": 0,
+          "test": 3,
+          "probability": "1/11"
+        },
+        {
+          "path": [
+            "Rain & Cold"
+          ],
+          "train": 3,
+          "positive": 3,
+          "test": 1,
+          "probability": "4/5"
+        }
+      ]
+    },
+    "gain": 0.11661415289256198,
+    "gainExact": "45153/387200",
+    "status": "improved",
+    "candidates": [
+      {
+        "name": "RaiCol",
+        "usable": true,
+        "reason": "",
+        "bindings": 1,
+        "model": {
+          "feature": "RaiCol",
+          "concept": "RaiCol",
+          "brier": 0.016198347107438015,
+          "exact": "49/3025",
+          "errors": 0,
+          "trainBrier": 0.016198347107438015,
+          "trainExact": "49/3025",
+          "leaves": [
+            {
+              "path": [
+                "!RaiCol"
+              ],
+              "train": 9,
+              "positive": 0,
+              "test": 3,
+              "probability": "1/11"
+            },
+            {
+              "path": [
+                "RaiCol"
+              ],
+              "train": 3,
+              "positive": 3,
+              "test": 1,
+              "probability": "4/5"
+            }
+          ]
+        },
+        "gain": 0.11661415289256198,
+        "gainExact": "45153/387200",
+        "status": "improved"
+      }
+    ],
+    "predictions": [
+      {
+        "line": 14,
+        "actual": 0,
+        "baseline": 0.125,
+        "augmented": 0.09090909090909091,
+        "tree": 0.125,
+        "expanded": 0.09090909090909091
+      },
+      {
+        "line": 15,
+        "actual": 0,
+        "baseline": 0.125,
+        "augmented": 0.09090909090909091,
+        "tree": 0.125,
+        "expanded": 0.09090909090909091
+      },
+      {
+        "line": 16,
+        "actual": 0,
+        "baseline": 0.5,
+        "augmented": 0.09090909090909091,
+        "tree": 0.2,
+        "expanded": 0.09090909090909091
+      },
+      {
+        "line": 17,
+        "actual": 1,
+        "baseline": 0.5,
+        "augmented": 0.8,
+        "tree": 0.8,
+        "expanded": 0.8
+      }
+    ],
+    "verified": true,
+    "warnings": [
+      "Fewer than eight test rows. Results may be particularly unstable.",
+      "4 of 4 test rows repeat training input combinations. This is not a test solely on new combinations."
+    ]
+  },
+  "diagnostics": {
+    "clauses": 2,
+    "sites": 2,
+    "pairs": 0,
+    "patterns": 1,
+    "returned": 1,
+    "truncated": false,
+    "limits": {
+      "params": 4,
+      "candidates": 64,
+      "selected": 8,
+      "definitions": 64,
+      "pairs": 8192,
+      "perShape": 128,
+      "patterns": 2048
+    }
+  },
+  "automatic": []
+}

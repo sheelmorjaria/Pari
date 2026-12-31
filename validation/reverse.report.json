@@ -1,0 +1,115 @@
+{
+  "format": "Pari validation 0.9",
+  "name": "Crossing",
+  "title": "Direction",
+  "mode": "ensemble",
+  "domain": "all",
+  "ok": false,
+  "status": "fail",
+  "text": "context Harbour\nroles Person Event Place Record\ntype Person circle\ntype Event capsule\ntype Place hexagon\ntype Record box\nobject Noor Person\nobject Ivo Person\nobject Quay Place\nobject Tower Place\nobject Log Record\nobject Radio Record\nobject Open Event\nobject Leave Event\nallow occurs\nallow if\nallow possible\nallow plan\nallow belief\nallow report\nframe Noor Quay Log 2027-01-01T08:00Z 2027-01-01T09:00Z\nhappens S1 Open\nabsent S2 Leave\nscope Tide possible\n  take Open\n  if Pass Open -> Leave\nend\nscope Route plan Noor\n  happens S5 Leave\nend\nscope Tower belief Ivo\n  frame Ivo Tower Radio 2027-01-01T08:00Z 2027-01-01T08:30Z\n  happens S3 Leave\n  scope Echo belief Noor\n    absent S4 Leave\n  end\nend\n\nensemble Crossing in Tower\nvary Open Leave\nmass 00 2\nmass 01 0\nmass 10 3\nmass 11 5\nrequire Passage Open -> Leave\nquery Departure Leave\nquery ThroughGate Leave given Open\nquery Waiting Open & !Leave\n\nvalidate Direction\ninvariant Safety Leave -> Open\npossible Waiting Open & !Leave\nequivalent Contrapositive Leave -> Open == !Open -> !Leave\njustify Evidence Departure",
+  "runs": [
+    {
+      "agent": "Ivo",
+      "status": "fail",
+      "verified": true,
+      "admissible": 3,
+      "retained": 3,
+      "mean": {},
+      "evidenceMass": null,
+      "checks": [
+        {
+          "id": "Safety",
+          "op": "invariant",
+          "statement": "invariant Safety Leave -> Open",
+          "status": "fail",
+          "message": "1 counterexample(s). First 01.",
+          "witness": {
+            "id": "01",
+            "values": {
+              "Open": false,
+              "Leave": true
+            },
+            "ranges": {},
+            "mass": "0",
+            "actual": false,
+            "comparison": null
+          },
+          "tests": 3
+        },
+        {
+          "id": "Waiting",
+          "op": "possible",
+          "statement": "possible Waiting Open & !Leave",
+          "status": "fail",
+          "message": "No satisfying case in this population.",
+          "witness": null,
+          "tests": 3
+        },
+        {
+          "id": "Contrapositive",
+          "op": "equivalent",
+          "statement": "equivalent Contrapositive Leave -> Open == !Open -> !Leave",
+          "status": "pass",
+          "message": "All 3 cases agree.",
+          "witness": null,
+          "tests": 3
+        },
+        {
+          "id": "Evidence",
+          "op": "justify",
+          "statement": "justify Evidence Departure",
+          "status": "pass",
+          "message": "Departure uses 2 of 3 cases. Matched mass 5/7 divided by eligible mass 1 gives 5/7.",
+          "witness": null,
+          "tests": 3
+        }
+      ],
+      "queries": [
+        {
+          "id": "Departure",
+          "formula": "Leave",
+          "condition": null,
+          "p": "5/7",
+          "count": 3,
+          "yes": 2,
+          "numerator": "5/7",
+          "denominator": "1",
+          "examples": [
+            "01",
+            "11"
+          ],
+          "verified": true
+        },
+        {
+          "id": "ThroughGate",
+          "formula": "Leave",
+          "condition": "Open",
+          "p": "1",
+          "count": 1,
+          "yes": 1,
+          "numerator": "5/7",
+          "denominator": "5/7",
+          "examples": [
+            "11"
+          ],
+          "verified": true
+        },
+        {
+          "id": "Waiting",
+          "formula": "Open & !Leave",
+          "condition": null,
+          "p": "0",
+          "count": 3,
+          "yes": 0,
+          "numerator": "0",
+          "denominator": "1",
+          "examples": [],
+          "verified": true
+        }
+      ],
+      "decisions": [],
+      "warnings": []
+    }
+  ],
+  "exchange": null
+}

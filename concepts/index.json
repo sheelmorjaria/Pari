@@ -1,0 +1,553 @@
+[
+  {
+    "id": "access",
+    "source": "automatic",
+    "terms": [
+      "BadTraNoSu"
+    ],
+    "counts": {
+      "structure": {
+        "before": 114,
+        "after": 92,
+        "saved": 22
+      },
+      "text": {
+        "before": 648,
+        "after": 591,
+        "saved": 57
+      },
+      "graphic": {
+        "before": 167,
+        "after": 153,
+        "saved": 14
+      },
+      "svgBytes": {
+        "before": 22214,
+        "after": 21463,
+        "saved": 751
+      },
+      "sourceNodes": {
+        "before": 114,
+        "after": 84,
+        "saved": 30
+      },
+      "definitionNodes": 8,
+      "clauses": 6,
+      "references": 6,
+      "operations": {
+        "before": 18,
+        "after": 3,
+        "saved": 15
+      }
+    },
+    "score": [
+      24,
+      8,
+      0.09693877551020408,
+      0.06895727040816327,
+      0.0066540642722117205,
+      0.0066540642722117205
+    ],
+    "status": "improved"
+  },
+  {
+    "id": "shift",
+    "source": "automatic",
+    "terms": [
+      "BadTraNoSu"
+    ],
+    "counts": {
+      "structure": {
+        "before": 114,
+        "after": 92,
+        "saved": 22
+      },
+      "text": {
+        "before": 648,
+        "after": 591,
+        "saved": 57
+      },
+      "graphic": {
+        "before": 167,
+        "after": 153,
+        "saved": 14
+      },
+      "svgBytes": {
+        "before": 22214,
+        "after": 21463,
+        "saved": 751
+      },
+      "sourceNodes": {
+        "before": 114,
+        "after": 84,
+        "saved": 30
+      },
+      "definitionNodes": 8,
+      "clauses": 6,
+      "references": 6,
+      "operations": {
+        "before": 18,
+        "after": 3,
+        "saved": 15
+      }
+    },
+    "score": [
+      24,
+      8,
+      0.2576530612244898,
+      0.25645727040816324,
+      0.3490453686200378,
+      0.3490453686200378
+    ],
+    "status": "worse"
+  },
+  {
+    "id": "tie",
+    "source": "automatic",
+    "terms": [
+      "BadTraNoSu"
+    ],
+    "counts": {
+      "structure": {
+        "before": 114,
+        "after": 92,
+        "saved": 22
+      },
+      "text": {
+        "before": 648,
+        "after": 591,
+        "saved": 57
+      },
+      "graphic": {
+        "before": 167,
+        "after": 153,
+        "saved": 14
+      },
+      "svgBytes": {
+        "before": 22214,
+        "after": 21463,
+        "saved": 751
+      },
+      "sourceNodes": {
+        "before": 114,
+        "after": 84,
+        "saved": 30
+      },
+      "definitionNodes": 8,
+      "clauses": 6,
+      "references": 6,
+      "operations": {
+        "before": 18,
+        "after": 3,
+        "saved": 15
+      }
+    },
+    "score": [
+      24,
+      8,
+      0.00510204081632653,
+      0.00510204081632653,
+      0.00510204081632653,
+      0.00510204081632653
+    ],
+    "status": "tie"
+  },
+  {
+    "id": "signals",
+    "source": "automatic",
+    "terms": [
+      "XPeOrOvNoS"
+    ],
+    "counts": {
+      "structure": {
+        "before": 113,
+        "after": 99,
+        "saved": 14
+      },
+      "text": {
+        "before": 537,
+        "after": 506,
+        "saved": 31
+      },
+      "graphic": {
+        "before": 163,
+        "after": 159,
+        "saved": 4
+      },
+      "svgBytes": {
+        "before": 21785,
+        "after": 22495,
+        "saved": -710
+      },
+      "sourceNodes": {
+        "before": 113,
+        "after": 88,
+        "saved": 25
+      },
+      "definitionNodes": 11,
+      "clauses": 5,
+      "references": 5,
+      "operations": {
+        "before": 20,
+        "after": 20,
+        "saved": 0
+      }
+    },
+    "score": [
+      128,
+      128,
+      0.11730945821854913,
+      0.04726011292541648,
+      0.0003496790746564824,
+      0.0003496790746564824
+    ],
+    "status": "improved"
+  },
+  {
+    "id": "islands",
+    "source": "transferred",
+    "terms": [
+      "XPeOrOvNoS"
+    ],
+    "counts": {
+      "structure": {
+        "before": 76,
+        "after": 72,
+        "saved": 4
+      },
+      "text": {
+        "before": 391,
+        "after": 398,
+        "saved": -7
+      },
+      "graphic": {
+        "before": 109,
+        "after": 115,
+        "saved": -6
+      },
+      "svgBytes": {
+        "before": 14613,
+        "after": 16152,
+        "saved": -1539
+      },
+      "sourceNodes": {
+        "before": 76,
+        "after": 61,
+        "saved": 15
+      },
+      "definitionNodes": 11,
+      "clauses": 3,
+      "references": 3,
+      "operations": {
+        "before": 12,
+        "after": 12,
+        "saved": 0
+      }
+    },
+    "score": [
+      32,
+      32,
+      0.11882716049382716,
+      0.05154320987654321,
+      0.003966039540816327,
+      0.003966039540816327
+    ],
+    "status": "improved"
+  },
+  {
+    "id": "rehearsal",
+    "source": "automatic",
+    "terms": [
+      "BadTraNoSu",
+      "PoOrSpNoFa"
+    ],
+    "counts": {
+      "structure": {
+        "before": 127,
+        "after": 103,
+        "saved": 24
+      },
+      "text": {
+        "before": 638,
+        "after": 607,
+        "saved": 31
+      },
+      "graphic": {
+        "before": 187,
+        "after": 179,
+        "saved": 8
+      },
+      "svgBytes": {
+        "before": 24847,
+        "after": 25454,
+        "saved": -607
+      },
+      "sourceNodes": {
+        "before": 127,
+        "after": 87,
+        "saved": 40
+      },
+      "definitionNodes": 16,
+      "clauses": 8,
+      "references": 8,
+      "operations": {
+        "before": 24,
+        "after": 6,
+        "saved": 18
+      }
+    },
+    "score": [
+      24,
+      8,
+      0.09693877551020408,
+      0.06895727040816327,
+      0.0066540642722117205,
+      0.0066540642722117205
+    ],
+    "status": "improved"
+  },
+  {
+    "id": "short",
+    "source": "automatic",
+    "terms": [],
+    "counts": {
+      "structure": {
+        "before": 32,
+        "after": 32,
+        "saved": 0
+      },
+      "text": {
+        "before": 167,
+        "after": 167,
+        "saved": 0
+      },
+      "graphic": {
+        "before": 45,
+        "after": 45,
+        "saved": 0
+      },
+      "svgBytes": {
+        "before": 6285,
+        "after": 6285,
+        "saved": 0
+      },
+      "sourceNodes": {
+        "before": 32,
+        "after": 32,
+        "saved": 0
+      },
+      "definitionNodes": 0,
+      "clauses": 0,
+      "references": 0,
+      "operations": {
+        "before": 0,
+        "after": 0,
+        "saved": 0
+      }
+    },
+    "score": [
+      12,
+      4,
+      0.1328125,
+      0.0278125,
+      0.1328125,
+      0.1328125
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "manual",
+    "source": "selected",
+    "terms": [
+      "RaiCol"
+    ],
+    "counts": {
+      "structure": {
+        "before": 32,
+        "after": 33,
+        "saved": -1
+      },
+      "text": {
+        "before": 167,
+        "after": 187,
+        "saved": -20
+      },
+      "graphic": {
+        "before": 45,
+        "after": 56,
+        "saved": -11
+      },
+      "svgBytes": {
+        "before": 6285,
+        "after": 7773,
+        "saved": -1488
+      },
+      "sourceNodes": {
+        "before": 32,
+        "after": 28,
+        "saved": 4
+      },
+      "definitionNodes": 5,
+      "clauses": 2,
+      "references": 2,
+      "operations": {
+        "before": 2,
+        "after": 1,
+        "saved": 1
+      }
+    },
+    "score": [
+      12,
+      4,
+      0.1328125,
+      0.0278125,
+      0.016198347107438015,
+      0.016198347107438015
+    ],
+    "status": "improved"
+  },
+  {
+    "id": "none",
+    "source": "automatic",
+    "terms": [],
+    "counts": {
+      "structure": {
+        "before": 31,
+        "after": 31,
+        "saved": 0
+      },
+      "text": {
+        "before": 155,
+        "after": 155,
+        "saved": 0
+      },
+      "graphic": {
+        "before": 44,
+        "after": 44,
+        "saved": 0
+      },
+      "svgBytes": {
+        "before": 6029,
+        "after": 6029,
+        "saved": 0
+      },
+      "sourceNodes": {
+        "before": 31,
+        "after": 31,
+        "saved": 0
+      },
+      "definitionNodes": 0,
+      "clauses": 0,
+      "references": 0,
+      "operations": {
+        "before": 0,
+        "after": 0,
+        "saved": 0
+      }
+    },
+    "score": null,
+    "status": "none"
+  },
+  {
+    "id": "failed",
+    "source": "automatic",
+    "terms": [
+      "BadTraNoSu"
+    ],
+    "counts": {
+      "structure": {
+        "before": 114,
+        "after": 92,
+        "saved": 22
+      },
+      "text": {
+        "before": 662,
+        "after": 605,
+        "saved": 57
+      },
+      "graphic": {
+        "before": 167,
+        "after": 153,
+        "saved": 14
+      },
+      "svgBytes": {
+        "before": 22220,
+        "after": 21469,
+        "saved": 751
+      },
+      "sourceNodes": {
+        "before": 114,
+        "after": 84,
+        "saved": 30
+      },
+      "definitionNodes": 8,
+      "clauses": 6,
+      "references": 6,
+      "operations": {
+        "before": 18,
+        "after": 3,
+        "saved": 15
+      }
+    },
+    "score": [
+      24,
+      8,
+      0.09693877551020408,
+      0.06895727040816327,
+      0.0066540642722117205,
+      0.0066540642722117205
+    ],
+    "status": "improved"
+  },
+  {
+    "id": "renamed",
+    "source": "renamed",
+    "terms": [
+      "Cleared"
+    ],
+    "counts": {
+      "structure": {
+        "before": 114,
+        "after": 92,
+        "saved": 22
+      },
+      "text": {
+        "before": 648,
+        "after": 570,
+        "saved": 78
+      },
+      "graphic": {
+        "before": 167,
+        "after": 153,
+        "saved": 14
+      },
+      "svgBytes": {
+        "before": 22214,
+        "after": 21463,
+        "saved": 751
+      },
+      "sourceNodes": {
+        "before": 114,
+        "after": 84,
+        "saved": 30
+      },
+      "definitionNodes": 8,
+      "clauses": 6,
+      "references": 6,
+      "operations": {
+        "before": 18,
+        "after": 3,
+        "saved": 15
+      }
+    },
+    "score": [
+      24,
+      8,
+      0.09693877551020408,
+      0.06895727040816327,
+      0.0066540642722117205,
+      0.0066540642722117205
+    ],
+    "status": "improved"
+  }
+]

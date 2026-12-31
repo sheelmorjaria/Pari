@@ -1,0 +1,13 @@
+# pack greenhouse@0.6
+type Thing circle
+type Container box extends Thing
+type SeedTray capsule extends Container
+type Region hexagon extends Thing
+type House diamond extends Region
+relation inside Thing Region solid
+relation locatedIn Thing House double
+relation monitored Container House dashed
+relation needsMonitor Container House dashed
+rule nest: ?a inside ?b & ?b inside ?c & ?a != ?c -> ?a inside ?c
+rule houseLocation: ?a inside ?b & ?b locatedIn ?h -> ?a locatedIn ?h
+action monitor: ?t needsMonitor ?h & ?t locatedIn ?h -> remove ?t needsMonitor ?h & add ?t monitored ?h

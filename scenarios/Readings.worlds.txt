@@ -1,0 +1,28 @@
+context Readings
+roles Person Event Place Record
+type Person circle
+type Event capsule
+type Place hexagon
+type Record box
+object Noor Person
+object Ivo Person
+object Quay Place
+object Tower Place
+object Log Record
+object Radio Record
+object Open Event
+object Leave Event
+allow occurs
+allow if
+allow possible
+allow plan
+allow belief
+allow report
+frame Noor Quay Log 2027-01-01T08:00Z 2027-01-01T09:00Z
+happens S1 Open
+scope Inside belief Ivo
+  if Pass Open -> Leave
+end
+scope Outside belief Ivo when Open
+  happens S3 Leave
+end

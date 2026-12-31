@@ -1,0 +1,394 @@
+{
+  "format": "Pari 0.10 decision",
+  "source": "lab Wind\nagent Ada\nagent Bo\nuniform Wind 0 10 mps\nthreshold Halt Wind gt 6\nfor Bo do Wind 6\nask Stop Halt\n\nvalidate Trigger\nfor Ada expect Area Stop eq 2/5\nfor Bo expect Limit Stop eq 1\njustify Trace Stop",
+  "review": {
+    "source": "lab Wind\nagent Ada\nagent Bo\nuniform Wind 0 10 mps\nthreshold Halt Wind gt 6\nfor Bo do Wind 6\nask Stop Halt\n\nvalidate Trigger\nfor Ada expect Area Stop eq 2/5\nfor Bo expect Limit Stop eq 1\njustify Trace Stop",
+    "status": "fail",
+    "summary": "One tested revision passes every check without a vacuous implication. Review the changed cases.",
+    "warnings": [],
+    "diagnostics": [
+      "Bo / Limit · fail. Stop = 0."
+    ],
+    "conflicts": [],
+    "vacuous": [],
+    "redundant": [],
+    "examined": 5,
+    "limit": 32,
+    "skipped": 0,
+    "truncated": false,
+    "tied": [],
+    "distinguish": "",
+    "probe": null,
+    "candidates": [
+      {
+        "line": 5,
+        "before": "threshold Halt Wind gt 6",
+        "after": "threshold Halt Wind ge 6",
+        "note": "Compare the same measurement at the same cutoff with ge. All agents pass the protected tests.",
+        "id": "R1",
+        "status": "pass",
+        "score": 1,
+        "safe": true,
+        "gained": [
+          "Bo / Limit"
+        ],
+        "lost": [],
+        "remaining": [],
+        "vacuous": [],
+        "changes": [
+          "Bo / Stop 0 → 1"
+        ],
+        "witness": "Ada / Wind in {6}. Current gives Halt=no. Trial gives Halt=yes."
+      },
+      {
+        "line": 5,
+        "before": "threshold Halt Wind gt 6",
+        "after": "threshold Halt Wind le 6",
+        "note": "Compare the same measurement at the same cutoff with le. Earlier checks regress.",
+        "id": "R3",
+        "status": "fail",
+        "score": 0,
+        "safe": false,
+        "gained": [
+          "Bo / Limit"
+        ],
+        "lost": [
+          "Ada / Area"
+        ],
+        "remaining": [
+          "Ada / Area · fail"
+        ],
+        "vacuous": [],
+        "changes": [
+          "Ada / Stop 2/5 → 3/5",
+          "Bo / Stop 0 → 1"
+        ],
+        "witness": "Ada / Wind in {0}. Current gives Halt=no. Trial gives Halt=yes."
+      },
+      {
+        "line": 5,
+        "before": "threshold Halt Wind gt 6",
+        "after": "threshold Halt Wind eq 6",
+        "note": "Compare the same measurement at the same cutoff with eq. Earlier checks regress.",
+        "id": "R4",
+        "status": "fail",
+        "score": 0,
+        "safe": false,
+        "gained": [
+          "Bo / Limit"
+        ],
+        "lost": [
+          "Ada / Area"
+        ],
+        "remaining": [
+          "Ada / Area · fail"
+        ],
+        "vacuous": [],
+        "changes": [
+          "Ada / Stop 2/5 → 0",
+          "Bo / Stop 0 → 1"
+        ],
+        "witness": "Ada / Wind in {6}. Current gives Halt=no. Trial gives Halt=yes."
+      },
+      {
+        "line": 5,
+        "before": "threshold Halt Wind gt 6",
+        "after": "threshold Halt Wind lt 6",
+        "note": "Compare the same measurement at the same cutoff with lt. Earlier checks regress.",
+        "id": "R2",
+        "status": "fail",
+        "score": -1,
+        "safe": false,
+        "gained": [],
+        "lost": [
+          "Ada / Area"
+        ],
+        "remaining": [
+          "Ada / Area · fail",
+          "Bo / Limit · fail"
+        ],
+        "vacuous": [],
+        "changes": [
+          "Ada / Stop 2/5 → 3/5"
+        ],
+        "witness": "Ada / Wind in {0}. Current gives Halt=no. Trial gives Halt=yes."
+      },
+      {
+        "line": 5,
+        "before": "threshold Halt Wind gt 6",
+        "after": "threshold Halt Wind ne 6",
+        "note": "Compare the same measurement at the same cutoff with ne. Earlier checks regress.",
+        "id": "R5",
+        "status": "fail",
+        "score": -1,
+        "safe": false,
+        "gained": [],
+        "lost": [
+          "Ada / Area"
+        ],
+        "remaining": [
+          "Ada / Area · fail",
+          "Bo / Limit · fail"
+        ],
+        "vacuous": [],
+        "changes": [
+          "Ada / Stop 2/5 → 1"
+        ],
+        "witness": "Ada / Wind in {0}. Current gives Halt=no. Trial gives Halt=yes."
+      }
+    ]
+  },
+  "id": "R1",
+  "accepted": "lab Wind\nagent Ada\nagent Bo\nuniform Wind 0 10 mps\nthreshold Halt Wind ge 6\nfor Bo do Wind 6\nask Stop Halt\n\nvalidate Trigger\nfor Ada expect Area Stop eq 2/5\nfor Bo expect Limit Stop eq 1\njustify Trace Stop",
+  "comparison": {
+    "name": "Wind",
+    "format": "Pari 0.10 comparison",
+    "clauses": 11,
+    "entries": 15,
+    "readings": [
+      {
+        "mode": "labels",
+        "marks": 60,
+        "frames": 17,
+        "labels": 26
+      },
+      {
+        "mode": "symbols",
+        "marks": 96,
+        "frames": 17,
+        "labels": 0
+      }
+    ],
+    "status": "pass",
+    "roundTrip": true
+  },
+  "before": {
+    "format": "Pari validation 0.9",
+    "name": "Wind",
+    "title": "Trigger",
+    "mode": "lab",
+    "domain": "all",
+    "ok": false,
+    "status": "fail",
+    "text": "lab Wind\nagent Ada\nagent Bo\nuniform Wind 0 10 mps\nthreshold Halt Wind gt 6\nfor Bo do Wind 6\nask Stop Halt\n\nvalidate Trigger\nfor Ada expect Area Stop eq 2/5\nfor Bo expect Limit Stop eq 1\njustify Trace Stop",
+    "runs": [
+      {
+        "agent": "Ada",
+        "status": "pass",
+        "verified": true,
+        "admissible": 5,
+        "retained": 5,
+        "mean": {
+          "Wind": "5"
+        },
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "Area",
+            "op": "expect",
+            "statement": "for Ada expect Area Stop eq 2/5",
+            "status": "pass",
+            "message": "Stop = 2/5.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Trace",
+            "op": "justify",
+            "statement": "justify Trace Stop",
+            "status": "pass",
+            "message": "Stop uses 2 of 5 cases. Matched mass 2/5 divided by eligible mass 1 gives 2/5.",
+            "witness": null,
+            "tests": 5
+          }
+        ],
+        "queries": [
+          {
+            "id": "Stop",
+            "formula": "Halt",
+            "condition": null,
+            "p": "2/5",
+            "count": 5,
+            "yes": 2,
+            "numerator": "2/5",
+            "denominator": "1",
+            "examples": [
+              "C4",
+              "C5"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      },
+      {
+        "agent": "Bo",
+        "status": "fail",
+        "verified": true,
+        "admissible": 1,
+        "retained": 1,
+        "mean": {
+          "Wind": "6"
+        },
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "Limit",
+            "op": "expect",
+            "statement": "for Bo expect Limit Stop eq 1",
+            "status": "fail",
+            "message": "Stop = 0.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Trace",
+            "op": "justify",
+            "statement": "justify Trace Stop",
+            "status": "pass",
+            "message": "Stop uses 0 of 1 cases. Matched mass 0 divided by eligible mass 1 gives 0.",
+            "witness": null,
+            "tests": 1
+          }
+        ],
+        "queries": [
+          {
+            "id": "Stop",
+            "formula": "Halt",
+            "condition": null,
+            "p": "0",
+            "count": 1,
+            "yes": 0,
+            "numerator": "0",
+            "denominator": "1",
+            "examples": [],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      }
+    ],
+    "exchange": {
+      "ledger": [],
+      "deliveries": []
+    }
+  },
+  "after": {
+    "format": "Pari validation 0.9",
+    "name": "Wind",
+    "title": "Trigger",
+    "mode": "lab",
+    "domain": "all",
+    "ok": true,
+    "status": "pass",
+    "text": "lab Wind\nagent Ada\nagent Bo\nuniform Wind 0 10 mps\nthreshold Halt Wind ge 6\nfor Bo do Wind 6\nask Stop Halt\n\nvalidate Trigger\nfor Ada expect Area Stop eq 2/5\nfor Bo expect Limit Stop eq 1\njustify Trace Stop",
+    "runs": [
+      {
+        "agent": "Ada",
+        "status": "pass",
+        "verified": true,
+        "admissible": 5,
+        "retained": 5,
+        "mean": {
+          "Wind": "5"
+        },
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "Area",
+            "op": "expect",
+            "statement": "for Ada expect Area Stop eq 2/5",
+            "status": "pass",
+            "message": "Stop = 2/5.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Trace",
+            "op": "justify",
+            "statement": "justify Trace Stop",
+            "status": "pass",
+            "message": "Stop uses 3 of 5 cases. Matched mass 2/5 divided by eligible mass 1 gives 2/5.",
+            "witness": null,
+            "tests": 5
+          }
+        ],
+        "queries": [
+          {
+            "id": "Stop",
+            "formula": "Halt",
+            "condition": null,
+            "p": "2/5",
+            "count": 5,
+            "yes": 3,
+            "numerator": "2/5",
+            "denominator": "1",
+            "examples": [
+              "C3",
+              "C4",
+              "C5"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      },
+      {
+        "agent": "Bo",
+        "status": "pass",
+        "verified": true,
+        "admissible": 1,
+        "retained": 1,
+        "mean": {
+          "Wind": "6"
+        },
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "Limit",
+            "op": "expect",
+            "statement": "for Bo expect Limit Stop eq 1",
+            "status": "pass",
+            "message": "Stop = 1.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Trace",
+            "op": "justify",
+            "statement": "justify Trace Stop",
+            "status": "pass",
+            "message": "Stop uses 1 of 1 cases. Matched mass 1 divided by eligible mass 1 gives 1.",
+            "witness": null,
+            "tests": 1
+          }
+        ],
+        "queries": [
+          {
+            "id": "Stop",
+            "formula": "Halt",
+            "condition": null,
+            "p": "1",
+            "count": 1,
+            "yes": 1,
+            "numerator": "1",
+            "denominator": "1",
+            "examples": [
+              "C1"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      }
+    ],
+    "exchange": {
+      "ledger": [],
+      "deliveries": []
+    }
+  }
+}

@@ -1,0 +1,24 @@
+# pack containment@0.6
+type Thing circle
+type Region hexagon extends Thing
+type Place hexagon extends Region
+type Room box extends Place
+type Site diamond extends Place
+type House diamond extends Region
+
+object Loft Room
+object Mill Site
+object Valley Place
+object Glass House
+
+relation inside Thing Region solid
+
+tell Loft inside Mill
+tell Mill inside Valley
+tell Glass inside Mill
+deny Valley inside Mill
+
+rule nest: ?a inside ?b & ?b inside ?c & ?a != ?c -> ?a inside ?c
+action detach: ?x inside ?y -> remove ?x inside ?y
+
+ask Loft inside Valley

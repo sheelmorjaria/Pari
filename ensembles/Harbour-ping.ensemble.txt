@@ -1,0 +1,50 @@
+context Harbour
+roles Person Event Place Record
+type Person circle
+type Event capsule
+type Place hexagon
+type Record box
+object Noor Person
+object Ivo Person
+object Quay Place
+object Tower Place
+object Log Record
+object Radio Record
+object Open Event
+object Leave Event
+allow occurs
+allow if
+allow possible
+allow plan
+allow belief
+allow report
+frame Noor Quay Log 2027-01-01T08:00Z 2027-01-01T09:00Z
+happens S1 Open
+absent S2 Leave
+scope Tide possible
+  take Open
+  if Pass Open -> Leave
+end
+scope Route plan Noor
+  happens S5 Leave
+end
+scope Tower belief Ivo
+  frame Ivo Tower Radio 2027-01-01T08:00Z 2027-01-01T08:30Z
+  happens S3 Leave
+  scope Echo belief Noor
+    absent S4 Leave
+  end
+end
+
+ensemble Crossing in Tower
+vary Open Leave
+mass 00 2
+mass 01 0
+mass 10 3
+mass 11 5
+require Passage Leave -> Open
+query Departure Leave
+query ThroughGate Leave given Open
+query Waiting Open & !Leave
+report Manifest 2 !Leave
+sense Ping Leave 3/4 1/4

@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "Site21-Archive",
+    "source": "Site21",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site21-Direct",
+    "source": "Site21",
+    "phase": "check",
+    "bits": "111110",
+    "success": 1
+  },
+  {
+    "id": "Site21-Compact",
+    "source": "Site21",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site21-Compiled",
+    "source": "Site21",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site21-Scout",
+    "source": "Site21",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site21-Consensus",
+    "source": "Site21",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site22-Archive",
+    "source": "Site22",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site22-Direct",
+    "source": "Site22",
+    "phase": "check",
+    "bits": "110010",
+    "success": 1
+  },
+  {
+    "id": "Site22-Compact",
+    "source": "Site22",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site22-Compiled",
+    "source": "Site22",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site22-Scout",
+    "source": "Site22",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site22-Consensus",
+    "source": "Site22",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site23-Archive",
+    "source": "Site23",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site23-Direct",
+    "source": "Site23",
+    "phase": "check",
+    "bits": "111110",
+    "success": 0
+  },
+  {
+    "id": "Site23-Compact",
+    "source": "Site23",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site23-Compiled",
+    "source": "Site23",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site23-Scout",
+    "source": "Site23",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site23-Consensus",
+    "source": "Site23",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site24-Archive",
+    "source": "Site24",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site24-Direct",
+    "source": "Site24",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site24-Compact",
+    "source": "Site24",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site24-Compiled",
+    "source": "Site24",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site24-Scout",
+    "source": "Site24",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site24-Consensus",
+    "source": "Site24",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site25-Archive",
+    "source": "Site25",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site25-Direct",
+    "source": "Site25",
+    "phase": "check",
+    "bits": "111110",
+    "success": 0
+  },
+  {
+    "id": "Site25-Compact",
+    "source": "Site25",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site25-Compiled",
+    "source": "Site25",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site25-Scout",
+    "source": "Site25",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site25-Consensus",
+    "source": "Site25",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site26-Archive",
+    "source": "Site26",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site26-Direct",
+    "source": "Site26",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site26-Compact",
+    "source": "Site26",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site26-Compiled",
+    "source": "Site26",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site26-Scout",
+    "source": "Site26",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site26-Consensus",
+    "source": "Site26",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site27-Archive",
+    "source": "Site27",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site27-Direct",
+    "source": "Site27",
+    "phase": "check",
+    "bits": "111110",
+    "success": 0
+  },
+  {
+    "id": "Site27-Compact",
+    "source": "Site27",
+    "phase": "check",
+    "bits": "110010",
+    "success": 1
+  },
+  {
+    "id": "Site27-Compiled",
+    "source": "Site27",
+    "phase": "check",
+    "bits": "100010",
+    "success": 1
+  },
+  {
+    "id": "Site27-Scout",
+    "source": "Site27",
+    "phase": "check",
+    "bits": "110011",
+    "success": 1
+  },
+  {
+    "id": "Site27-Consensus",
+    "source": "Site27",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site28-Archive",
+    "source": "Site28",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site28-Direct",
+    "source": "Site28",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site28-Compact",
+    "source": "Site28",
+    "phase": "check",
+    "bits": "110010",
+    "success": 1
+  },
+  {
+    "id": "Site28-Compiled",
+    "source": "Site28",
+    "phase": "check",
+    "bits": "100010",
+    "success": 1
+  },
+  {
+    "id": "Site28-Scout",
+    "source": "Site28",
+    "phase": "check",
+    "bits": "110011",
+    "success": 1
+  },
+  {
+    "id": "Site28-Consensus",
+    "source": "Site28",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site29-Archive",
+    "source": "Site29",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site29-Direct",
+    "source": "Site29",
+    "phase": "check",
+    "bits": "110010",
+    "success": 1
+  },
+  {
+    "id": "Site29-Compact",
+    "source": "Site29",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site29-Compiled",
+    "source": "Site29",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site29-Scout",
+    "source": "Site29",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site29-Consensus",
+    "source": "Site29",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site30-Archive",
+    "source": "Site30",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site30-Direct",
+    "source": "Site30",
+    "phase": "check",
+    "bits": "110010",
+    "success": 1
+  },
+  {
+    "id": "Site30-Compact",
+    "source": "Site30",
+    "phase": "check",
+    "bits": "111110",
+    "success": 0
+  },
+  {
+    "id": "Site30-Compiled",
+    "source": "Site30",
+    "phase": "check",
+    "bits": "100110",
+    "success": 0
+  },
+  {
+    "id": "Site30-Scout",
+    "source": "Site30",
+    "phase": "check",
+    "bits": "111111",
+    "success": 0
+  },
+  {
+    "id": "Site30-Consensus",
+    "source": "Site30",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site31-Archive",
+    "source": "Site31",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site31-Direct",
+    "source": "Site31",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site31-Compact",
+    "source": "Site31",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site31-Compiled",
+    "source": "Site31",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site31-Scout",
+    "source": "Site31",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site31-Consensus",
+    "source": "Site31",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site32-Archive",
+    "source": "Site32",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site32-Direct",
+    "source": "Site32",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site32-Compact",
+    "source": "Site32",
+    "phase": "check",
+    "bits": "111110",
+    "success": 0
+  },
+  {
+    "id": "Site32-Compiled",
+    "source": "Site32",
+    "phase": "check",
+    "bits": "100110",
+    "success": 0
+  },
+  {
+    "id": "Site32-Scout",
+    "source": "Site32",
+    "phase": "check",
+    "bits": "111111",
+    "success": 0
+  },
+  {
+    "id": "Site32-Consensus",
+    "source": "Site32",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site33-Archive",
+    "source": "Site33",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site33-Direct",
+    "source": "Site33",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site33-Compact",
+    "source": "Site33",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site33-Compiled",
+    "source": "Site33",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site33-Scout",
+    "source": "Site33",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site33-Consensus",
+    "source": "Site33",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site34-Archive",
+    "source": "Site34",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site34-Direct",
+    "source": "Site34",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site34-Compact",
+    "source": "Site34",
+    "phase": "check",
+    "bits": "111110",
+    "success": 0
+  },
+  {
+    "id": "Site34-Compiled",
+    "source": "Site34",
+    "phase": "check",
+    "bits": "100110",
+    "success": 0
+  },
+  {
+    "id": "Site34-Scout",
+    "source": "Site34",
+    "phase": "check",
+    "bits": "111111",
+    "success": 0
+  },
+  {
+    "id": "Site34-Consensus",
+    "source": "Site34",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site35-Archive",
+    "source": "Site35",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site35-Direct",
+    "source": "Site35",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site35-Compact",
+    "source": "Site35",
+    "phase": "check",
+    "bits": "110010",
+    "success": 1
+  },
+  {
+    "id": "Site35-Compiled",
+    "source": "Site35",
+    "phase": "check",
+    "bits": "100010",
+    "success": 1
+  },
+  {
+    "id": "Site35-Scout",
+    "source": "Site35",
+    "phase": "check",
+    "bits": "110011",
+    "success": 1
+  },
+  {
+    "id": "Site35-Consensus",
+    "source": "Site35",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site36-Archive",
+    "source": "Site36",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site36-Direct",
+    "source": "Site36",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site36-Compact",
+    "source": "Site36",
+    "phase": "check",
+    "bits": "111110",
+    "success": 1
+  },
+  {
+    "id": "Site36-Compiled",
+    "source": "Site36",
+    "phase": "check",
+    "bits": "100110",
+    "success": 1
+  },
+  {
+    "id": "Site36-Scout",
+    "source": "Site36",
+    "phase": "check",
+    "bits": "111111",
+    "success": 1
+  },
+  {
+    "id": "Site36-Consensus",
+    "source": "Site36",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site37-Archive",
+    "source": "Site37",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site37-Direct",
+    "source": "Site37",
+    "phase": "check",
+    "bits": "111110",
+    "success": 1
+  },
+  {
+    "id": "Site37-Compact",
+    "source": "Site37",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site37-Compiled",
+    "source": "Site37",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site37-Scout",
+    "source": "Site37",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site37-Consensus",
+    "source": "Site37",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site38-Archive",
+    "source": "Site38",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site38-Direct",
+    "source": "Site38",
+    "phase": "check",
+    "bits": "110010",
+    "success": 1
+  },
+  {
+    "id": "Site38-Compact",
+    "source": "Site38",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site38-Compiled",
+    "source": "Site38",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site38-Scout",
+    "source": "Site38",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site38-Consensus",
+    "source": "Site38",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site39-Archive",
+    "source": "Site39",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site39-Direct",
+    "source": "Site39",
+    "phase": "check",
+    "bits": "111110",
+    "success": 0
+  },
+  {
+    "id": "Site39-Compact",
+    "source": "Site39",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site39-Compiled",
+    "source": "Site39",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site39-Scout",
+    "source": "Site39",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site39-Consensus",
+    "source": "Site39",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site40-Archive",
+    "source": "Site40",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site40-Direct",
+    "source": "Site40",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site40-Compact",
+    "source": "Site40",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site40-Compiled",
+    "source": "Site40",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site40-Scout",
+    "source": "Site40",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site40-Consensus",
+    "source": "Site40",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site41-Archive",
+    "source": "Site41",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site41-Direct",
+    "source": "Site41",
+    "phase": "check",
+    "bits": "111110",
+    "success": 0
+  },
+  {
+    "id": "Site41-Compact",
+    "source": "Site41",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site41-Compiled",
+    "source": "Site41",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site41-Scout",
+    "source": "Site41",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site41-Consensus",
+    "source": "Site41",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site42-Archive",
+    "source": "Site42",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site42-Direct",
+    "source": "Site42",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site42-Compact",
+    "source": "Site42",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site42-Compiled",
+    "source": "Site42",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site42-Scout",
+    "source": "Site42",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site42-Consensus",
+    "source": "Site42",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site43-Archive",
+    "source": "Site43",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site43-Direct",
+    "source": "Site43",
+    "phase": "check",
+    "bits": "111110",
+    "success": 0
+  },
+  {
+    "id": "Site43-Compact",
+    "source": "Site43",
+    "phase": "check",
+    "bits": "110010",
+    "success": 1
+  },
+  {
+    "id": "Site43-Compiled",
+    "source": "Site43",
+    "phase": "check",
+    "bits": "100010",
+    "success": 1
+  },
+  {
+    "id": "Site43-Scout",
+    "source": "Site43",
+    "phase": "check",
+    "bits": "110011",
+    "success": 1
+  },
+  {
+    "id": "Site43-Consensus",
+    "source": "Site43",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site44-Archive",
+    "source": "Site44",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site44-Direct",
+    "source": "Site44",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site44-Compact",
+    "source": "Site44",
+    "phase": "check",
+    "bits": "110010",
+    "success": 1
+  },
+  {
+    "id": "Site44-Compiled",
+    "source": "Site44",
+    "phase": "check",
+    "bits": "100010",
+    "success": 1
+  },
+  {
+    "id": "Site44-Scout",
+    "source": "Site44",
+    "phase": "check",
+    "bits": "110011",
+    "success": 1
+  },
+  {
+    "id": "Site44-Consensus",
+    "source": "Site44",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site45-Archive",
+    "source": "Site45",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site45-Direct",
+    "source": "Site45",
+    "phase": "check",
+    "bits": "110010",
+    "success": 1
+  },
+  {
+    "id": "Site45-Compact",
+    "source": "Site45",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site45-Compiled",
+    "source": "Site45",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site45-Scout",
+    "source": "Site45",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site45-Consensus",
+    "source": "Site45",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site46-Archive",
+    "source": "Site46",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site46-Direct",
+    "source": "Site46",
+    "phase": "check",
+    "bits": "110010",
+    "success": 1
+  },
+  {
+    "id": "Site46-Compact",
+    "source": "Site46",
+    "phase": "check",
+    "bits": "111110",
+    "success": 0
+  },
+  {
+    "id": "Site46-Compiled",
+    "source": "Site46",
+    "phase": "check",
+    "bits": "100110",
+    "success": 0
+  },
+  {
+    "id": "Site46-Scout",
+    "source": "Site46",
+    "phase": "check",
+    "bits": "111111",
+    "success": 0
+  },
+  {
+    "id": "Site46-Consensus",
+    "source": "Site46",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site47-Archive",
+    "source": "Site47",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site47-Direct",
+    "source": "Site47",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site47-Compact",
+    "source": "Site47",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site47-Compiled",
+    "source": "Site47",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site47-Scout",
+    "source": "Site47",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site47-Consensus",
+    "source": "Site47",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site48-Archive",
+    "source": "Site48",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site48-Direct",
+    "source": "Site48",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site48-Compact",
+    "source": "Site48",
+    "phase": "check",
+    "bits": "111110",
+    "success": 0
+  },
+  {
+    "id": "Site48-Compiled",
+    "source": "Site48",
+    "phase": "check",
+    "bits": "100110",
+    "success": 0
+  },
+  {
+    "id": "Site48-Scout",
+    "source": "Site48",
+    "phase": "check",
+    "bits": "111111",
+    "success": 0
+  },
+  {
+    "id": "Site48-Consensus",
+    "source": "Site48",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site49-Archive",
+    "source": "Site49",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site49-Direct",
+    "source": "Site49",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site49-Compact",
+    "source": "Site49",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site49-Compiled",
+    "source": "Site49",
+    "phase": "check",
+    "bits": "100010",
+    "success": 0
+  },
+  {
+    "id": "Site49-Scout",
+    "source": "Site49",
+    "phase": "check",
+    "bits": "110011",
+    "success": 0
+  },
+  {
+    "id": "Site49-Consensus",
+    "source": "Site49",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site50-Archive",
+    "source": "Site50",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site50-Direct",
+    "source": "Site50",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site50-Compact",
+    "source": "Site50",
+    "phase": "check",
+    "bits": "111110",
+    "success": 0
+  },
+  {
+    "id": "Site50-Compiled",
+    "source": "Site50",
+    "phase": "check",
+    "bits": "100110",
+    "success": 0
+  },
+  {
+    "id": "Site50-Scout",
+    "source": "Site50",
+    "phase": "check",
+    "bits": "111111",
+    "success": 0
+  },
+  {
+    "id": "Site50-Consensus",
+    "source": "Site50",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site51-Archive",
+    "source": "Site51",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site51-Direct",
+    "source": "Site51",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site51-Compact",
+    "source": "Site51",
+    "phase": "check",
+    "bits": "110010",
+    "success": 1
+  },
+  {
+    "id": "Site51-Compiled",
+    "source": "Site51",
+    "phase": "check",
+    "bits": "100010",
+    "success": 1
+  },
+  {
+    "id": "Site51-Scout",
+    "source": "Site51",
+    "phase": "check",
+    "bits": "110011",
+    "success": 1
+  },
+  {
+    "id": "Site51-Consensus",
+    "source": "Site51",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  },
+  {
+    "id": "Site52-Archive",
+    "source": "Site52",
+    "phase": "check",
+    "bits": "100000",
+    "success": 0
+  },
+  {
+    "id": "Site52-Direct",
+    "source": "Site52",
+    "phase": "check",
+    "bits": "110010",
+    "success": 0
+  },
+  {
+    "id": "Site52-Compact",
+    "source": "Site52",
+    "phase": "check",
+    "bits": "111110",
+    "success": 1
+  },
+  {
+    "id": "Site52-Compiled",
+    "source": "Site52",
+    "phase": "check",
+    "bits": "100110",
+    "success": 1
+  },
+  {
+    "id": "Site52-Scout",
+    "source": "Site52",
+    "phase": "check",
+    "bits": "111111",
+    "success": 1
+  },
+  {
+    "id": "Site52-Consensus",
+    "source": "Site52",
+    "phase": "check",
+    "bits": "100001",
+    "success": 0
+  }
+]

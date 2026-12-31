@@ -1,0 +1,27 @@
+{
+  "initial": {
+    "names": [
+      "Switch",
+      "Power",
+      "Relay",
+      "Lamp"
+    ],
+    "cases": [],
+    "query": {
+      "ab": "11",
+      "force": 0
+    }
+  },
+  "observations": [],
+  "pair": [
+    "Direct",
+    "Compact"
+  ],
+  "encoding": 22,
+  "study": {
+    "kind": "generated",
+    "task": "predict",
+    "shift": "all",
+    "complete": true
+  }
+}

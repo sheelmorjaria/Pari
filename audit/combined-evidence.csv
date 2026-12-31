@@ -1,0 +1,179 @@
+signed_link,origin,rule,premises,isolated_packs,new_in_pairs
+! Ari mayUse Lathe,rule,stop,Ari suspended Lathe,workshop,0
+! Arrival before Dawn,rule,reverse,Dawn before Arrival,time,0
+! Arrival before Departure,rule,reverse,Departure before Arrival,time,0
+! Ava requests Saw,statement,,,tool-lending,0
+! Bell before Arrival,rule,reverse,Arrival before Bell,,1
+! Bell before Dawn,rule,reverse,Dawn before Bell,,1
+! Bell before Departure,rule,reverse,Departure before Bell,,1
+! Bell before Light,rule,reverse,Light before Bell,,2
+! Bell before Switch,rule,reverse,Switch before Bell,,2
+! Close before Arrival,rule,reverse,Arrival before Close,,1
+! Close before Dawn,rule,reverse,Dawn before Close,,1
+! Close before Departure,rule,reverse,Departure before Close,,1
+! Close before Doors,rule,reverse,Doors before Close,festival,0
+! Close before Music,rule,reverse,Music before Close,festival,0
+! Close before Reading,rule,reverse,Reading before Close,festival,0
+! Departure before Dawn,rule,reverse,Dawn before Departure,time,0
+! Doors before Arrival,rule,reverse,Arrival before Doors,time,0
+! Doors before Dawn,rule,reverse,Dawn before Doors,time,0
+! Doors before Departure,rule,reverse,Departure before Doors,time,0
+! Kite instanceOf Object,statement,,,abstraction,0
+! Lian covers South,statement,,,couriers,0
+! Light before Arrival,rule,reverse,Arrival before Light,,1
+! Light before Dawn,rule,reverse,Dawn before Light,,1
+! Light before Departure,rule,reverse,Departure before Light,,1
+! Light before Switch,rule,reverse,Switch before Light,,2
+! Lin trained Lathe,statement,,,workshop,0
+! Mei finished Plant,statement,,,intention,0
+! Mira exhibitsIn West,statement,,,gallery,0
+! Music before Arrival,rule,reverse,Arrival before Music,,1
+! Music before Dawn,rule,reverse,Dawn before Music,,1
+! Music before Departure,rule,reverse,Departure before Music,,1
+! Music before Doors,rule,reverse,Doors before Music,festival,0
+! Music before Reading,rule,reverse,Reading before Music,festival,0
+! Nia reportsTo Ash,statement,,,hierarchy,0
+! Rain reviewLevel Extra,statement,,,probability-bands,0
+! Reading before Arrival,rule,reverse,Arrival before Reading,,1
+! Reading before Dawn,rule,reverse,Dawn before Reading,,1
+! Reading before Departure,rule,reverse,Departure before Reading,,1
+! Reading before Doors,rule,reverse,Doors before Reading,festival,0
+! Switch before Arrival,rule,reverse,Arrival before Switch,time,0
+! Switch before Dawn,rule,reverse,Dawn before Switch,time,0
+! Switch before Departure,rule,reverse,Departure before Switch,time,0
+! Switch causes Bell,statement,,,causality,0
+! Vale reaches Dune,statement,,,rail-network,0
+! Valley inside Mill,statement,,,containment,0
+Alex gaveTo Mara,rule,handover,Swap giver Alex | Swap recipient Mara,event-roles,0
+Ari mayUse Lathe,rule,qualify,Ari trained Lathe,workshop,0
+Ari suspended Lathe,statement,,,workshop,0
+Ari trained Lathe,statement,,,workshop,0
+Arrival before Bell,rule,order,Arrival before Switch | Switch before Bell,,1
+Arrival before Close,rule,order,Arrival before Reading | Reading before Close,,1
+Arrival before Doors,statement,,,time,0
+Arrival before Light,rule,order,Arrival before Switch | Switch before Light,,1
+Arrival before Music,rule,order,Arrival before Doors | Doors before Music,,1
+Arrival before Reading,rule,order,Arrival before Doors | Doors before Reading,,1
+Arrival before Switch,statement,,,time,0
+Ash instanceOf Supervisor,statement,,,hierarchy,0
+Ash instanceOf Worker,rule,generalise,Ash instanceOf Supervisor | Supervisor narrower Worker,,1
+Ash overseenBy Nia,rule,directLead,Ash reportsTo Nia,hierarchy,0
+Ash reportsTo Nia,statement,,,hierarchy,0
+Ava requests Drill,statement,,,tool-lending,0
+Bay inside Glass,statement,,,greenhouse,0
+Bay inside Mill,rule,nest,Bay inside Glass | Glass inside Mill,,1
+Bay inside Valley,rule,nest,Bay inside Glass | Glass inside Valley,,1
+Bay locatedIn Glass,statement,,,greenhouse,0
+Dawn before Arrival,rule,order,Dawn before Departure | Departure before Arrival,time,0
+Dawn before Bell,rule,order,Dawn before Switch | Switch before Bell,,1
+Dawn before Close,rule,order,Dawn before Doors | Doors before Close,,1
+Dawn before Departure,statement,,,time,0
+Dawn before Doors,rule,order,Dawn before Arrival | Arrival before Doors,time,0
+Dawn before Light,rule,order,Dawn before Switch | Switch before Light,,1
+Dawn before Music,rule,order,Dawn before Arrival | Arrival before Music,,1
+Dawn before Reading,rule,order,Dawn before Arrival | Arrival before Reading,,1
+Dawn before Switch,rule,order,Dawn before Arrival | Arrival before Switch,time,0
+Departure before Arrival,statement,,,time,0
+Departure before Bell,rule,order,Departure before Switch | Switch before Bell,,1
+Departure before Close,rule,order,Departure before Doors | Doors before Close,,1
+Departure before Doors,rule,order,Departure before Arrival | Arrival before Doors,time,0
+Departure before Light,rule,order,Departure before Switch | Switch before Light,,1
+Departure before Music,rule,order,Departure before Doors | Doors before Music,,1
+Departure before Reading,rule,order,Departure before Arrival | Arrival before Reading,,1
+Departure before Switch,rule,order,Departure before Arrival | Arrival before Switch,time,0
+Departure withinWindow Arrival,test,test punctual,,time,0
+Doors before Close,rule,order,Doors before Music | Music before Close,festival,0
+Doors before Music,rule,order,Doors before Reading | Reading before Music,festival,0
+Doors before Reading,statement,,,festival,0
+Drill belongsTo River,statement,,,tool-lending,0
+Drill storedAt River,statement,,,tool-lending,0
+Dune direct Hill,statement,,,rail-network,0
+Dune reaches Hill,rule,start,Dune direct Hill,rail-network,0
+Dune reaches Port,rule,railPath,Dune reaches Hill | Hill direct Port,rail-network,0
+Dune reaches Vale,rule,railPath,Dune reaches Port | Port direct Vale,rail-network,0
+East inside Mill,statement,,,gallery,0
+East inside Valley,rule,nest,East inside Mill | Mill inside Valley,,1
+East nearStation Dune,statement,,,gallery,0
+East onward Hill,rule,routeFromRoom,East nearStation Dune | Dune reaches Hill,,1
+East onward Port,rule,routeFromRoom,East nearStation Dune | Dune reaches Port,,1
+East onward Vale,rule,routeFromRoom,East nearStation Dune | Dune reaches Vale,,1
+Echo createdBy Sol,rule,artworkCredit,Sol made Echo,gallery,0
+Echo hangsIn West,statement,,,gallery,0
+Fan instanceOf Keepsake,statement,,,abstraction,0
+Fern at Pier,statement,,,parcel-delivery,0
+Fern boundFor Park,statement,,,parcel-delivery,0
+Fern within North,rule,locate,Fern at Pier | Pier inZone North,parcel-delivery,0
+Glass inside Mill,statement,,,containment,0
+Glass inside Valley,rule,nest,Glass inside Mill | Mill inside Valley,containment,0
+Hill direct Port,statement,,,rail-network,0
+Hill reaches Port,rule,start,Hill direct Port,rail-network,0
+Hill reaches Vale,rule,railPath,Hill reaches Port | Port direct Vale,rail-network,0
+Inez reviewing Opal,statement,,,editorial-review,0
+Jia overseenBy Ash,rule,directLead,Jia reportsTo Ash,hierarchy,0
+Jia overseenBy Nia,rule,leadChain,Jia overseenBy Ash | Ash reportsTo Nia,hierarchy,0
+Jia reportsTo Ash,statement,,,hierarchy,0
+Kai covers South,statement,,,couriers,0
+Kite instanceOf Object,rule,generalise,Kite instanceOf Toy | Toy narrower Object,abstraction,0
+Kite instanceOf Toy,statement,,,abstraction,0
+Leo requests Saw,statement,,,tool-lending,0
+Lian covers North,statement,,,couriers,0
+Lian handles Fern,rule,assign,Fern within North | Lian covers North,,1
+Light before Bell,statement,,,causality,0
+Likely callsFor Extra,statement,,,probability-bands,0
+Lin canAssist Reading,rule,staffEvent,Lin mayUse Saw | Reading usesTool Saw,,1
+Lin hasOptionAt River,rule,optionAt,Lin mayUse Saw | Saw storedAt River,,1
+Lin mayUse Saw,rule,qualify,Lin trained Saw,workshop,0
+Lin trained Saw,statement,,,workshop,0
+Loft inside Mill,statement,,,containment,0
+Loft inside Valley,rule,nest,Loft inside Mill | Mill inside Valley,containment,0
+Luca wrote Opal,statement,,,editorial-review,0
+Mara received Fan,rule,receive,Swap recipient Mara | Swap item Fan,event-roles,0
+Mara receivedKind Keepsake,rule,receivedCategory,Mara received Fan | Fan instanceOf Keepsake,,1
+Mei intends Plant,statement,,,intention,0
+Mei plans Plant,rule,plan,Mei intends Plant,intention,0
+Mill inside Valley,statement,,,containment,0
+Mira exhibitsIn East,rule,exhibit,Mira made Tide | Tide hangsIn East,gallery,0
+Mira made Tide,statement,,,gallery,0
+Music before Close,statement,,,festival,0
+Opal needs Press,statement,,,editorial-review,0
+Opal printableAt River,rule,printingSite,Opal needs Press | Press storedAt River,,1
+Park inZone South,statement,,,parcel-delivery,0
+Pier inZone North,statement,,,parcel-delivery,0
+Plant assessedAs Likely,statement,,,intention,0
+Plant reviewLevel Extra,rule,handling,Plant assessedAs Likely | Likely callsFor Extra,,1
+Port direct Vale,statement,,,rail-network,0
+Port reaches Vale,rule,start,Port direct Vale,rail-network,0
+Press belongsTo River,statement,,,tool-lending,0
+Press storedAt River,statement,,,tool-lending,0
+Rain assessedAs Likely,statement,,,probability-bands,0
+Rain meetsCutoff Likely,test,test rainCutoff,,probability-bands,0
+Rain reviewLevel Extra,rule,handling,Rain assessedAs Likely | Likely callsFor Extra,probability-bands,0
+Rain revisedTo Unlikely,statement,,,probability-bands,0
+Reading before Close,rule,order,Reading before Music | Music before Close,festival,0
+Reading before Music,statement,,,festival,0
+Reading usesTool Saw,statement,,,festival,0
+Repair approvedAt Store,statement,,,workshop,0
+Repair needsPart Bolts,statement,,,workshop,0
+Repair readyAt Store,rule,releaseBatch,Repair needsPart Bolts | Repair approvedAt Store | Store canSupply Bolts,workshop,0
+Saw belongsTo River,statement,,,tool-lending,0
+Saw storedAt River,statement,,,tool-lending,0
+Sol exhibitsIn West,rule,exhibit,Sol made Echo | Echo hangsIn West,gallery,0
+Sol made Echo,statement,,,gallery,0
+Store canSupply Bolts,test,test enough,,workshop,0
+Supervisor narrower Worker,statement,,,abstraction,0
+Swap giver Alex,statement,,,event-roles,0
+Swap item Fan,statement,,,event-roles,0
+Swap recipient Mara,statement,,,event-roles,0
+Switch before Bell,rule,order,Switch before Light | Light before Bell,,2
+Switch before Light,rule,precedence,Switch causes Light,causality,0
+Switch causes Light,statement,,,causality,0
+Tide createdBy Mira,rule,artworkCredit,Mira made Tide,gallery,0
+Tide hangsIn East,statement,,,gallery,0
+Toy narrower Object,statement,,,abstraction,0
+Tray inside Bay,statement,,,greenhouse,0
+Tray inside Glass,rule,nest,Tray inside Bay | Bay inside Glass,greenhouse,0
+Tray inside Mill,rule,nest,Tray inside Glass | Glass inside Mill,,1
+Tray inside Valley,rule,nest,Tray inside Glass | Glass inside Valley,,1
+Tray locatedIn Glass,rule,houseLocation,Tray inside Bay | Bay locatedIn Glass,greenhouse,0
+Tray needsMonitor Glass,statement,,,greenhouse,0
+Unlikely callsFor Routine,statement,,,probability-bands,0

@@ -1,0 +1,4 @@
+frame event binary
+base Lamp
+axis TeamSame context Team same
+values 0 0 0 1

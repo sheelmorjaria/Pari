@@ -1,0 +1,4 @@
+# Merge into Parcel delivery in Packs. This fragment uses the existing Parcel type and Park object.
+object Reed Parcel
+tell Reed at Park
+ask Reed within South

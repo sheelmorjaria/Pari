@@ -1,0 +1,12 @@
+concept IsLamOpeNoScr = Lamp & Open & !Screen
+
+lab PariSpace
+agent PariAgent
+coin Lamp 1/2
+coin Open 1/2
+coin Screen 1/2
+coin Bypass 1/2
+ask PariRead1 IsLamOpeNoScr
+
+validate PariTruth
+equivalent PariCheck1 Lamp & Open & !Screen == Lamp & Open & !Screen

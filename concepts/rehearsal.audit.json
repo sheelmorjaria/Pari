@@ -1,0 +1,763 @@
+{
+  "format": "Pari 0.11 concept audit",
+  "base": "lab Rehearsal\nagent Jo\ncoin Badge 1/2\ncoin Trained 1/2\ncoin Suspended 1/4\ncoin Power 3/4\ncoin Fault 1/5\ncoin Spare 1/2\ncoin Early 1/2\ncause Keys Badge & Trained & !Suspended & Early\ncause Entry Badge & Trained & !Suspended & !Early\nask Person Badge & Trained & !Suspended\nask Later Badge & Trained & !Suspended given !Early\ncause Main (Power | Spare) & !Fault & Early\ncause Late (Power | Spare) & !Fault & !Early\nask Stage (Power | Spare) & !Fault\nask Ready (Power | Spare) & !Fault given Early\n\nvalidate Studio\nexpect Availability Stage eq 7/10\nexpect Access Person eq 3/16\ninvariant Protected Main -> !Fault\npossible Lights Late & Entry",
+  "compact": "concept BadTraNoSu = Badge & Trained & !Suspended\nconcept PoOrSpNoFa = (Power | Spare) & !Fault\n\nlab Rehearsal\nagent Jo\ncoin Badge 1/2\ncoin Trained 1/2\ncoin Suspended 1/4\ncoin Power 3/4\ncoin Fault 1/5\ncoin Spare 1/2\ncoin Early 1/2\ncause Keys BadTraNoSu & Early\ncause Entry BadTraNoSu & !Early\nask Person BadTraNoSu\nask Later BadTraNoSu given !Early\ncause Main PoOrSpNoFa & Early\ncause Late PoOrSpNoFa & !Early\nask Stage PoOrSpNoFa\nask Ready PoOrSpNoFa given Early\n\nvalidate Studio\nexpect Availability Stage eq 7/10\nexpect Access Person eq 3/16\ninvariant Protected Main -> !Fault\npossible Lights Late & Entry",
+  "csv": "split,Badge,Trained,Suspended,outcome\ntrain,0,0,0,0\ntrain,0,0,1,0\ntrain,0,1,0,0\ntrain,0,1,1,0\ntrain,1,0,0,0\ntrain,1,0,1,0\ntrain,1,1,0,1\ntrain,1,1,1,0\ntrain,0,0,0,0\ntrain,0,0,1,0\ntrain,0,1,0,0\ntrain,0,1,1,0\ntrain,1,0,0,0\ntrain,1,0,1,0\ntrain,1,1,0,1\ntrain,1,1,1,0\ntrain,0,0,0,0\ntrain,0,0,1,0\ntrain,0,1,0,0\ntrain,0,1,1,0\ntrain,1,0,0,0\ntrain,1,0,1,0\ntrain,1,1,0,1\ntrain,1,1,1,0\ntest,0,0,0,0\ntest,0,0,1,0\ntest,0,1,0,0\ntest,0,1,1,0\ntest,1,0,0,0\ntest,1,0,1,0\ntest,1,1,0,1\ntest,1,1,1,0",
+  "definitions": [
+    {
+      "name": "BadTraNoSu",
+      "params": [],
+      "body": [
+        "and",
+        [
+          "and",
+          "Badge",
+          "Trained"
+        ],
+        [
+          "not",
+          "Suspended"
+        ]
+      ]
+    },
+    {
+      "name": "PoOrSpNoFa",
+      "params": [],
+      "body": [
+        "and",
+        [
+          "or",
+          "Power",
+          "Spare"
+        ],
+        [
+          "not",
+          "Fault"
+        ]
+      ]
+    }
+  ],
+  "selection": [
+    {
+      "name": "BadTraNoSu",
+      "uses": [
+        {
+          "path": [
+            9,
+            2,
+            1
+          ],
+          "args": []
+        },
+        {
+          "path": [
+            10,
+            2,
+            1
+          ],
+          "args": []
+        },
+        {
+          "path": [
+            11,
+            2
+          ],
+          "args": []
+        },
+        {
+          "path": [
+            12,
+            2,
+            1
+          ],
+          "args": []
+        }
+      ],
+      "definitionCost": 8,
+      "gain": 12
+    },
+    {
+      "name": "PoOrSpNoFa",
+      "uses": [
+        {
+          "path": [
+            13,
+            2,
+            1
+          ],
+          "args": []
+        },
+        {
+          "path": [
+            14,
+            2,
+            1
+          ],
+          "args": []
+        },
+        {
+          "path": [
+            15,
+            2
+          ],
+          "args": []
+        },
+        {
+          "path": [
+            16,
+            2,
+            1
+          ],
+          "args": []
+        }
+      ],
+      "definitionCost": 8,
+      "gain": 12
+    }
+  ],
+  "proof": {
+    "tree": true,
+    "text": true,
+    "geometry": true,
+    "symbols": true,
+    "report": true,
+    "protected": true,
+    "bindings": 2,
+    "cases": 256
+  },
+  "metrics": {
+    "structure": {
+      "before": 127,
+      "after": 103,
+      "saved": 24
+    },
+    "text": {
+      "before": 638,
+      "after": 607,
+      "saved": 31
+    },
+    "graphic": {
+      "before": 187,
+      "after": 179,
+      "saved": 8
+    },
+    "svgBytes": {
+      "before": 24847,
+      "after": 25454,
+      "saved": -607
+    },
+    "sourceNodes": {
+      "before": 127,
+      "after": 87,
+      "saved": 40
+    },
+    "definitionNodes": 16,
+    "clauses": 8,
+    "references": 8,
+    "operations": {
+      "before": 24,
+      "after": 6,
+      "saved": 18
+    }
+  },
+  "explanation": [
+    {
+      "name": "BadTraNoSu",
+      "instances": 128,
+      "contexts": [
+        {
+          "agent": "Jo",
+          "label": "BadTraNoSu",
+          "args": [],
+          "fields": [
+            "Badge",
+            "Trained",
+            "Suspended"
+          ],
+          "total": 128,
+          "yes": 16,
+          "reused": 4,
+          "positive": {
+            "id": "C97",
+            "values": {
+              "Badge": true,
+              "Trained": true,
+              "Suspended": false
+            }
+          },
+          "negative": {
+            "id": "C1",
+            "values": {
+              "Badge": false,
+              "Trained": false,
+              "Suspended": false
+            }
+          },
+          "sufficientTrue": {
+            "facts": {
+              "Badge": true,
+              "Trained": true,
+              "Suspended": false
+            },
+            "completions": 1,
+            "tested": 8
+          },
+          "sufficientFalse": {
+            "facts": {
+              "Badge": false
+            },
+            "completions": 4,
+            "tested": 8
+          }
+        }
+      ],
+      "clauseNumbers": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "operations": {
+        "before": 12,
+        "after": 3,
+        "saved": 9
+      },
+      "inputs": [
+        "Badge",
+        "Trained",
+        "Suspended"
+      ],
+      "constant": false
+    },
+    {
+      "name": "PoOrSpNoFa",
+      "instances": 128,
+      "contexts": [
+        {
+          "agent": "Jo",
+          "label": "PoOrSpNoFa",
+          "args": [],
+          "fields": [
+            "Power",
+            "Spare",
+            "Fault"
+          ],
+          "total": 128,
+          "yes": 48,
+          "reused": 4,
+          "positive": {
+            "id": "C3",
+            "values": {
+              "Power": false,
+              "Spare": true,
+              "Fault": false
+            }
+          },
+          "negative": {
+            "id": "C1",
+            "values": {
+              "Power": false,
+              "Spare": false,
+              "Fault": false
+            }
+          },
+          "sufficientTrue": {
+            "facts": {
+              "Spare": true,
+              "Fault": false
+            },
+            "completions": 2,
+            "tested": 8
+          },
+          "sufficientFalse": {
+            "facts": {
+              "Power": false,
+              "Spare": false
+            },
+            "completions": 2,
+            "tested": 8
+          }
+        }
+      ],
+      "clauseNumbers": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "operations": {
+        "before": 12,
+        "after": 3,
+        "saved": 9
+      },
+      "inputs": [
+        "Power",
+        "Spare",
+        "Fault"
+      ],
+      "constant": false
+    }
+  ],
+  "checks": {
+    "format": "Pari validation 0.9",
+    "name": "Rehearsal",
+    "title": "Studio",
+    "mode": "lab",
+    "domain": "all",
+    "ok": true,
+    "status": "pass",
+    "text": "lab Rehearsal\nagent Jo\ncoin Badge 1/2\ncoin Trained 1/2\ncoin Suspended 1/4\ncoin Power 3/4\ncoin Fault 1/5\ncoin Spare 1/2\ncoin Early 1/2\ncause Keys Badge & Trained & !Suspended & Early\ncause Entry Badge & Trained & !Suspended & !Early\nask Person Badge & Trained & !Suspended\nask Later Badge & Trained & !Suspended given !Early\ncause Main (Power | Spare) & !Fault & Early\ncause Late (Power | Spare) & !Fault & !Early\nask Stage (Power | Spare) & !Fault\nask Ready (Power | Spare) & !Fault given Early\n\nvalidate Studio\nexpect Availability Stage eq 7/10\nexpect Access Person eq 3/16\ninvariant Protected Main -> !Fault\npossible Lights Late & Entry",
+    "runs": [
+      {
+        "agent": "Jo",
+        "status": "pass",
+        "verified": true,
+        "admissible": 128,
+        "retained": 128,
+        "mean": {},
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "Availability",
+            "op": "expect",
+            "statement": "expect Availability Stage eq 7/10",
+            "status": "pass",
+            "message": "Stage = 7/10.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Access",
+            "op": "expect",
+            "statement": "expect Access Person eq 3/16",
+            "status": "pass",
+            "message": "Person = 3/16.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Protected",
+            "op": "invariant",
+            "statement": "invariant Protected Main -> !Fault",
+            "status": "pass",
+            "message": "All 128 cases agree.",
+            "witness": null,
+            "tests": 128
+          },
+          {
+            "id": "Lights",
+            "op": "possible",
+            "statement": "possible Lights Late & Entry",
+            "status": "pass",
+            "message": "3 satisfying cases. First witness C99.",
+            "witness": {
+              "id": "C99",
+              "values": {
+                "Badge": true,
+                "Trained": true,
+                "Suspended": false,
+                "Power": false,
+                "Fault": false,
+                "Spare": true,
+                "Early": false,
+                "Keys": false,
+                "Entry": true,
+                "Main": false,
+                "Late": true
+              },
+              "ranges": {},
+              "mass": "3/320",
+              "actual": true,
+              "comparison": null
+            },
+            "tests": 128
+          }
+        ],
+        "queries": [
+          {
+            "id": "Person",
+            "formula": "Badge & Trained & !Suspended",
+            "condition": null,
+            "p": "3/16",
+            "count": 128,
+            "yes": 16,
+            "numerator": "3/16",
+            "denominator": "1",
+            "examples": [
+              "C97",
+              "C98",
+              "C99"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Later",
+            "formula": "Badge & Trained & !Suspended",
+            "condition": "!Early",
+            "p": "3/16",
+            "count": 64,
+            "yes": 8,
+            "numerator": "3/32",
+            "denominator": "1/2",
+            "examples": [
+              "C97",
+              "C99",
+              "C101"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Stage",
+            "formula": "(Power | Spare) & !Fault",
+            "condition": null,
+            "p": "7/10",
+            "count": 128,
+            "yes": 48,
+            "numerator": "7/10",
+            "denominator": "1",
+            "examples": [
+              "C3",
+              "C4",
+              "C9"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Ready",
+            "formula": "(Power | Spare) & !Fault",
+            "condition": "Early",
+            "p": "7/10",
+            "count": 64,
+            "yes": 24,
+            "numerator": "7/20",
+            "denominator": "1/2",
+            "examples": [
+              "C4",
+              "C10",
+              "C12"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      }
+    ],
+    "exchange": {
+      "ledger": [],
+      "deliveries": []
+    }
+  },
+  "prediction": {
+    "train": 24,
+    "test": 8,
+    "features": [
+      "Badge",
+      "Trained",
+      "Suspended"
+    ],
+    "repeat": 8,
+    "baseline": {
+      "feature": "Badge",
+      "concept": null,
+      "brier": 0.09693877551020408,
+      "exact": "19/196",
+      "errors": 1,
+      "trainBrier": 0.09693877551020408,
+      "trainExact": "19/196",
+      "leaves": [
+        {
+          "path": [
+            "!Badge"
+          ],
+          "train": 12,
+          "positive": 0,
+          "test": 4,
+          "probability": "1/14"
+        },
+        {
+          "path": [
+            "Badge"
+          ],
+          "train": 12,
+          "positive": 3,
+          "test": 4,
+          "probability": "2/7"
+        }
+      ]
+    },
+    "augmented": {
+      "feature": "BadTraNoSu",
+      "concept": "BadTraNoSu",
+      "brier": 0.0066540642722117205,
+      "exact": "88/13225",
+      "errors": 0,
+      "trainBrier": 0.0066540642722117205,
+      "trainExact": "88/13225",
+      "leaves": [
+        {
+          "path": [
+            "!BadTraNoSu"
+          ],
+          "train": 21,
+          "positive": 0,
+          "test": 7,
+          "probability": "1/23"
+        },
+        {
+          "path": [
+            "BadTraNoSu"
+          ],
+          "train": 3,
+          "positive": 3,
+          "test": 1,
+          "probability": "4/5"
+        }
+      ]
+    },
+    "tree": {
+      "feature": "Badge",
+      "concept": null,
+      "brier": 0.06895727040816327,
+      "exact": "865/12544",
+      "errors": 1,
+      "trainBrier": 0.06895727040816327,
+      "trainExact": "865/12544",
+      "leaves": [
+        {
+          "path": [
+            "!Badge"
+          ],
+          "train": 12,
+          "positive": 0,
+          "test": 4,
+          "probability": "1/14"
+        },
+        {
+          "path": [
+            "Badge",
+            "!Trained"
+          ],
+          "train": 6,
+          "positive": 0,
+          "test": 2,
+          "probability": "1/8"
+        },
+        {
+          "path": [
+            "Badge",
+            "Trained"
+          ],
+          "train": 6,
+          "positive": 3,
+          "test": 2,
+          "probability": "1/2"
+        }
+      ]
+    },
+    "expanded": {
+      "feature": "Badge & Trained & !Suspended",
+      "concept": null,
+      "brier": 0.0066540642722117205,
+      "exact": "88/13225",
+      "errors": 0,
+      "trainBrier": 0.0066540642722117205,
+      "trainExact": "88/13225",
+      "leaves": [
+        {
+          "path": [
+            "!Badge & Trained & !Suspended"
+          ],
+          "train": 21,
+          "positive": 0,
+          "test": 7,
+          "probability": "1/23"
+        },
+        {
+          "path": [
+            "Badge & Trained & !Suspended"
+          ],
+          "train": 3,
+          "positive": 3,
+          "test": 1,
+          "probability": "4/5"
+        }
+      ]
+    },
+    "gain": 0.09028471123799237,
+    "gainExact": "234027/2592100",
+    "status": "improved",
+    "candidates": [
+      {
+        "name": "BadTraNoSu",
+        "usable": true,
+        "reason": "",
+        "bindings": 1,
+        "model": {
+          "feature": "BadTraNoSu",
+          "concept": "BadTraNoSu",
+          "brier": 0.0066540642722117205,
+          "exact": "88/13225",
+          "errors": 0,
+          "trainBrier": 0.0066540642722117205,
+          "trainExact": "88/13225",
+          "leaves": [
+            {
+              "path": [
+                "!BadTraNoSu"
+              ],
+              "train": 21,
+              "positive": 0,
+              "test": 7,
+              "probability": "1/23"
+            },
+            {
+              "path": [
+                "BadTraNoSu"
+              ],
+              "train": 3,
+              "positive": 3,
+              "test": 1,
+              "probability": "4/5"
+            }
+          ]
+        },
+        "gain": 0.09028471123799237,
+        "gainExact": "234027/2592100",
+        "status": "improved"
+      },
+      {
+        "name": "PoOrSpNoFa",
+        "usable": false,
+        "reason": "Some bindings need other inputs (Power, Spare, Fault).",
+        "bindings": 0,
+        "model": null,
+        "gain": null,
+        "gainExact": null,
+        "status": "unavailable"
+      }
+    ],
+    "predictions": [
+      {
+        "line": 26,
+        "actual": 0,
+        "baseline": 0.07142857142857142,
+        "augmented": 0.043478260869565216,
+        "tree": 0.07142857142857142,
+        "expanded": 0.043478260869565216
+      },
+      {
+        "line": 27,
+        "actual": 0,
+        "baseline": 0.07142857142857142,
+        "augmented": 0.043478260869565216,
+        "tree": 0.07142857142857142,
+        "expanded": 0.043478260869565216
+      },
+      {
+        "line": 28,
+        "actual": 0,
+        "baseline": 0.07142857142857142,
+        "augmented": 0.043478260869565216,
+        "tree": 0.07142857142857142,
+        "expanded": 0.043478260869565216
+      },
+      {
+        "line": 29,
+        "actual": 0,
+        "baseline": 0.07142857142857142,
+        "augmented": 0.043478260869565216,
+        "tree": 0.07142857142857142,
+        "expanded": 0.043478260869565216
+      },
+      {
+        "line": 30,
+        "actual": 0,
+        "baseline": 0.2857142857142857,
+        "augmented": 0.043478260869565216,
+        "tree": 0.125,
+        "expanded": 0.043478260869565216
+      },
+      {
+        "line": 31,
+        "actual": 0,
+        "baseline": 0.2857142857142857,
+        "augmented": 0.043478260869565216,
+        "tree": 0.125,
+        "expanded": 0.043478260869565216
+      },
+      {
+        "line": 32,
+        "actual": 1,
+        "baseline": 0.2857142857142857,
+        "augmented": 0.8,
+        "tree": 0.5,
+        "expanded": 0.8
+      },
+      {
+        "line": 33,
+        "actual": 0,
+        "baseline": 0.2857142857142857,
+        "augmented": 0.043478260869565216,
+        "tree": 0.5,
+        "expanded": 0.043478260869565216
+      }
+    ],
+    "verified": true,
+    "warnings": [
+      "Some candidate bindings were unavailable or outside the search budget. Inspect the candidate details.",
+      "8 of 8 test rows repeat training input combinations. This is not a test solely on new combinations."
+    ]
+  },
+  "diagnostics": {
+    "clauses": 8,
+    "sites": 31,
+    "pairs": 3,
+    "patterns": 8,
+    "returned": 8,
+    "truncated": false,
+    "limits": {
+      "params": 4,
+      "candidates": 64,
+      "selected": 8,
+      "definitions": 64,
+      "pairs": 8192,
+      "perShape": 128,
+      "patterns": 2048
+    }
+  },
+  "automatic": [
+    {
+      "name": "BadTraNoSu",
+      "params": [],
+      "body": [
+        "and",
+        [
+          "and",
+          "Badge",
+          "Trained"
+        ],
+        [
+          "not",
+          "Suspended"
+        ]
+      ]
+    },
+    {
+      "name": "PoOrSpNoFa",
+      "params": [],
+      "body": [
+        "and",
+        [
+          "or",
+          "Power",
+          "Spare"
+        ],
+        [
+          "not",
+          "Fault"
+        ]
+      ]
+    }
+  ]
+}

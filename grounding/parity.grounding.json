@@ -1,0 +1,1877 @@
+{
+  "format": "Pari 0.13 grounding",
+  "csv": "batch,kind,control.Push,control.Pull,control.Upper,left.Red,left.Blue,left.Tan,right.Oak,right.Ash,right.Pine,outcome\n1,probe,0,0,0,0,0,0,1,0,0,0\n1,probe,1,0,0,1,0,0,1,0,1,1\n1,probe,0,1,0,0,1,0,0,0,0,1\n1,probe,1,1,0,1,1,0,0,0,1,0\n1,probe,0,0,1,0,0,1,1,1,0,0\n1,probe,1,0,1,1,0,1,1,1,1,1\n1,probe,0,1,1,0,1,1,0,1,0,1\n1,probe,1,1,1,1,1,1,0,1,1,0",
+  "rounds": [
+    {
+      "batch": 1,
+      "fitIDs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "tests": [],
+      "novel": 0,
+      "missing": [],
+      "gate": {
+        "left": [
+          {
+            "side": "left",
+            "name": "Red",
+            "status": "grounded",
+            "control": "Push",
+            "inverted": false,
+            "formula": "Push",
+            "candidates": [
+              {
+                "control": "Push",
+                "inverted": false,
+                "formula": "Push"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Push",
+                "off": "E1",
+                "on": "E2"
+              },
+              {
+                "control": "Push",
+                "off": "E3",
+                "on": "E4"
+              },
+              {
+                "control": "Push",
+                "off": "E5",
+                "on": "E6"
+              },
+              {
+                "control": "Push",
+                "off": "E7",
+                "on": "E8"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Push",
+                "inverted": true,
+                "formula": "!Push",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Pull",
+                "inverted": false,
+                "formula": "Pull",
+                "id": "E2",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pull",
+                "inverted": true,
+                "formula": "!Pull",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Upper",
+                "inverted": false,
+                "formula": "Upper",
+                "id": "E2",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Upper",
+                "inverted": true,
+                "formula": "!Upper",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E2",
+            "refutedAt": null
+          },
+          {
+            "side": "left",
+            "name": "Blue",
+            "status": "grounded",
+            "control": "Pull",
+            "inverted": false,
+            "formula": "Pull",
+            "candidates": [
+              {
+                "control": "Pull",
+                "inverted": false,
+                "formula": "Pull"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Pull",
+                "off": "E1",
+                "on": "E3"
+              },
+              {
+                "control": "Pull",
+                "off": "E2",
+                "on": "E4"
+              },
+              {
+                "control": "Pull",
+                "off": "E5",
+                "on": "E7"
+              },
+              {
+                "control": "Pull",
+                "off": "E6",
+                "on": "E8"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Push",
+                "inverted": false,
+                "formula": "Push",
+                "id": "E2",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Push",
+                "inverted": true,
+                "formula": "!Push",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Pull",
+                "inverted": true,
+                "formula": "!Pull",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Upper",
+                "inverted": false,
+                "formula": "Upper",
+                "id": "E3",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Upper",
+                "inverted": true,
+                "formula": "!Upper",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E3",
+            "refutedAt": null
+          },
+          {
+            "side": "left",
+            "name": "Tan",
+            "status": "grounded",
+            "control": "Upper",
+            "inverted": false,
+            "formula": "Upper",
+            "candidates": [
+              {
+                "control": "Upper",
+                "inverted": false,
+                "formula": "Upper"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Upper",
+                "off": "E1",
+                "on": "E5"
+              },
+              {
+                "control": "Upper",
+                "off": "E2",
+                "on": "E6"
+              },
+              {
+                "control": "Upper",
+                "off": "E3",
+                "on": "E7"
+              },
+              {
+                "control": "Upper",
+                "off": "E4",
+                "on": "E8"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Push",
+                "inverted": false,
+                "formula": "Push",
+                "id": "E2",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Push",
+                "inverted": true,
+                "formula": "!Push",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Pull",
+                "inverted": false,
+                "formula": "Pull",
+                "id": "E3",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Pull",
+                "inverted": true,
+                "formula": "!Pull",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Upper",
+                "inverted": true,
+                "formula": "!Upper",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E5",
+            "refutedAt": null
+          }
+        ],
+        "right": [
+          {
+            "side": "right",
+            "name": "Oak",
+            "status": "grounded",
+            "control": "Pull",
+            "inverted": true,
+            "formula": "!Pull",
+            "candidates": [
+              {
+                "control": "Pull",
+                "inverted": true,
+                "formula": "!Pull"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Pull",
+                "off": "E1",
+                "on": "E3"
+              },
+              {
+                "control": "Pull",
+                "off": "E2",
+                "on": "E4"
+              },
+              {
+                "control": "Pull",
+                "off": "E5",
+                "on": "E7"
+              },
+              {
+                "control": "Pull",
+                "off": "E6",
+                "on": "E8"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Push",
+                "inverted": false,
+                "formula": "Push",
+                "id": "E1",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Push",
+                "inverted": true,
+                "formula": "!Push",
+                "id": "E2",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pull",
+                "inverted": false,
+                "formula": "Pull",
+                "id": "E1",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Upper",
+                "inverted": false,
+                "formula": "Upper",
+                "id": "E1",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Upper",
+                "inverted": true,
+                "formula": "!Upper",
+                "id": "E3",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E3",
+            "refutedAt": null
+          },
+          {
+            "side": "right",
+            "name": "Ash",
+            "status": "grounded",
+            "control": "Upper",
+            "inverted": false,
+            "formula": "Upper",
+            "candidates": [
+              {
+                "control": "Upper",
+                "inverted": false,
+                "formula": "Upper"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Upper",
+                "off": "E1",
+                "on": "E5"
+              },
+              {
+                "control": "Upper",
+                "off": "E2",
+                "on": "E6"
+              },
+              {
+                "control": "Upper",
+                "off": "E3",
+                "on": "E7"
+              },
+              {
+                "control": "Upper",
+                "off": "E4",
+                "on": "E8"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Push",
+                "inverted": false,
+                "formula": "Push",
+                "id": "E2",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Push",
+                "inverted": true,
+                "formula": "!Push",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Pull",
+                "inverted": false,
+                "formula": "Pull",
+                "id": "E3",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Pull",
+                "inverted": true,
+                "formula": "!Pull",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Upper",
+                "inverted": true,
+                "formula": "!Upper",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E5",
+            "refutedAt": null
+          },
+          {
+            "side": "right",
+            "name": "Pine",
+            "status": "grounded",
+            "control": "Push",
+            "inverted": false,
+            "formula": "Push",
+            "candidates": [
+              {
+                "control": "Push",
+                "inverted": false,
+                "formula": "Push"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Push",
+                "off": "E1",
+                "on": "E2"
+              },
+              {
+                "control": "Push",
+                "off": "E3",
+                "on": "E4"
+              },
+              {
+                "control": "Push",
+                "off": "E5",
+                "on": "E6"
+              },
+              {
+                "control": "Push",
+                "off": "E7",
+                "on": "E8"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Push",
+                "inverted": true,
+                "formula": "!Push",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Pull",
+                "inverted": false,
+                "formula": "Pull",
+                "id": "E2",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pull",
+                "inverted": true,
+                "formula": "!Pull",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Upper",
+                "inverted": false,
+                "formula": "Upper",
+                "id": "E2",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Upper",
+                "inverted": true,
+                "formula": "!Upper",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E2",
+            "refutedAt": null
+          }
+        ],
+        "channels": [
+          {
+            "side": "left",
+            "name": "Red",
+            "status": "grounded",
+            "control": "Push",
+            "inverted": false,
+            "formula": "Push",
+            "candidates": [
+              {
+                "control": "Push",
+                "inverted": false,
+                "formula": "Push"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Push",
+                "off": "E1",
+                "on": "E2"
+              },
+              {
+                "control": "Push",
+                "off": "E3",
+                "on": "E4"
+              },
+              {
+                "control": "Push",
+                "off": "E5",
+                "on": "E6"
+              },
+              {
+                "control": "Push",
+                "off": "E7",
+                "on": "E8"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Push",
+                "inverted": true,
+                "formula": "!Push",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Pull",
+                "inverted": false,
+                "formula": "Pull",
+                "id": "E2",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pull",
+                "inverted": true,
+                "formula": "!Pull",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Upper",
+                "inverted": false,
+                "formula": "Upper",
+                "id": "E2",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Upper",
+                "inverted": true,
+                "formula": "!Upper",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E2",
+            "refutedAt": null
+          },
+          {
+            "side": "left",
+            "name": "Blue",
+            "status": "grounded",
+            "control": "Pull",
+            "inverted": false,
+            "formula": "Pull",
+            "candidates": [
+              {
+                "control": "Pull",
+                "inverted": false,
+                "formula": "Pull"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Pull",
+                "off": "E1",
+                "on": "E3"
+              },
+              {
+                "control": "Pull",
+                "off": "E2",
+                "on": "E4"
+              },
+              {
+                "control": "Pull",
+                "off": "E5",
+                "on": "E7"
+              },
+              {
+                "control": "Pull",
+                "off": "E6",
+                "on": "E8"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Push",
+                "inverted": false,
+                "formula": "Push",
+                "id": "E2",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Push",
+                "inverted": true,
+                "formula": "!Push",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Pull",
+                "inverted": true,
+                "formula": "!Pull",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Upper",
+                "inverted": false,
+                "formula": "Upper",
+                "id": "E3",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Upper",
+                "inverted": true,
+                "formula": "!Upper",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E3",
+            "refutedAt": null
+          },
+          {
+            "side": "left",
+            "name": "Tan",
+            "status": "grounded",
+            "control": "Upper",
+            "inverted": false,
+            "formula": "Upper",
+            "candidates": [
+              {
+                "control": "Upper",
+                "inverted": false,
+                "formula": "Upper"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Upper",
+                "off": "E1",
+                "on": "E5"
+              },
+              {
+                "control": "Upper",
+                "off": "E2",
+                "on": "E6"
+              },
+              {
+                "control": "Upper",
+                "off": "E3",
+                "on": "E7"
+              },
+              {
+                "control": "Upper",
+                "off": "E4",
+                "on": "E8"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Push",
+                "inverted": false,
+                "formula": "Push",
+                "id": "E2",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Push",
+                "inverted": true,
+                "formula": "!Push",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Pull",
+                "inverted": false,
+                "formula": "Pull",
+                "id": "E3",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Pull",
+                "inverted": true,
+                "formula": "!Pull",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Upper",
+                "inverted": true,
+                "formula": "!Upper",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E5",
+            "refutedAt": null
+          },
+          {
+            "side": "right",
+            "name": "Oak",
+            "status": "grounded",
+            "control": "Pull",
+            "inverted": true,
+            "formula": "!Pull",
+            "candidates": [
+              {
+                "control": "Pull",
+                "inverted": true,
+                "formula": "!Pull"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Pull",
+                "off": "E1",
+                "on": "E3"
+              },
+              {
+                "control": "Pull",
+                "off": "E2",
+                "on": "E4"
+              },
+              {
+                "control": "Pull",
+                "off": "E5",
+                "on": "E7"
+              },
+              {
+                "control": "Pull",
+                "off": "E6",
+                "on": "E8"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Push",
+                "inverted": false,
+                "formula": "Push",
+                "id": "E1",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Push",
+                "inverted": true,
+                "formula": "!Push",
+                "id": "E2",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pull",
+                "inverted": false,
+                "formula": "Pull",
+                "id": "E1",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Upper",
+                "inverted": false,
+                "formula": "Upper",
+                "id": "E1",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Upper",
+                "inverted": true,
+                "formula": "!Upper",
+                "id": "E3",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E3",
+            "refutedAt": null
+          },
+          {
+            "side": "right",
+            "name": "Ash",
+            "status": "grounded",
+            "control": "Upper",
+            "inverted": false,
+            "formula": "Upper",
+            "candidates": [
+              {
+                "control": "Upper",
+                "inverted": false,
+                "formula": "Upper"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Upper",
+                "off": "E1",
+                "on": "E5"
+              },
+              {
+                "control": "Upper",
+                "off": "E2",
+                "on": "E6"
+              },
+              {
+                "control": "Upper",
+                "off": "E3",
+                "on": "E7"
+              },
+              {
+                "control": "Upper",
+                "off": "E4",
+                "on": "E8"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Push",
+                "inverted": false,
+                "formula": "Push",
+                "id": "E2",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Push",
+                "inverted": true,
+                "formula": "!Push",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Pull",
+                "inverted": false,
+                "formula": "Pull",
+                "id": "E3",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Pull",
+                "inverted": true,
+                "formula": "!Pull",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Upper",
+                "inverted": true,
+                "formula": "!Upper",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E5",
+            "refutedAt": null
+          },
+          {
+            "side": "right",
+            "name": "Pine",
+            "status": "grounded",
+            "control": "Push",
+            "inverted": false,
+            "formula": "Push",
+            "candidates": [
+              {
+                "control": "Push",
+                "inverted": false,
+                "formula": "Push"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Push",
+                "off": "E1",
+                "on": "E2"
+              },
+              {
+                "control": "Push",
+                "off": "E3",
+                "on": "E4"
+              },
+              {
+                "control": "Push",
+                "off": "E5",
+                "on": "E6"
+              },
+              {
+                "control": "Push",
+                "off": "E7",
+                "on": "E8"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Push",
+                "inverted": true,
+                "formula": "!Push",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Pull",
+                "inverted": false,
+                "formula": "Pull",
+                "id": "E2",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pull",
+                "inverted": true,
+                "formula": "!Pull",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Upper",
+                "inverted": false,
+                "formula": "Upper",
+                "id": "E2",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Upper",
+                "inverted": true,
+                "formula": "!Upper",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E2",
+            "refutedAt": null
+          }
+        ],
+        "grounded": 6,
+        "total": 6,
+        "seen": 8,
+        "possible": 8,
+        "contrasts": [
+          {
+            "control": "Push",
+            "off": "E1",
+            "on": "E2"
+          },
+          {
+            "control": "Pull",
+            "off": "E1",
+            "on": "E3"
+          },
+          {
+            "control": "Pull",
+            "off": "E2",
+            "on": "E4"
+          },
+          {
+            "control": "Push",
+            "off": "E3",
+            "on": "E4"
+          },
+          {
+            "control": "Upper",
+            "off": "E1",
+            "on": "E5"
+          },
+          {
+            "control": "Upper",
+            "off": "E2",
+            "on": "E6"
+          },
+          {
+            "control": "Push",
+            "off": "E5",
+            "on": "E6"
+          },
+          {
+            "control": "Upper",
+            "off": "E3",
+            "on": "E7"
+          },
+          {
+            "control": "Pull",
+            "off": "E5",
+            "on": "E7"
+          },
+          {
+            "control": "Upper",
+            "off": "E4",
+            "on": "E8"
+          },
+          {
+            "control": "Pull",
+            "off": "E6",
+            "on": "E8"
+          },
+          {
+            "control": "Push",
+            "off": "E7",
+            "on": "E8"
+          }
+        ],
+        "complete": true,
+        "conflicts": []
+      },
+      "match": {
+        "left": [
+          "Red",
+          "Blue",
+          "Tan"
+        ],
+        "right": [
+          "Oak",
+          "Ash",
+          "Pine"
+        ],
+        "ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "E8"
+        ],
+        "rows": 8,
+        "status": "aligned",
+        "count": 1,
+        "hypotheses": 48,
+        "map": {
+          "Oak": {
+            "name": "Blue",
+            "inverted": true
+          },
+          "Ash": {
+            "name": "Tan",
+            "inverted": false
+          },
+          "Pine": {
+            "name": "Red",
+            "inverted": false
+          }
+        },
+        "forced": {
+          "Oak": {
+            "name": "Blue",
+            "inverted": true
+          },
+          "Ash": {
+            "name": "Tan",
+            "inverted": false
+          },
+          "Pine": {
+            "name": "Red",
+            "inverted": false
+          }
+        },
+        "possible": {
+          "Oak": [
+            {
+              "name": "Blue",
+              "inverted": true
+            }
+          ],
+          "Ash": [
+            {
+              "name": "Tan",
+              "inverted": false
+            }
+          ],
+          "Pine": [
+            {
+              "name": "Red",
+              "inverted": false
+            }
+          ]
+        },
+        "examples": [
+          {
+            "Oak": {
+              "name": "Blue",
+              "inverted": true
+            },
+            "Ash": {
+              "name": "Tan",
+              "inverted": false
+            },
+            "Pine": {
+              "name": "Red",
+              "inverted": false
+            }
+          }
+        ],
+        "minimumErrors": 0,
+        "closest": {
+          "Oak": {
+            "name": "Blue",
+            "inverted": true
+          },
+          "Ash": {
+            "name": "Tan",
+            "inverted": false
+          },
+          "Pine": {
+            "name": "Red",
+            "inverted": false
+          }
+        },
+        "closestCount": 1,
+        "witness": null,
+        "unresolved": [],
+        "details": [
+          {
+            "right": "Oak",
+            "seen": [
+              4,
+              4
+            ],
+            "zero": "E3",
+            "one": "E1",
+            "decision": "matched",
+            "match": {
+              "name": "Blue",
+              "inverted": true
+            },
+            "options": [
+              {
+                "name": "Blue",
+                "inverted": true
+              }
+            ]
+          },
+          {
+            "right": "Ash",
+            "seen": [
+              4,
+              4
+            ],
+            "zero": "E1",
+            "one": "E5",
+            "decision": "matched",
+            "match": {
+              "name": "Tan",
+              "inverted": false
+            },
+            "options": [
+              {
+                "name": "Tan",
+                "inverted": false
+              }
+            ]
+          },
+          {
+            "right": "Pine",
+            "seen": [
+              4,
+              4
+            ],
+            "zero": "E1",
+            "one": "E2",
+            "decision": "matched",
+            "match": {
+              "name": "Red",
+              "inverted": false
+            },
+            "options": [
+              {
+                "name": "Red",
+                "inverted": false
+              }
+            ]
+          }
+        ],
+        "reason": "Exactly one signed bijection fits these episodes and every local event took both values."
+      },
+      "left": {
+        "status": "unique",
+        "name": "SeenNoRedBluOrRedNoBlu",
+        "body": [
+          "or",
+          [
+            "and",
+            [
+              "not",
+              "Red"
+            ],
+            "Blue"
+          ],
+          [
+            "and",
+            "Red",
+            [
+              "not",
+              "Blue"
+            ]
+          ]
+        ],
+        "formula": "!Red & Blue | Red & !Blue",
+        "signature": "01100110",
+        "fields": [
+          "Red",
+          "Blue",
+          "Tan"
+        ],
+        "reason": "One truth function fits within the four-leaf language.",
+        "rows": 8,
+        "positives": 4,
+        "negatives": 4,
+        "distinct": 8,
+        "worlds": 8,
+        "guesses": 126,
+        "consistent": 1,
+        "shortest": 1,
+        "leaves": 4,
+        "used": [
+          "Red",
+          "Blue"
+        ],
+        "origin": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "E8"
+        ],
+        "rivals": [],
+        "probe": null,
+        "conflicts": [],
+        "closest": null,
+        "verified": true
+      },
+      "right": {
+        "status": "unique",
+        "name": "SeenNoOakNoPinOrOakPin",
+        "body": [
+          "or",
+          [
+            "and",
+            [
+              "not",
+              "Oak"
+            ],
+            [
+              "not",
+              "Pine"
+            ]
+          ],
+          [
+            "and",
+            "Oak",
+            "Pine"
+          ]
+        ],
+        "formula": "!Oak & !Pine | Oak & Pine",
+        "signature": "10100101",
+        "fields": [
+          "Oak",
+          "Ash",
+          "Pine"
+        ],
+        "reason": "One truth function fits within the four-leaf language.",
+        "rows": 8,
+        "positives": 4,
+        "negatives": 4,
+        "distinct": 8,
+        "worlds": 8,
+        "guesses": 126,
+        "consistent": 1,
+        "shortest": 1,
+        "leaves": 4,
+        "used": [
+          "Oak",
+          "Pine"
+        ],
+        "origin": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "E8"
+        ],
+        "rivals": [],
+        "probe": null,
+        "conflicts": [],
+        "closest": null,
+        "verified": true
+      },
+      "bridge": {
+        "left": [
+          "or",
+          [
+            "and",
+            [
+              "not",
+              "Push"
+            ],
+            "Pull"
+          ],
+          [
+            "and",
+            "Push",
+            [
+              "not",
+              "Pull"
+            ]
+          ]
+        ],
+        "right": [
+          "or",
+          [
+            "and",
+            "Pull",
+            [
+              "not",
+              "Push"
+            ]
+          ],
+          [
+            "and",
+            [
+              "not",
+              "Pull"
+            ],
+            "Push"
+          ]
+        ],
+        "rightInLeft": [
+          "or",
+          [
+            "and",
+            "Blue",
+            [
+              "not",
+              "Red"
+            ]
+          ],
+          [
+            "and",
+            [
+              "not",
+              "Blue"
+            ],
+            "Red"
+          ]
+        ],
+        "wiring": true,
+        "same": true,
+        "ok": true,
+        "worlds": 8,
+        "disagreements": [],
+        "body": [
+          "or",
+          [
+            "and",
+            [
+              "not",
+              "Push"
+            ],
+            "Pull"
+          ],
+          [
+            "and",
+            "Push",
+            [
+              "not",
+              "Pull"
+            ]
+          ]
+        ],
+        "source": "left",
+        "links": {
+          "left": {
+            "Red": {
+              "name": "Push",
+              "inverted": false
+            },
+            "Blue": {
+              "name": "Pull",
+              "inverted": false
+            },
+            "Tan": {
+              "name": "Upper",
+              "inverted": false
+            }
+          },
+          "right": {
+            "Oak": {
+              "name": "Pull",
+              "inverted": true
+            },
+            "Ash": {
+              "name": "Upper",
+              "inverted": false
+            },
+            "Pine": {
+              "name": "Push",
+              "inverted": false
+            }
+          }
+        }
+      },
+      "ready": true,
+      "reason": "Both agents independently identified a single function in the bounded grammar. Their translations agree on every control assignment.",
+      "plan": null,
+      "contest": {
+        "items": [
+          {
+            "label": "One sensor",
+            "body": "Red",
+            "formula": "Red",
+            "fit": {
+              "rows": 8,
+              "errors": 4,
+              "misses": [
+                {
+                  "id": "E3",
+                  "controls": {
+                    "Push": 0,
+                    "Pull": 1,
+                    "Upper": 0
+                  },
+                  "predicted": 0,
+                  "actual": 1
+                },
+                {
+                  "id": "E4",
+                  "controls": {
+                    "Push": 1,
+                    "Pull": 1,
+                    "Upper": 0
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                },
+                {
+                  "id": "E7",
+                  "controls": {
+                    "Push": 0,
+                    "Pull": 1,
+                    "Upper": 1
+                  },
+                  "predicted": 0,
+                  "actual": 1
+                },
+                {
+                  "id": "E8",
+                  "controls": {
+                    "Push": 1,
+                    "Pull": 1,
+                    "Upper": 1
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                }
+              ]
+            },
+            "test": {
+              "rows": 0,
+              "errors": 0,
+              "misses": []
+            },
+            "nodes": 1
+          },
+          {
+            "label": "Left",
+            "body": [
+              "or",
+              [
+                "and",
+                [
+                  "not",
+                  "Red"
+                ],
+                "Blue"
+              ],
+              [
+                "and",
+                "Red",
+                [
+                  "not",
+                  "Blue"
+                ]
+              ]
+            ],
+            "formula": "!Red & Blue | Red & !Blue",
+            "fit": {
+              "rows": 8,
+              "errors": 0,
+              "misses": []
+            },
+            "test": {
+              "rows": 0,
+              "errors": 0,
+              "misses": []
+            },
+            "nodes": 9
+          },
+          {
+            "label": "Right",
+            "body": [
+              "or",
+              [
+                "and",
+                [
+                  "not",
+                  "Oak"
+                ],
+                [
+                  "not",
+                  "Pine"
+                ]
+              ],
+              [
+                "and",
+                "Oak",
+                "Pine"
+              ]
+            ],
+            "formula": "!Oak & !Pine | Oak & Pine",
+            "fit": {
+              "rows": 8,
+              "errors": 0,
+              "misses": []
+            },
+            "test": {
+              "rows": 0,
+              "errors": 0,
+              "misses": []
+            },
+            "nodes": 9
+          },
+          {
+            "label": "Shared",
+            "body": [
+              "or",
+              [
+                "and",
+                [
+                  "not",
+                  "Push"
+                ],
+                "Pull"
+              ],
+              [
+                "and",
+                "Push",
+                [
+                  "not",
+                  "Pull"
+                ]
+              ]
+            ],
+            "formula": "!Push & Pull | Push & !Pull",
+            "fit": {
+              "rows": 8,
+              "errors": 0,
+              "misses": []
+            },
+            "test": {
+              "rows": 0,
+              "errors": 0,
+              "misses": []
+            },
+            "nodes": 9
+          }
+        ],
+        "selected": "Shared",
+        "chosen": [
+          "or",
+          [
+            "and",
+            [
+              "not",
+              "Push"
+            ],
+            "Pull"
+          ],
+          [
+            "and",
+            "Push",
+            [
+              "not",
+              "Pull"
+            ]
+          ]
+        ]
+      },
+      "prior": null,
+      "oldMap": null,
+      "reGrounded": false,
+      "oldDialect": null,
+      "held": null,
+      "checks": [],
+      "failure": false,
+      "action": "invent",
+      "label": "IsNoPusPulOrPusNoPul",
+      "version": 1,
+      "message": "Both agents independently identified a single function in the bounded grammar. Their translations agree on every control assignment.",
+      "change": null,
+      "code": {
+        "formula": "!Push & Pull | Push & !Pull",
+        "label": "IsNoPusPulOrPusNoPul",
+        "repeats": 8,
+        "expanded": 223,
+        "shared": 226,
+        "saved": -3,
+        "teach": 59,
+        "breakEven": 9,
+        "preferred": "expanded"
+      },
+      "certified": true,
+      "proof": {
+        "reserved": 0,
+        "groundFaults": 0,
+        "translationFaults": null,
+        "cases": 8,
+        "proofs": 4
+      },
+      "ontology": {
+        "core": null,
+        "depth": 1,
+        "edges": [],
+        "terms": 1
+      }
+    }
+  ],
+  "book": [
+    {
+      "name": "IsNoPusPulOrPusNoPul",
+      "version": 1,
+      "batch": 1,
+      "body": [
+        "or",
+        [
+          "and",
+          [
+            "not",
+            "Push"
+          ],
+          "Pull"
+        ],
+        [
+          "and",
+          "Push",
+          [
+            "not",
+            "Pull"
+          ]
+        ]
+      ],
+      "signature": "01100110",
+      "formula": "!Push & Pull | Push & !Pull",
+      "ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "source": "Shared",
+      "aliases": [
+        "SeenNoRedBluOrRedNoBlu",
+        "SeenNoOakNoPinOrOakPin"
+      ],
+      "tested": []
+    }
+  ],
+  "dictionary": {
+    "core": null,
+    "common": {},
+    "changes": [],
+    "terms": 1,
+    "depth": 1,
+    "comparisons": 4,
+    "text": "concept IsNoPusPulOrPusNoPul = !Push & Pull | Push & !Pull\n\nlab PariSpace\nagent PariAgent\ncoin Push 1/2\ncoin Pull 1/2\ncoin Upper 1/2\nask PariRead1 IsNoPusPulOrPusNoPul\n\nvalidate PariTruth\nequivalent PariCheck1 !Push & Pull | Push & !Pull == !Push & Pull | Push & !Pull",
+    "defs": [
+      {
+        "name": "IsNoPusPulOrPusNoPul",
+        "body": [
+          "or",
+          [
+            "and",
+            [
+              "not",
+              "Push"
+            ],
+            "Pull"
+          ],
+          [
+            "and",
+            "Push",
+            [
+              "not",
+              "Pull"
+            ]
+          ]
+        ]
+      }
+    ],
+    "classes": [
+      {
+        "name": "IsNoPusPulOrPusNoPul",
+        "members": [
+          "IsNoPusPulOrPusNoPul"
+        ],
+        "kind": "ordinary",
+        "trueCount": 2
+      }
+    ],
+    "edges": []
+  },
+  "dialogue": {
+    "repeats": 8,
+    "timeline": [
+      {
+        "batch": 1,
+        "choice": "teach",
+        "name": "IsNoPusPulOrPusNoPul",
+        "word": "Q1",
+        "delivery": {
+          "left": {
+            "formula": "Blue & !Red | !Blue & Red",
+            "def": {
+              "name": "Q1",
+              "body": [
+                "or",
+                [
+                  "and",
+                  "Blue",
+                  [
+                    "not",
+                    "Red"
+                  ]
+                ],
+                [
+                  "and",
+                  [
+                    "not",
+                    "Blue"
+                  ],
+                  "Red"
+                ]
+              ]
+            },
+            "declaration": "concept Q1 = Blue & !Red | !Blue & Red",
+            "old": null,
+            "oldTest": null,
+            "refresh": true,
+            "literalBytes": 208,
+            "lesson": 39,
+            "checks": 8
+          },
+          "right": {
+            "formula": "!Pine & !Oak | Pine & Oak",
+            "def": {
+              "name": "Q1",
+              "body": [
+                "or",
+                [
+                  "and",
+                  [
+                    "not",
+                    "Pine"
+                  ],
+                  [
+                    "not",
+                    "Oak"
+                  ]
+                ],
+                [
+                  "and",
+                  "Pine",
+                  "Oak"
+                ]
+              ]
+            },
+            "declaration": "concept Q1 = !Pine & !Oak | Pine & Oak",
+            "old": null,
+            "oldTest": null,
+            "refresh": true,
+            "literalBytes": 208,
+            "lesson": 39,
+            "checks": 8
+          }
+        },
+        "previous": null,
+        "updates": [
+          "left",
+          "right"
+        ],
+        "carryErrors": 0,
+        "checks": 16,
+        "literal": 416,
+        "teach": 78,
+        "references": 48,
+        "shared": 126,
+        "sent": 126,
+        "saved": 290
+      }
+    ],
+    "traffic": 126,
+    "uncompressed": 416,
+    "saved": 290
+  }
+}

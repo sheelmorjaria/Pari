@@ -1,0 +1,9 @@
+# pack couriers@0.6
+type Parcel box
+type Zone circle
+type Courier diamond
+relation within Parcel Zone double
+relation covers Courier Zone solid
+relation handles Courier Parcel double
+rule assign: ?p within ?z & ?c covers ?z -> ?c handles ?p
+action endShift: ?c covers ?z -> remove ?c covers ?z

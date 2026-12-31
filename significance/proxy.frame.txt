@@ -1,0 +1,9 @@
+depth 1
+ask EastFast 1
+ask EastDry 2
+ask Split 1
+acts East West
+world W00 9 000 0 12
+world W01 1 011 0 12
+world W10 1 101 12 0
+world W11 9 110 12 0

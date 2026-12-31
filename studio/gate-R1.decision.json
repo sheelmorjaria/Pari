@@ -1,0 +1,305 @@
+{
+  "format": "Pari 0.10 decision",
+  "source": "context Harbour\nroles Person Event Place Record\ntype Person circle\ntype Event capsule\ntype Place hexagon\ntype Record box\nobject Noor Person\nobject Ivo Person\nobject Quay Place\nobject Tower Place\nobject Log Record\nobject Radio Record\nobject Open Event\nobject Leave Event\nallow occurs\nallow if\nallow possible\nallow plan\nallow belief\nallow report\nframe Noor Quay Log 2027-01-01T08:00Z 2027-01-01T09:00Z\nhappens S1 Open\nabsent S2 Leave\nscope Tide possible\n  take Open\n  if Pass Open -> Leave\nend\nscope Route plan Noor\n  happens S5 Leave\nend\nscope Tower belief Ivo\n  frame Ivo Tower Radio 2027-01-01T08:00Z 2027-01-01T08:30Z\n  happens S3 Leave\n  scope Echo belief Noor\n    absent S4 Leave\n  end\nend\n\nensemble Crossing in Tower\nvary Open Leave\nmass 00 2\nmass 01 0\nmass 10 3\nmass 11 5\nrequire Passage Open -> Leave\nquery Departure Leave\nquery ThroughGate Leave given Open\nquery Waiting Open & !Leave\n\nvalidate Direction\ninvariant Safety Leave -> Open\npossible Waiting Open & !Leave\nequivalent Contrapositive Leave -> Open == !Open -> !Leave\njustify Evidence Departure",
+  "review": {
+    "source": "context Harbour\nroles Person Event Place Record\ntype Person circle\ntype Event capsule\ntype Place hexagon\ntype Record box\nobject Noor Person\nobject Ivo Person\nobject Quay Place\nobject Tower Place\nobject Log Record\nobject Radio Record\nobject Open Event\nobject Leave Event\nallow occurs\nallow if\nallow possible\nallow plan\nallow belief\nallow report\nframe Noor Quay Log 2027-01-01T08:00Z 2027-01-01T09:00Z\nhappens S1 Open\nabsent S2 Leave\nscope Tide possible\n  take Open\n  if Pass Open -> Leave\nend\nscope Route plan Noor\n  happens S5 Leave\nend\nscope Tower belief Ivo\n  frame Ivo Tower Radio 2027-01-01T08:00Z 2027-01-01T08:30Z\n  happens S3 Leave\n  scope Echo belief Noor\n    absent S4 Leave\n  end\nend\n\nensemble Crossing in Tower\nvary Open Leave\nmass 00 2\nmass 01 0\nmass 10 3\nmass 11 5\nrequire Passage Open -> Leave\nquery Departure Leave\nquery ThroughGate Leave given Open\nquery Waiting Open & !Leave\n\nvalidate Direction\ninvariant Safety Leave -> Open\npossible Waiting Open & !Leave\nequivalent Contrapositive Leave -> Open == !Open -> !Leave\njustify Evidence Departure",
+    "status": "fail",
+    "summary": "One tested revision passes every check without a vacuous implication. Review the changed cases.",
+    "warnings": [],
+    "diagnostics": [
+      "Ivo / Safety · fail. 1 counterexample(s). First 01. 01 · Open=no, Leave=yes · mass 0",
+      "Ivo / Waiting · fail. No satisfying case in this population."
+    ],
+    "conflicts": [],
+    "vacuous": [],
+    "redundant": [],
+    "examined": 1,
+    "limit": 32,
+    "skipped": 0,
+    "truncated": false,
+    "tied": [],
+    "distinguish": "",
+    "probe": null,
+    "candidates": [
+      {
+        "line": 45,
+        "before": "require Passage Open -> Leave",
+        "after": "require Passage Leave -> Open",
+        "note": "Reverse the implication. All agents pass the protected tests.",
+        "id": "R1",
+        "status": "pass",
+        "score": 2,
+        "safe": true,
+        "gained": [
+          "Ivo / Safety",
+          "Ivo / Waiting"
+        ],
+        "lost": [],
+        "remaining": [],
+        "vacuous": [],
+        "changes": [
+          "Ivo / Departure 5/7 → 1/2",
+          "Ivo / ThroughGate 1 → 5/8",
+          "Ivo / Waiting 0 → 3/10",
+          "Belief Open unknown → yes"
+        ],
+        "witness": "Ivo / 01 (Open, Leave). Current admits this world. Trial excludes it."
+      }
+    ]
+  },
+  "id": "R1",
+  "accepted": "context Harbour\nroles Person Event Place Record\ntype Person circle\ntype Event capsule\ntype Place hexagon\ntype Record box\nobject Noor Person\nobject Ivo Person\nobject Quay Place\nobject Tower Place\nobject Log Record\nobject Radio Record\nobject Open Event\nobject Leave Event\nallow occurs\nallow if\nallow possible\nallow plan\nallow belief\nallow report\nframe Noor Quay Log 2027-01-01T08:00Z 2027-01-01T09:00Z\nhappens S1 Open\nabsent S2 Leave\nscope Tide possible\n  take Open\n  if Pass Open -> Leave\nend\nscope Route plan Noor\n  happens S5 Leave\nend\nscope Tower belief Ivo\n  frame Ivo Tower Radio 2027-01-01T08:00Z 2027-01-01T08:30Z\n  happens S3 Leave\n  scope Echo belief Noor\n    absent S4 Leave\n  end\nend\n\nensemble Crossing in Tower\nvary Open Leave\nmass 00 2\nmass 01 0\nmass 10 3\nmass 11 5\nrequire Passage Leave -> Open\nquery Departure Leave\nquery ThroughGate Leave given Open\nquery Waiting Open & !Leave\n\nvalidate Direction\ninvariant Safety Leave -> Open\npossible Waiting Open & !Leave\nequivalent Contrapositive Leave -> Open == !Open -> !Leave\njustify Evidence Departure",
+  "comparison": {
+    "name": "Crossing",
+    "format": "Pari 0.10 comparison",
+    "clauses": 41,
+    "entries": 52,
+    "readings": [
+      {
+        "mode": "labels",
+        "marks": 231,
+        "frames": 64,
+        "labels": 103
+      },
+      {
+        "mode": "symbols",
+        "marks": 439,
+        "frames": 64,
+        "labels": 0
+      }
+    ],
+    "status": "pass",
+    "roundTrip": true
+  },
+  "before": {
+    "format": "Pari validation 0.9",
+    "name": "Crossing",
+    "title": "Direction",
+    "mode": "ensemble",
+    "domain": "all",
+    "ok": false,
+    "status": "fail",
+    "text": "context Harbour\nroles Person Event Place Record\ntype Person circle\ntype Event capsule\ntype Place hexagon\ntype Record box\nobject Noor Person\nobject Ivo Person\nobject Quay Place\nobject Tower Place\nobject Log Record\nobject Radio Record\nobject Open Event\nobject Leave Event\nallow occurs\nallow if\nallow possible\nallow plan\nallow belief\nallow report\nframe Noor Quay Log 2027-01-01T08:00Z 2027-01-01T09:00Z\nhappens S1 Open\nabsent S2 Leave\nscope Tide possible\n  take Open\n  if Pass Open -> Leave\nend\nscope Route plan Noor\n  happens S5 Leave\nend\nscope Tower belief Ivo\n  frame Ivo Tower Radio 2027-01-01T08:00Z 2027-01-01T08:30Z\n  happens S3 Leave\n  scope Echo belief Noor\n    absent S4 Leave\n  end\nend\n\nensemble Crossing in Tower\nvary Open Leave\nmass 00 2\nmass 01 0\nmass 10 3\nmass 11 5\nrequire Passage Open -> Leave\nquery Departure Leave\nquery ThroughGate Leave given Open\nquery Waiting Open & !Leave\n\nvalidate Direction\ninvariant Safety Leave -> Open\npossible Waiting Open & !Leave\nequivalent Contrapositive Leave -> Open == !Open -> !Leave\njustify Evidence Departure",
+    "runs": [
+      {
+        "agent": "Ivo",
+        "status": "fail",
+        "verified": true,
+        "admissible": 3,
+        "retained": 3,
+        "mean": {},
+        "evidenceMass": null,
+        "checks": [
+          {
+            "id": "Safety",
+            "op": "invariant",
+            "statement": "invariant Safety Leave -> Open",
+            "status": "fail",
+            "message": "1 counterexample(s). First 01.",
+            "witness": {
+              "id": "01",
+              "values": {
+                "Open": false,
+                "Leave": true
+              },
+              "ranges": {},
+              "mass": "0",
+              "actual": false,
+              "comparison": null
+            },
+            "tests": 3
+          },
+          {
+            "id": "Waiting",
+            "op": "possible",
+            "statement": "possible Waiting Open & !Leave",
+            "status": "fail",
+            "message": "No satisfying case in this population.",
+            "witness": null,
+            "tests": 3
+          },
+          {
+            "id": "Contrapositive",
+            "op": "equivalent",
+            "statement": "equivalent Contrapositive Leave -> Open == !Open -> !Leave",
+            "status": "pass",
+            "message": "All 3 cases agree.",
+            "witness": null,
+            "tests": 3
+          },
+          {
+            "id": "Evidence",
+            "op": "justify",
+            "statement": "justify Evidence Departure",
+            "status": "pass",
+            "message": "Departure uses 2 of 3 cases. Matched mass 5/7 divided by eligible mass 1 gives 5/7.",
+            "witness": null,
+            "tests": 3
+          }
+        ],
+        "queries": [
+          {
+            "id": "Departure",
+            "formula": "Leave",
+            "condition": null,
+            "p": "5/7",
+            "count": 3,
+            "yes": 2,
+            "numerator": "5/7",
+            "denominator": "1",
+            "examples": [
+              "01",
+              "11"
+            ],
+            "verified": true
+          },
+          {
+            "id": "ThroughGate",
+            "formula": "Leave",
+            "condition": "Open",
+            "p": "1",
+            "count": 1,
+            "yes": 1,
+            "numerator": "5/7",
+            "denominator": "5/7",
+            "examples": [
+              "11"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Waiting",
+            "formula": "Open & !Leave",
+            "condition": null,
+            "p": "0",
+            "count": 3,
+            "yes": 0,
+            "numerator": "0",
+            "denominator": "1",
+            "examples": [],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      }
+    ],
+    "exchange": null
+  },
+  "after": {
+    "format": "Pari validation 0.9",
+    "name": "Crossing",
+    "title": "Direction",
+    "mode": "ensemble",
+    "domain": "all",
+    "ok": true,
+    "status": "pass",
+    "text": "context Harbour\nroles Person Event Place Record\ntype Person circle\ntype Event capsule\ntype Place hexagon\ntype Record box\nobject Noor Person\nobject Ivo Person\nobject Quay Place\nobject Tower Place\nobject Log Record\nobject Radio Record\nobject Open Event\nobject Leave Event\nallow occurs\nallow if\nallow possible\nallow plan\nallow belief\nallow report\nframe Noor Quay Log 2027-01-01T08:00Z 2027-01-01T09:00Z\nhappens S1 Open\nabsent S2 Leave\nscope Tide possible\n  take Open\n  if Pass Open -> Leave\nend\nscope Route plan Noor\n  happens S5 Leave\nend\nscope Tower belief Ivo\n  frame Ivo Tower Radio 2027-01-01T08:00Z 2027-01-01T08:30Z\n  happens S3 Leave\n  scope Echo belief Noor\n    absent S4 Leave\n  end\nend\n\nensemble Crossing in Tower\nvary Open Leave\nmass 00 2\nmass 01 0\nmass 10 3\nmass 11 5\nrequire Passage Leave -> Open\nquery Departure Leave\nquery ThroughGate Leave given Open\nquery Waiting Open & !Leave\n\nvalidate Direction\ninvariant Safety Leave -> Open\npossible Waiting Open & !Leave\nequivalent Contrapositive Leave -> Open == !Open -> !Leave\njustify Evidence Departure",
+    "runs": [
+      {
+        "agent": "Ivo",
+        "status": "pass",
+        "verified": true,
+        "admissible": 3,
+        "retained": 3,
+        "mean": {},
+        "evidenceMass": null,
+        "checks": [
+          {
+            "id": "Safety",
+            "op": "invariant",
+            "statement": "invariant Safety Leave -> Open",
+            "status": "pass",
+            "message": "All 3 cases agree.",
+            "witness": null,
+            "tests": 3
+          },
+          {
+            "id": "Waiting",
+            "op": "possible",
+            "statement": "possible Waiting Open & !Leave",
+            "status": "pass",
+            "message": "1 satisfying cases. First witness 10.",
+            "witness": {
+              "id": "10",
+              "values": {
+                "Open": true,
+                "Leave": false
+              },
+              "ranges": {},
+              "mass": "3/10",
+              "actual": true,
+              "comparison": null
+            },
+            "tests": 3
+          },
+          {
+            "id": "Contrapositive",
+            "op": "equivalent",
+            "statement": "equivalent Contrapositive Leave -> Open == !Open -> !Leave",
+            "status": "pass",
+            "message": "All 3 cases agree.",
+            "witness": null,
+            "tests": 3
+          },
+          {
+            "id": "Evidence",
+            "op": "justify",
+            "statement": "justify Evidence Departure",
+            "status": "pass",
+            "message": "Departure uses 1 of 3 cases. Matched mass 1/2 divided by eligible mass 1 gives 1/2.",
+            "witness": null,
+            "tests": 3
+          }
+        ],
+        "queries": [
+          {
+            "id": "Departure",
+            "formula": "Leave",
+            "condition": null,
+            "p": "1/2",
+            "count": 3,
+            "yes": 1,
+            "numerator": "1/2",
+            "denominator": "1",
+            "examples": [
+              "11"
+            ],
+            "verified": true
+          },
+          {
+            "id": "ThroughGate",
+            "formula": "Leave",
+            "condition": "Open",
+            "p": "5/8",
+            "count": 2,
+            "yes": 1,
+            "numerator": "1/2",
+            "denominator": "4/5",
+            "examples": [
+              "11"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Waiting",
+            "formula": "Open & !Leave",
+            "condition": null,
+            "p": "3/10",
+            "count": 3,
+            "yes": 1,
+            "numerator": "3/10",
+            "denominator": "1",
+            "examples": [
+              "10"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      }
+    ],
+    "exchange": null
+  }
+}

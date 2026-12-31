@@ -1,0 +1,282 @@
+# One-way freight line. Each of stops 21 to 52 holds two loads.
+# Reachability needs at least one open segment. The carrier disputes one route.
+type Stop hexagon
+type Consignment box
+object Stop01 Stop
+object Stop02 Stop
+object Stop03 Stop
+object Stop04 Stop
+object Stop05 Stop
+object Stop06 Stop
+object Stop07 Stop
+object Stop08 Stop
+object Stop09 Stop
+object Stop10 Stop
+object Stop11 Stop
+object Stop12 Stop
+object Stop13 Stop
+object Stop14 Stop
+object Stop15 Stop
+object Stop16 Stop
+object Stop17 Stop
+object Stop18 Stop
+object Stop19 Stop
+object Stop20 Stop
+object Stop21 Stop
+object Stop22 Stop
+object Stop23 Stop
+object Stop24 Stop
+object Stop25 Stop
+object Stop26 Stop
+object Stop27 Stop
+object Stop28 Stop
+object Stop29 Stop
+object Stop30 Stop
+object Stop31 Stop
+object Stop32 Stop
+object Stop33 Stop
+object Stop34 Stop
+object Stop35 Stop
+object Stop36 Stop
+object Stop37 Stop
+object Stop38 Stop
+object Stop39 Stop
+object Stop40 Stop
+object Stop41 Stop
+object Stop42 Stop
+object Stop43 Stop
+object Stop44 Stop
+object Stop45 Stop
+object Stop46 Stop
+object Stop47 Stop
+object Stop48 Stop
+object Stop49 Stop
+object Stop50 Stop
+object Stop51 Stop
+object Stop52 Stop
+object Stop53 Stop
+object Stop54 Stop
+object Stop55 Stop
+object Stop56 Stop
+object Stop57 Stop
+object Stop58 Stop
+object Stop59 Stop
+object Stop60 Stop
+object Stop61 Stop
+object Stop62 Stop
+object Stop63 Stop
+object Stop64 Stop
+object Load01 Consignment
+object Load02 Consignment
+object Load03 Consignment
+object Load04 Consignment
+object Load05 Consignment
+object Load06 Consignment
+object Load07 Consignment
+object Load08 Consignment
+object Load09 Consignment
+object Load10 Consignment
+object Load11 Consignment
+object Load12 Consignment
+object Load13 Consignment
+object Load14 Consignment
+object Load15 Consignment
+object Load16 Consignment
+object Load17 Consignment
+object Load18 Consignment
+object Load19 Consignment
+object Load20 Consignment
+object Load21 Consignment
+object Load22 Consignment
+object Load23 Consignment
+object Load24 Consignment
+object Load25 Consignment
+object Load26 Consignment
+object Load27 Consignment
+object Load28 Consignment
+object Load29 Consignment
+object Load30 Consignment
+object Load31 Consignment
+object Load32 Consignment
+object Load33 Consignment
+object Load34 Consignment
+object Load35 Consignment
+object Load36 Consignment
+object Load37 Consignment
+object Load38 Consignment
+object Load39 Consignment
+object Load40 Consignment
+object Load41 Consignment
+object Load42 Consignment
+object Load43 Consignment
+object Load44 Consignment
+object Load45 Consignment
+object Load46 Consignment
+object Load47 Consignment
+object Load48 Consignment
+object Load49 Consignment
+object Load50 Consignment
+object Load51 Consignment
+object Load52 Consignment
+object Load53 Consignment
+object Load54 Consignment
+object Load55 Consignment
+object Load56 Consignment
+object Load57 Consignment
+object Load58 Consignment
+object Load59 Consignment
+object Load60 Consignment
+object Load61 Consignment
+object Load62 Consignment
+object Load63 Consignment
+object Load64 Consignment
+
+relation next Stop Stop solid
+relation reaches Stop Stop double
+relation at Consignment Stop solid
+relation canReach Consignment Stop double
+relation underReview Stop Stop dashed
+relation suspended Stop Stop dashed
+
+tell Stop01 next Stop02
+tell Stop02 next Stop03
+tell Stop03 next Stop04
+tell Stop04 next Stop05
+tell Stop05 next Stop06
+tell Stop06 next Stop07
+tell Stop07 next Stop08
+tell Stop08 next Stop09
+tell Stop09 next Stop10
+tell Stop10 next Stop11
+tell Stop11 next Stop12
+tell Stop12 next Stop13
+tell Stop13 next Stop14
+tell Stop14 next Stop15
+tell Stop15 next Stop16
+tell Stop16 next Stop17
+tell Stop17 next Stop18
+tell Stop18 next Stop19
+tell Stop19 next Stop20
+tell Stop20 next Stop21
+tell Stop21 next Stop22
+tell Stop22 next Stop23
+tell Stop23 next Stop24
+tell Stop24 next Stop25
+tell Stop25 next Stop26
+tell Stop26 next Stop27
+tell Stop27 next Stop28
+tell Stop28 next Stop29
+tell Stop29 next Stop30
+tell Stop30 next Stop31
+tell Stop31 next Stop32
+tell Stop32 next Stop33
+tell Stop33 next Stop34
+tell Stop34 next Stop35
+tell Stop35 next Stop36
+tell Stop36 next Stop37
+tell Stop37 next Stop38
+tell Stop38 next Stop39
+tell Stop39 next Stop40
+tell Stop40 next Stop41
+tell Stop41 next Stop42
+tell Stop42 next Stop43
+tell Stop43 next Stop44
+tell Stop44 next Stop45
+tell Stop45 next Stop46
+tell Stop46 next Stop47
+tell Stop47 next Stop48
+tell Stop48 next Stop49
+tell Stop49 next Stop50
+tell Stop50 next Stop51
+tell Stop51 next Stop52
+tell Stop52 next Stop53
+tell Stop53 next Stop54
+tell Stop54 next Stop55
+tell Stop55 next Stop56
+tell Stop56 next Stop57
+tell Stop57 next Stop58
+tell Stop58 next Stop59
+tell Stop59 next Stop60
+tell Stop60 next Stop61
+tell Stop61 next Stop62
+tell Stop62 next Stop63
+tell Stop63 next Stop64
+tell Load01 at Stop21
+tell Load02 at Stop21
+tell Load03 at Stop22
+tell Load04 at Stop22
+tell Load05 at Stop23
+tell Load06 at Stop23
+tell Load07 at Stop24
+tell Load08 at Stop24
+tell Load09 at Stop25
+tell Load10 at Stop25
+tell Load11 at Stop26
+tell Load12 at Stop26
+tell Load13 at Stop27
+tell Load14 at Stop27
+tell Load15 at Stop28
+tell Load16 at Stop28
+tell Load17 at Stop29
+tell Load18 at Stop29
+tell Load19 at Stop30
+tell Load20 at Stop30
+tell Load21 at Stop31
+tell Load22 at Stop31
+tell Load23 at Stop32
+tell Load24 at Stop32
+tell Load25 at Stop33
+tell Load26 at Stop33
+tell Load27 at Stop34
+tell Load28 at Stop34
+tell Load29 at Stop35
+tell Load30 at Stop35
+tell Load31 at Stop36
+tell Load32 at Stop36
+tell Load33 at Stop37
+tell Load34 at Stop37
+tell Load35 at Stop38
+tell Load36 at Stop38
+tell Load37 at Stop39
+tell Load38 at Stop39
+tell Load39 at Stop40
+tell Load40 at Stop40
+tell Load41 at Stop41
+tell Load42 at Stop41
+tell Load43 at Stop42
+tell Load44 at Stop42
+tell Load45 at Stop43
+tell Load46 at Stop43
+tell Load47 at Stop44
+tell Load48 at Stop44
+tell Load49 at Stop45
+tell Load50 at Stop45
+tell Load51 at Stop46
+tell Load52 at Stop46
+tell Load53 at Stop47
+tell Load54 at Stop47
+tell Load55 at Stop48
+tell Load56 at Stop48
+tell Load57 at Stop49
+tell Load58 at Stop49
+tell Load59 at Stop50
+tell Load60 at Stop50
+tell Load61 at Stop51
+tell Load62 at Stop51
+tell Load63 at Stop52
+tell Load64 at Stop52
+tell Stop48 underReview Stop49
+deny Stop64 reaches Stop01
+deny Load01 canReach Stop64
+
+rule firstLeg: ?a next ?b -> ?a reaches ?b
+rule onward: ?a reaches ?b & ?b next ?c -> ?a reaches ?c
+rule route: ?l at ?a & ?a reaches ?b -> ?l canReach ?b
+action suspend: ?a underReview ?b & ?a next ?b -> remove ?a next ?b & add ?a suspended ?b
+
+ask Stop01 reaches Stop64
+ask Load01 canReach Stop64
+ask Stop64 reaches Stop01
+ask Stop02 reaches Stop01
+ask Stop01 reaches Stop48
+want Load64 canReach Stop64

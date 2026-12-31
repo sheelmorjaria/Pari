@@ -1,0 +1,26 @@
+concept XPeOrOvNoS(Arg1) = Arg1 & (Permit | Override) & !Storm
+
+lab Signals
+agent Ari
+coin Permit 1/2
+coin Override 1/4
+coin Storm 1/3
+coin North 1/2
+coin South 1/2
+coin West 1/2
+coin East 1/2
+coin Centre 1/2
+cause N XPeOrOvNoS(North)
+cause S XPeOrOvNoS(South)
+cause W XPeOrOvNoS(West)
+cause E XPeOrOvNoS(East)
+cause C XPeOrOvNoS(Centre)
+ask First N
+ask Double N & S
+ask Either N | W
+
+validate Signals
+invariant Protected N -> !Storm
+possible SouthAlone S & !N
+expect Two Double eq 5/48
+justify Trace First

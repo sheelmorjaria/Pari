@@ -1,0 +1,2 @@
+distance = loop(x,12)
+strength = clip(0.96 - 0.12 * distance,0,1)

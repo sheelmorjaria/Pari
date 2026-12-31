@@ -1,0 +1,235 @@
+[
+  {
+    "name": "gate",
+    "proof": {
+      "name": "Crossing",
+      "format": "Pari 0.10 comparison",
+      "clauses": 41,
+      "entries": 52,
+      "readings": [
+        {
+          "mode": "labels",
+          "marks": 231,
+          "frames": 64,
+          "labels": 103
+        },
+        {
+          "mode": "symbols",
+          "marks": 439,
+          "frames": 64,
+          "labels": 0
+        }
+      ],
+      "status": "fail",
+      "roundTrip": true
+    },
+    "examined": 1,
+    "eligible": [
+      "R1"
+    ],
+    "summary": "One tested revision passes every check without a vacuous implication. Review the changed cases."
+  },
+  {
+    "name": "archive",
+    "proof": {
+      "name": "Archive",
+      "format": "Pari 0.10 comparison",
+      "clauses": 16,
+      "entries": 21,
+      "readings": [
+        {
+          "mode": "labels",
+          "marks": 99,
+          "frames": 30,
+          "labels": 39
+        },
+        {
+          "mode": "symbols",
+          "marks": 155,
+          "frames": 30,
+          "labels": 0
+        }
+      ],
+      "status": "fail",
+      "roundTrip": true
+    },
+    "examined": 1,
+    "eligible": [
+      "R1"
+    ],
+    "summary": "One tested revision passes every check without a vacuous implication. Review the changed cases."
+  },
+  {
+    "name": "alternatives",
+    "proof": {
+      "name": "Access",
+      "format": "Pari 0.10 comparison",
+      "clauses": 13,
+      "entries": 15,
+      "readings": [
+        {
+          "mode": "labels",
+          "marks": 73,
+          "frames": 21,
+          "labels": 31
+        },
+        {
+          "mode": "symbols",
+          "marks": 113,
+          "frames": 21,
+          "labels": 0
+        }
+      ],
+      "status": "fail",
+      "roundTrip": true
+    },
+    "examined": 3,
+    "eligible": [
+      "R2",
+      "R3"
+    ],
+    "summary": "2 alternatives pass. The existing tests cannot select a unique rule."
+  },
+  {
+    "name": "wind",
+    "proof": {
+      "name": "Wind",
+      "format": "Pari 0.10 comparison",
+      "clauses": 11,
+      "entries": 15,
+      "readings": [
+        {
+          "mode": "labels",
+          "marks": 60,
+          "frames": 17,
+          "labels": 26
+        },
+        {
+          "mode": "symbols",
+          "marks": 96,
+          "frames": 17,
+          "labels": 0
+        }
+      ],
+      "status": "fail",
+      "roundTrip": true
+    },
+    "examined": 5,
+    "eligible": [
+      "R1"
+    ],
+    "summary": "One tested revision passes every check without a vacuous implication. Review the changed cases."
+  },
+  {
+    "name": "beacon",
+    "proof": {
+      "name": "Beacon",
+      "format": "Pari 0.10 comparison",
+      "clauses": 10,
+      "entries": 12,
+      "readings": [
+        {
+          "mode": "labels",
+          "marks": 49,
+          "frames": 14,
+          "labels": 21
+        },
+        {
+          "mode": "symbols",
+          "marks": 74,
+          "frames": 14,
+          "labels": 0
+        }
+      ],
+      "status": "pass",
+      "roundTrip": true
+    },
+    "examined": 1,
+    "eligible": [],
+    "summary": "The model passes, but at least one implication has no triggering case."
+  },
+  {
+    "name": "boundary",
+    "proof": {
+      "name": "Boundary",
+      "format": "Pari 0.10 comparison",
+      "clauses": 13,
+      "entries": 18,
+      "readings": [
+        {
+          "mode": "labels",
+          "marks": 69,
+          "frames": 19,
+          "labels": 31
+        },
+        {
+          "mode": "symbols",
+          "marks": 117,
+          "frames": 19,
+          "labels": 0
+        }
+      ],
+      "status": "fail",
+      "roundTrip": true
+    },
+    "examined": 10,
+    "eligible": [],
+    "summary": "The checks themselves conflict. No rule change can satisfy all of them."
+  },
+  {
+    "name": "plans",
+    "proof": {
+      "name": "TwoPlans",
+      "format": "Pari 0.10 comparison",
+      "clauses": 20,
+      "entries": 23,
+      "readings": [
+        {
+          "mode": "labels",
+          "marks": 125,
+          "frames": 34,
+          "labels": 57
+        },
+        {
+          "mode": "symbols",
+          "marks": 212,
+          "frames": 34,
+          "labels": 0
+        }
+      ],
+      "status": "pass",
+      "roundTrip": true
+    },
+    "examined": 2,
+    "eligible": [],
+    "summary": "All current checks pass. No revision is proposed."
+  },
+  {
+    "name": "harbour",
+    "proof": {
+      "name": "Harbour",
+      "format": "Pari 0.10 comparison",
+      "clauses": 21,
+      "entries": 28,
+      "readings": [
+        {
+          "mode": "labels",
+          "marks": 117,
+          "frames": 30,
+          "labels": 57
+        },
+        {
+          "mode": "symbols",
+          "marks": 216,
+          "frames": 30,
+          "labels": 0
+        }
+      ],
+      "status": "pass",
+      "roundTrip": true
+    },
+    "examined": 7,
+    "eligible": [],
+    "summary": "All current checks pass. No revision is proposed."
+  }
+]

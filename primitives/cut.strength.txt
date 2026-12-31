@@ -1,0 +1,2 @@
+distance = above(gap(x),9)
+strength = clip(0.8 - 0.6 * distance,0,1)

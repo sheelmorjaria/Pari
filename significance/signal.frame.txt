@@ -1,0 +1,8 @@
+depth 2
+ask North 1
+ask South 1
+acts Match Differ
+world W00 1 00 10 0
+world W01 1 01 0 10
+world W10 1 10 0 10
+world W11 1 11 10 0

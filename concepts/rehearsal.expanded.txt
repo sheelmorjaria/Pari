@@ -1,0 +1,23 @@
+lab Rehearsal
+agent Jo
+coin Badge 1/2
+coin Trained 1/2
+coin Suspended 1/4
+coin Power 3/4
+coin Fault 1/5
+coin Spare 1/2
+coin Early 1/2
+cause Keys Badge & Trained & !Suspended & Early
+cause Entry Badge & Trained & !Suspended & !Early
+ask Person Badge & Trained & !Suspended
+ask Later Badge & Trained & !Suspended given !Early
+cause Main (Power | Spare) & !Fault & Early
+cause Late (Power | Spare) & !Fault & !Early
+ask Stage (Power | Spare) & !Fault
+ask Ready (Power | Spare) & !Fault given Early
+
+validate Studio
+expect Availability Stage eq 7/10
+expect Access Person eq 3/16
+invariant Protected Main -> !Fault
+possible Lights Late & Entry

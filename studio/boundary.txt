@@ -1,0 +1,14 @@
+lab Boundary
+agent Noor
+uniform Height 0 10 m
+threshold Inclusive Height ge 6
+threshold Strict Height gt 6
+ask First Inclusive
+ask Second Strict
+
+validate EdgeRules
+expect Area First eq 2/5
+expect OtherArea Second eq 2/5
+equivalent BoundaryCheck Inclusive == Strict
+possible AtSix Inclusive & !Strict
+justify Proof First

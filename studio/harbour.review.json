@@ -1,0 +1,181 @@
+{
+  "source": "lab Harbour\nagent Noor\nagent Ivo\nprior Noor Rate 1 1\nprior Ivo Rate 2 2\nsample Dock Noor Rate 8 2\nsend Noor Ivo Dock\nuniform Tide 0 10 m\nthreshold High Tide ge 6\ncoin Ready $Rate\ncause Open High | Ready\ncause Leave Open & Ready\nask Departure Leave\nask Gate Open\nask GivenOpen Leave given Open\ndecide Sail Departure ge 2/3\n\nvalidate HarbourRules\ninvariant Safety Leave -> Open\npossible Waiting Open & !Leave\nequivalent Link Leave == Open & Ready\njustify Trace Departure",
+  "status": "pass",
+  "summary": "All current checks pass. No revision is proposed.",
+  "warnings": [],
+  "diagnostics": [],
+  "conflicts": [],
+  "vacuous": [],
+  "redundant": [],
+  "examined": 7,
+  "limit": 32,
+  "skipped": 0,
+  "truncated": false,
+  "tied": [],
+  "distinguish": "",
+  "probe": null,
+  "candidates": [
+    {
+      "line": 9,
+      "before": "threshold High Tide ge 6",
+      "after": "threshold High Tide gt 6",
+      "note": "Compare the same measurement at the same cutoff with gt. The original already passes.",
+      "id": "R1",
+      "status": "pass",
+      "score": 0,
+      "safe": false,
+      "gained": [],
+      "lost": [],
+      "remaining": [],
+      "vacuous": [],
+      "changes": [],
+      "witness": "Noor / Tide in {6}, Ready=no. Current gives High=yes. Trial gives High=no."
+    },
+    {
+      "line": 9,
+      "before": "threshold High Tide ge 6",
+      "after": "threshold High Tide lt 6",
+      "note": "Compare the same measurement at the same cutoff with lt. The original already passes.",
+      "id": "R2",
+      "status": "pass",
+      "score": 0,
+      "safe": false,
+      "gained": [],
+      "lost": [],
+      "remaining": [],
+      "vacuous": [],
+      "changes": [
+        "Noor / Gate 17/20 → 9/10",
+        "Noor / GivenOpen 15/17 → 5/6",
+        "Ivo / Gate 7/10 → 4/5",
+        "Ivo / GivenOpen 5/7 → 5/8"
+      ],
+      "witness": "Noor / Tide in {0}, Ready=no. Current gives High=no. Trial gives High=yes."
+    },
+    {
+      "line": 9,
+      "before": "threshold High Tide ge 6",
+      "after": "threshold High Tide le 6",
+      "note": "Compare the same measurement at the same cutoff with le. The original already passes.",
+      "id": "R3",
+      "status": "pass",
+      "score": 0,
+      "safe": false,
+      "gained": [],
+      "lost": [],
+      "remaining": [],
+      "vacuous": [],
+      "changes": [
+        "Noor / Gate 17/20 → 9/10",
+        "Noor / GivenOpen 15/17 → 5/6",
+        "Ivo / Gate 7/10 → 4/5",
+        "Ivo / GivenOpen 5/7 → 5/8"
+      ],
+      "witness": "Noor / Tide in {0}, Ready=no. Current gives High=no. Trial gives High=yes."
+    },
+    {
+      "line": 9,
+      "before": "threshold High Tide ge 6",
+      "after": "threshold High Tide eq 6",
+      "note": "Compare the same measurement at the same cutoff with eq. The original already passes.",
+      "id": "R4",
+      "status": "pass",
+      "score": 0,
+      "safe": false,
+      "gained": [],
+      "lost": [],
+      "remaining": [],
+      "vacuous": [],
+      "changes": [
+        "Noor / Gate 17/20 → 3/4",
+        "Noor / GivenOpen 15/17 → 1",
+        "Ivo / Gate 7/10 → 1/2",
+        "Ivo / GivenOpen 5/7 → 1"
+      ],
+      "witness": "Noor / Tide in (6,10), Ready=no. Current gives High=yes. Trial gives High=no."
+    },
+    {
+      "line": 9,
+      "before": "threshold High Tide ge 6",
+      "after": "threshold High Tide ne 6",
+      "note": "Compare the same measurement at the same cutoff with ne. The original already passes.",
+      "id": "R5",
+      "status": "pass",
+      "score": 0,
+      "safe": false,
+      "gained": [],
+      "lost": [],
+      "remaining": [],
+      "vacuous": [],
+      "changes": [
+        "Noor / Gate 17/20 → 1",
+        "Noor / GivenOpen 15/17 → 3/4",
+        "Ivo / Gate 7/10 → 1",
+        "Ivo / GivenOpen 5/7 → 1/2"
+      ],
+      "witness": "Noor / Tide in {0}, Ready=no. Current gives High=no. Trial gives High=yes."
+    },
+    {
+      "line": 11,
+      "before": "cause Open High | Ready",
+      "after": "cause Open High & Ready",
+      "note": "Change OR to AND. Earlier checks regress.",
+      "id": "R6",
+      "status": "fail",
+      "score": -2,
+      "safe": false,
+      "gained": [],
+      "lost": [
+        "Noor / Waiting",
+        "Ivo / Waiting"
+      ],
+      "remaining": [
+        "Noor / Waiting · fail",
+        "Ivo / Waiting · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Noor / Departure 3/4 → 3/10",
+        "Noor / Gate 17/20 → 3/10",
+        "Noor / GivenOpen 15/17 → 1",
+        "Noor / Sail yes → no",
+        "Ivo / Departure 1/2 → 1/5",
+        "Ivo / Gate 7/10 → 1/5",
+        "Ivo / GivenOpen 5/7 → 1"
+      ],
+      "witness": "Noor / Tide in {0}, Ready=yes. Current gives Open=yes. Trial gives Open=no."
+    },
+    {
+      "line": 12,
+      "before": "cause Leave Open & Ready",
+      "after": "cause Leave Open | Ready",
+      "note": "Change AND to OR. Earlier checks regress.",
+      "id": "R7",
+      "status": "fail",
+      "score": -4,
+      "safe": false,
+      "gained": [],
+      "lost": [
+        "Noor / Waiting",
+        "Noor / Link",
+        "Ivo / Waiting",
+        "Ivo / Link"
+      ],
+      "remaining": [
+        "Noor / Waiting · fail",
+        "Noor / Link · fail",
+        "Ivo / Waiting · fail",
+        "Ivo / Link · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Noor / Departure 3/4 → 17/20",
+        "Noor / GivenOpen 15/17 → 1",
+        "Ivo / Departure 1/2 → 7/10",
+        "Ivo / GivenOpen 5/7 → 1",
+        "Ivo / Sail no → yes"
+      ],
+      "witness": "Noor / Tide in {6}, Ready=no. Current gives Leave=no. Trial gives Leave=yes."
+    }
+  ]
+}

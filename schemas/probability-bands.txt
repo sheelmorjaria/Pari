@@ -1,0 +1,13 @@
+# pack probability-bands@0.6
+type Event capsule
+type Band triangle
+type Review box
+relation assessedAs Event Band dashed
+relation callsFor Band Review solid
+relation reviewLevel Event Review double
+relation revisedTo Event Band dashed
+relation meetsCutoff Event Band double
+value RainChance probability 0.80
+value UpdatedChance probability 0.35
+rule handling: ?e assessedAs ?b & ?b callsFor ?r -> ?e reviewLevel ?r
+action revise: ?e assessedAs ?a & ?e revisedTo ?b & ?a != ?b -> remove ?e assessedAs ?a & remove ?e revisedTo ?b & add ?e assessedAs ?b & set RainChance UpdatedChance

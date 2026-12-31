@@ -1,0 +1,3301 @@
+{
+  "format": "Pari 0.14 review",
+  "csv": "id,phase,source,field.Heat,field.Dry,extra.Wind,extra.Load,outcome\nE1,study,Earlier,0,0,0,0,0\nE2,study,Earlier,0,0,1,1,1\nE3,study,Earlier,1,0,0,0,0\nE4,study,Earlier,1,0,1,1,1\nE5,study,Earlier,0,1,0,0,0\nE6,study,Earlier,0,1,1,1,1\nE7,study,Earlier,1,1,0,0,1\nE8,study,Earlier,1,1,1,1,1",
+  "origin": null,
+  "prior": null,
+  "discovery": {
+    "diagnosis": "ambiguous",
+    "reason": "2 measured changes fit, with 2 candidate functions counted across changes.",
+    "next": "Seek the proposed disagreement in a fresh observation if the combination is feasible. Keep the readings separate until then.",
+    "feature": {
+      "status": "ambiguous",
+      "reason": "2 measured changes fit, with 2 candidate functions counted across changes.",
+      "base": {
+        "status": "conflict",
+        "name": null,
+        "body": null,
+        "formula": null,
+        "signature": null,
+        "fields": [
+          "Heat",
+          "Dry"
+        ],
+        "reason": "Identical inputs have opposing outcomes. Review the observation IDs.",
+        "rows": 8,
+        "positives": 5,
+        "negatives": 3,
+        "distinct": 4,
+        "worlds": 4,
+        "guesses": 16,
+        "consistent": 0,
+        "shortest": 0,
+        "leaves": null,
+        "used": [],
+        "origin": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "E8"
+        ],
+        "rivals": [],
+        "probe": null,
+        "conflicts": [
+          {
+            "v": {
+              "Heat": 0,
+              "Dry": 0
+            },
+            "zero": [
+              "E1"
+            ],
+            "one": [
+              "E2"
+            ]
+          },
+          {
+            "v": {
+              "Heat": 1,
+              "Dry": 0
+            },
+            "zero": [
+              "E3"
+            ],
+            "one": [
+              "E4"
+            ]
+          },
+          {
+            "v": {
+              "Heat": 0,
+              "Dry": 1
+            },
+            "zero": [
+              "E5"
+            ],
+            "one": [
+              "E6"
+            ]
+          }
+        ],
+        "closest": {
+          "body": "Heat",
+          "formula": "Heat",
+          "signature": "0101",
+          "leaves": 1,
+          "errors": 3,
+          "missed": [
+            "E2",
+            "E3",
+            "E6"
+          ]
+        },
+        "verified": true
+      },
+      "conflicts": [
+        {
+          "v": {
+            "Heat": 0,
+            "Dry": 0
+          },
+          "zero": [
+            "E1"
+          ],
+          "one": [
+            "E2"
+          ]
+        },
+        {
+          "v": {
+            "Heat": 1,
+            "Dry": 0
+          },
+          "zero": [
+            "E3"
+          ],
+          "one": [
+            "E4"
+          ]
+        },
+        {
+          "v": {
+            "Heat": 0,
+            "Dry": 1
+          },
+          "zero": [
+            "E5"
+          ],
+          "one": [
+            "E6"
+          ]
+        }
+      ],
+      "hidden": {
+        "field": "H",
+        "pivot": "Heat",
+        "models": [
+          {
+            "formula": "H",
+            "body": "H",
+            "assignments": [
+              {
+                "id": "E1",
+                "h": 0
+              },
+              {
+                "id": "E2",
+                "h": 1
+              },
+              {
+                "id": "E3",
+                "h": 0
+              },
+              {
+                "id": "E4",
+                "h": 1
+              },
+              {
+                "id": "E5",
+                "h": 0
+              },
+              {
+                "id": "E6",
+                "h": 1
+              },
+              {
+                "id": "E7",
+                "h": 1
+              },
+              {
+                "id": "E8",
+                "h": 1
+              }
+            ]
+          },
+          {
+            "formula": "H & !Heat | !H & Heat",
+            "body": [
+              "or",
+              [
+                "and",
+                "H",
+                [
+                  "not",
+                  "Heat"
+                ]
+              ],
+              [
+                "and",
+                [
+                  "not",
+                  "H"
+                ],
+                "Heat"
+              ]
+            ],
+            "assignments": [
+              {
+                "id": "E1",
+                "h": 0
+              },
+              {
+                "id": "E2",
+                "h": 1
+              },
+              {
+                "id": "E3",
+                "h": 1
+              },
+              {
+                "id": "E4",
+                "h": 0
+              },
+              {
+                "id": "E5",
+                "h": 0
+              },
+              {
+                "id": "E6",
+                "h": 1
+              },
+              {
+                "id": "E7",
+                "h": 0
+              },
+              {
+                "id": "E8",
+                "h": 0
+              }
+            ]
+          }
+        ],
+        "experiment": {
+          "v": {
+            "Heat": 1,
+            "Dry": 0
+          },
+          "h": 0,
+          "predictions": [
+            0,
+            1
+          ]
+        },
+        "question": "Identify an independent, pre-outcome measurement for H. Repeat the setting with Heat = 1 and H = 0. The models predict 0 and 1.",
+        "warning": "Both histories assign H after seeing the outcomes. They show why a hidden distinction is possible. Neither its existence nor its cause follows. Check for noise, coding errors and changes over time."
+      },
+      "trials": [
+        {
+          "kind": "extra",
+          "field": "Wind",
+          "lower": null,
+          "cut": null,
+          "fields": [
+            "Heat",
+            "Dry",
+            "Wind"
+          ],
+          "bounds": null,
+          "column": "01010101",
+          "changed": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E6",
+            "E7",
+            "E8"
+          ],
+          "errors": 0,
+          "missed": [],
+          "status": "unique",
+          "consistent": 1,
+          "distinct": 8,
+          "worlds": 8,
+          "body": [
+            "or",
+            [
+              "and",
+              "Heat",
+              "Dry"
+            ],
+            "Wind"
+          ],
+          "formula": "Heat & Dry | Wind",
+          "signature": "00011111",
+          "closest": null,
+          "probe": null,
+          "rivals": [],
+          "irrelevant": []
+        },
+        {
+          "kind": "extra",
+          "field": "Load",
+          "lower": null,
+          "cut": null,
+          "fields": [
+            "Heat",
+            "Dry",
+            "Load"
+          ],
+          "bounds": null,
+          "column": "01010101",
+          "changed": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E6",
+            "E7",
+            "E8"
+          ],
+          "errors": 0,
+          "missed": [],
+          "status": "unique",
+          "consistent": 1,
+          "distinct": 8,
+          "worlds": 8,
+          "body": [
+            "or",
+            [
+              "and",
+              "Heat",
+              "Dry"
+            ],
+            "Load"
+          ],
+          "formula": "Heat & Dry | Load",
+          "signature": "00011111",
+          "closest": null,
+          "probe": null,
+          "rivals": [],
+          "irrelevant": []
+        }
+      ],
+      "candidate": null,
+      "irrelevant": [],
+      "separate": {
+        "v": {
+          "Heat": 0,
+          "Dry": 0
+        },
+        "raw": {},
+        "extra": {
+          "Wind": 0,
+          "Load": 1
+        },
+        "predictions": [
+          0,
+          1
+        ],
+        "formulas": [
+          "Heat & Dry | Wind",
+          "Heat & Dry | Load"
+        ]
+      },
+      "next": "Seek the proposed disagreement in a fresh observation if the combination is feasible. Keep the readings separate until then."
+    },
+    "logic": {
+      "status": "conflict",
+      "reason": "Identical inputs carry both outcomes. No deterministic operator over these inputs can resolve this.",
+      "base": {
+        "status": "conflict",
+        "name": null,
+        "body": null,
+        "formula": null,
+        "signature": null,
+        "fields": [
+          "Heat",
+          "Dry"
+        ],
+        "reason": "Identical inputs have opposing outcomes. Review the observation IDs.",
+        "rows": 8,
+        "positives": 5,
+        "negatives": 3,
+        "distinct": 4,
+        "worlds": 4,
+        "guesses": 16,
+        "consistent": 0,
+        "shortest": 0,
+        "leaves": null,
+        "used": [],
+        "origin": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "E8"
+        ],
+        "rivals": [],
+        "probe": null,
+        "conflicts": [
+          {
+            "v": {
+              "Heat": 0,
+              "Dry": 0
+            },
+            "zero": [
+              "E1"
+            ],
+            "one": [
+              "E2"
+            ]
+          },
+          {
+            "v": {
+              "Heat": 1,
+              "Dry": 0
+            },
+            "zero": [
+              "E3"
+            ],
+            "one": [
+              "E4"
+            ]
+          },
+          {
+            "v": {
+              "Heat": 0,
+              "Dry": 1
+            },
+            "zero": [
+              "E5"
+            ],
+            "one": [
+              "E6"
+            ]
+          }
+        ],
+        "closest": {
+          "body": "Heat",
+          "formula": "Heat",
+          "signature": "0101",
+          "leaves": 1,
+          "errors": 3,
+          "missed": [
+            "E2",
+            "E3",
+            "E6"
+          ]
+        },
+        "verified": true
+      },
+      "proposal": null,
+      "alternatives": [],
+      "search": [],
+      "missing": [],
+      "checks": 0
+    },
+    "proposal": null,
+    "previous": null
+  },
+  "policy": {
+    "labels": [
+      {
+        "key": "check",
+        "text": "Every setting has a later check"
+      },
+      {
+        "key": "repeat",
+        "text": "Every setting has a repeat"
+      },
+      {
+        "key": "sources",
+        "text": "Study, check and repeat have different source labels"
+      },
+      {
+        "key": "volume",
+        "text": "At least two panels of observations"
+      },
+      {
+        "key": "balanced",
+        "text": "Later readings include both outcomes"
+      },
+      {
+        "key": "distinct",
+        "text": "No repeated setting in either later panel"
+      }
+    ],
+    "calibration": [
+      {
+        "label": "Stable panels",
+        "where": "none",
+        "mode": "clean",
+        "target": null,
+        "truth": true,
+        "oracle": [],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Harmless duplicate",
+        "where": "check",
+        "mode": "duplicate",
+        "target": null,
+        "truth": true,
+        "oracle": [],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 5,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Recorded error",
+        "where": "check",
+        "mode": "visible",
+        "target": 3,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 3,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": false,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [],
+          "misses": [
+            {
+              "phase": "check",
+              "key": 3,
+              "source": "check",
+              "predicted": 1,
+              "y": 0
+            }
+          ],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 1
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "check",
+        "mode": "omit",
+        "target": 0,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 0,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": false,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 3,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "check",
+        "mode": "omit",
+        "target": 1,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 1,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": false,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 3,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "check",
+        "mode": "omit",
+        "target": 2,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 2,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": false,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 3,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "check",
+        "mode": "omit",
+        "target": 3,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 3,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": false,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 3,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "check",
+        "mode": "copy",
+        "target": 0,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 0,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "check",
+        "mode": "copy",
+        "target": 1,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 1,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "check",
+        "mode": "copy",
+        "target": 2,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 2,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "check",
+        "mode": "copy",
+        "target": 3,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 3,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Recorded error",
+        "where": "repeat",
+        "mode": "visible",
+        "target": 3,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 3,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": false,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [],
+          "misses": [
+            {
+              "phase": "repeat",
+              "key": 3,
+              "source": "repeat",
+              "predicted": 1,
+              "y": 0
+            }
+          ],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 1
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "repeat",
+        "mode": "omit",
+        "target": 0,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 0,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": false,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 3,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "repeat",
+        "mode": "omit",
+        "target": 1,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 1,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": false,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 3,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "repeat",
+        "mode": "omit",
+        "target": 2,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 2,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": false,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 3,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "repeat",
+        "mode": "omit",
+        "target": 3,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 3,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": false,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 3,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "repeat",
+        "mode": "copy",
+        "target": 0,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 0,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "repeat",
+        "mode": "copy",
+        "target": 1,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 1,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "repeat",
+        "mode": "copy",
+        "target": 2,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 2,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "repeat",
+        "mode": "copy",
+        "target": 3,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 3,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            },
+            {
+              "rows": 4,
+              "settings": 4,
+              "errors": 0
+            }
+          ]
+        }
+      }
+    ],
+    "selection": {
+      "before": {
+        "rule": [],
+        "accepted": 18,
+        "missed": 16,
+        "blocked": 0,
+        "decisions": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "best": {
+        "rule": [
+          "check",
+          "repeat",
+          "sources"
+        ],
+        "accepted": 2,
+        "missed": 0,
+        "blocked": 0,
+        "decisions": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "variants": 64,
+      "ties": 1,
+      "changes": [
+        {
+          "key": "check",
+          "missed": 4,
+          "witness": 3
+        },
+        {
+          "key": "repeat",
+          "missed": 4,
+          "witness": 12
+        },
+        {
+          "key": "sources",
+          "missed": 8,
+          "witness": 7
+        }
+      ]
+    },
+    "audit": [
+      {
+        "label": "Stable panels",
+        "where": "none",
+        "mode": "clean",
+        "target": null,
+        "truth": true,
+        "oracle": [],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Harmless duplicate",
+        "where": "check",
+        "mode": "duplicate",
+        "target": null,
+        "truth": true,
+        "oracle": [],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 9,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Recorded error",
+        "where": "check",
+        "mode": "visible",
+        "target": 7,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 7,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": false,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [],
+          "misses": [
+            {
+              "phase": "check",
+              "key": 7,
+              "source": "check",
+              "predicted": 1,
+              "y": 0
+            }
+          ],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 1
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "check",
+        "mode": "omit",
+        "target": 0,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 0,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": false,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 7,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "check",
+        "mode": "omit",
+        "target": 1,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 1,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": false,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 7,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "check",
+        "mode": "omit",
+        "target": 2,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 2,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": false,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 7,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "check",
+        "mode": "omit",
+        "target": 3,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 3,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": false,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 7,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "check",
+        "mode": "omit",
+        "target": 4,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 4,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": false,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 7,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "check",
+        "mode": "omit",
+        "target": 5,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 5,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": false,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 7,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "check",
+        "mode": "omit",
+        "target": 6,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 6,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": false,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 7,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "check",
+        "mode": "omit",
+        "target": 7,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 7,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": false,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 7,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "check",
+        "mode": "copy",
+        "target": 0,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 0,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "check",
+        "mode": "copy",
+        "target": 1,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 1,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "check",
+        "mode": "copy",
+        "target": 2,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 2,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "check",
+        "mode": "copy",
+        "target": 3,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 3,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "check",
+        "mode": "copy",
+        "target": 4,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 4,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "check",
+        "mode": "copy",
+        "target": 5,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 5,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "check",
+        "mode": "copy",
+        "target": 6,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 6,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "check",
+        "mode": "copy",
+        "target": 7,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "check",
+            "key": 7,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Recorded error",
+        "where": "repeat",
+        "mode": "visible",
+        "target": 7,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 7,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": false,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [],
+          "misses": [
+            {
+              "phase": "repeat",
+              "key": 7,
+              "source": "repeat",
+              "predicted": 1,
+              "y": 0
+            }
+          ],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 1
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "repeat",
+        "mode": "omit",
+        "target": 0,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 0,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": false,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 7,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "repeat",
+        "mode": "omit",
+        "target": 1,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 1,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": false,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 7,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "repeat",
+        "mode": "omit",
+        "target": 2,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 2,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": false,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 7,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "repeat",
+        "mode": "omit",
+        "target": 3,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 3,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": false,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 7,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "repeat",
+        "mode": "omit",
+        "target": 4,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 4,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": false,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 7,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "repeat",
+        "mode": "omit",
+        "target": 5,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 5,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": false,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 7,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "repeat",
+        "mode": "omit",
+        "target": 6,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 6,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": false,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 7,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Fault at a missing setting",
+        "where": "repeat",
+        "mode": "omit",
+        "target": 7,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 7,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": false,
+            "sources": true,
+            "volume": true,
+            "balanced": true,
+            "distinct": false
+          },
+          "shared": [],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 7,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "repeat",
+        "mode": "copy",
+        "target": 0,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 0,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "repeat",
+        "mode": "copy",
+        "target": 1,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 1,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "repeat",
+        "mode": "copy",
+        "target": 2,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 2,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "repeat",
+        "mode": "copy",
+        "target": 3,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 3,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "repeat",
+        "mode": "copy",
+        "target": 4,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 4,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "repeat",
+        "mode": "copy",
+        "target": 5,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 5,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "repeat",
+        "mode": "copy",
+        "target": 6,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 6,
+            "predicted": 0,
+            "actual": 1
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      {
+        "label": "Earlier panel copied",
+        "where": "repeat",
+        "mode": "copy",
+        "target": 7,
+        "truth": false,
+        "oracle": [
+          {
+            "phase": "repeat",
+            "key": 7,
+            "predicted": 1,
+            "actual": 0
+          }
+        ],
+        "report": {
+          "base": true,
+          "signals": {
+            "check": true,
+            "repeat": true,
+            "sources": false,
+            "volume": true,
+            "balanced": true,
+            "distinct": true
+          },
+          "shared": [
+            "study"
+          ],
+          "misses": [],
+          "coverage": [
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            },
+            {
+              "rows": 8,
+              "settings": 8,
+              "errors": 0
+            }
+          ]
+        }
+      }
+    ],
+    "original": {
+      "rule": [],
+      "accepted": 34,
+      "missed": 32,
+      "blocked": 0,
+      "decisions": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "refined": {
+      "rule": [
+        "check",
+        "repeat",
+        "sources"
+      ],
+      "accepted": 2,
+      "missed": 0,
+      "blocked": 0,
+      "decisions": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "qualified": true,
+    "rule": [
+      "check",
+      "repeat",
+      "sources"
+    ]
+  },
+  "verdict": {
+    "state": "withheld",
+    "explanation": "Seek the proposed disagreement in a fresh observation if the combination is feasible. Keep the readings separate until then.",
+    "certified": false,
+    "readings": [],
+    "report": null,
+    "missing": [],
+    "boundary": [],
+    "redundant": []
+  },
+  "log": [
+    {
+      "step": "record",
+      "ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "prior": null
+    },
+    {
+      "step": "diagnose",
+      "status": "ambiguous",
+      "reason": "2 measured changes fit, with 2 candidate functions counted across changes."
+    },
+    {
+      "step": "freeze",
+      "rule": null
+    },
+    {
+      "step": "review safeguards",
+      "rule": [
+        "check",
+        "repeat",
+        "sources"
+      ],
+      "failures": 0
+    },
+    {
+      "step": "check",
+      "ids": [],
+      "errors": null
+    },
+    {
+      "step": "repeat",
+      "ids": [],
+      "errors": null
+    },
+    {
+      "step": "decide",
+      "status": "withheld",
+      "reason": "Seek the proposed disagreement in a fresh observation if the combination is feasible. Keep the readings separate until then."
+    }
+  ]
+}

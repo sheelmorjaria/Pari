@@ -1,0 +1,49 @@
+# pack pump-study@0.6
+# Generated from these greenhouse settings. Recompile after changing the settings.
+# place Tray in Bay at Read
+# type Tray SeedTray
+# time Survey 05:00
+# time Command 05:30
+# time Read 06:00
+# pump auto
+# mass 1 1 1 1 2 2 6 2
+# given all
+# want Ada [wet Tray at Read] >= 80%
+# fold by supply
+type Observer circle
+type Goal diamond
+type Mechanism box
+type Policy capsule
+object Ada Observer
+object Wet Goal
+object Pump Mechanism
+object Auto Policy
+object On Policy
+object Off Policy
+relation operates Mechanism Policy solid
+relation meetsGoal Observer Goal double
+relation guaranteed Observer Goal solid
+relation fallsShort Observer Goal dashed
+tell Pump operates Auto
+value Target probability 4/5
+value chanceAuto probability 3/4
+value lowAuto probability 0
+value highAuto probability 1
+value chanceOn probability 7/8
+value lowOn probability 3/4
+value highOn probability 1
+value chanceOff probability 3/8
+value lowOff probability 0
+value highOff probability 1
+value chance probability 3/4
+value low probability 0
+value high probability 1
+test exactGoal: chance ge Target -> Ada meetsGoal Wet
+test lowerBound: low ge Target -> support Ada guaranteed Wet
+test upperBound: high lt Target -> support Ada fallsShort Wet
+action useAuto: Pump operates ?old & ?old != Auto -> remove Pump operates ?old & add Pump operates Auto & set chance chanceAuto & set low lowAuto & set high highAuto
+action useOn: Pump operates ?old & ?old != On -> remove Pump operates ?old & add Pump operates On & set chance chanceOn & set low lowOn & set high highOn
+action useOff: Pump operates ?old & ?old != Off -> remove Pump operates ?old & add Pump operates Off & set chance chanceOff & set low lowOff & set high highOff
+want Ada meetsGoal Wet
+ask Ada guaranteed Wet
+ask Ada fallsShort Wet

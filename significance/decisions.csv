@@ -1,0 +1,23 @@
+id,scene,goal,depth,worlds,weight,bestBefore,base,perfect,ask,gain,request,report,compatibleGoals,steps
+bridges,Bridges,Courier,1,4,4,East West,24,48,EastFast,20,choice,answered,Courier Archivist,0
+signal,Signal,Parity,2,4,4,Match Differ,20,40,North,12,choice,off-topic,Parity Pattern,0
+cost,Prices,Courier,1,4,4,East West,24,48,none,0,choice,answered,Courier Archivist,0
+proxy,Correlated,Courier,1,4,20,East West,120,240,EastFast,100,choice,answered,Courier Archivist,0
+opaque,Hidden,Archivist,1,4,4,East West,20,40,none,0,choice,off-topic,Courier Archivist,0
+triad,Tie,Choose,1,3,3,A B C,6,9,none,0,choice,off-topic,Choose Indifferent,0
+orchard,Orchard,Quality,2,8,16,Harvest Wait,72,174,Wind,73,choice,off-topic,Quality Waste Now,0
+relay,Relay11Set0,Accuracy,1,2,16,SayZero SayOne,80,160,YwhenM0,48,choice,off-topic,Accuracy Caution,0
+archivist,Bridges,Archivist,1,4,4,East West,20,40,EastDry,12,choice,off-topic,Courier Archivist,1
+conditioned,Bridges,Archivist,1,2,2,East West,10,20,Split,8,choice,off-topic,Courier Archivist,2
+experience,Bridges,Archivist,1,1,1,West,10,10,none,0,choice,already,Courier Archivist,3
+conflict,Bridges,Archivist,1,0,0,none,,,none,,choice,outside,Courier Archivist,4
+account,Bridges,Courier,1,4,4,East West,24,48,EastFast,20,account,off-topic,Courier Archivist,0
+repaired,Bridges,Courier,1,1,1,East,12,12,none,0,account,already,Courier Archivist,2
+false-claim,Bridges,Courier,1,4,4,East West,24,48,EastFast,20,choice,false,Courier Archivist,0
+identified,Bridges,Courier,1,4,4,East West,24,48,EastFast,20,choice,answered,Courier,0
+unexplained,Bridges,Courier,1,4,4,East West,24,48,EastFast,20,choice,answered,none,0
+one-question,Signal,Parity,1,4,4,Match Differ,20,40,none,0,choice,off-topic,Parity Pattern,0
+collision,Hidden,Archivist,1,4,4,East West,20,40,none,0,choice,off-topic,Courier Archivist,0
+caution,Relay11Set0,Caution,1,2,16,Defer,64,160,YwhenM0,64,choice,off-topic,Accuracy Caution,1
+harvest,Orchard,Quality,2,4,8,Harvest,72,108,Rain,23,choice,outside,Quality Waste Now,1
+relay-measured,Relay11Set0,Accuracy,1,1,8,SayZero,80,80,none,0,choice,already,Accuracy Caution,0

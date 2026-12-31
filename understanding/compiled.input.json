@@ -1,0 +1,56 @@
+{
+  "initial": {
+    "names": [
+      "Switch",
+      "Power",
+      "Relay",
+      "Lamp"
+    ],
+    "cases": [
+      {
+        "id": "C1",
+        "ab": "00",
+        "force": null,
+        "m": 0,
+        "y": 0
+      },
+      {
+        "id": "C2",
+        "ab": "01",
+        "force": null,
+        "m": 0,
+        "y": 0
+      },
+      {
+        "id": "C3",
+        "ab": "10",
+        "force": null,
+        "m": 0,
+        "y": 0
+      },
+      {
+        "id": "C4",
+        "ab": "11",
+        "force": null,
+        "m": 1,
+        "y": 1
+      }
+    ],
+    "query": {
+      "ab": "11",
+      "force": 0
+    }
+  },
+  "observations": [],
+  "pair": [
+    "Compact",
+    "Compiled"
+  ],
+  "encoding": 22,
+  "study": {
+    "kind": "generated",
+    "task": "predict",
+    "shift": "all",
+    "complete": true
+  }
+}

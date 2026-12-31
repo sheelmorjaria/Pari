@@ -1,0 +1,25 @@
+lab Messages
+agent Noor
+agent Bea
+agent Ivo
+prior Noor Rate 1 1
+prior Bea Rate 2 2
+prior Ivo Rate 1 3
+sample Dock Noor Rate 8 2
+sample Ferry Bea Rate 2 3
+send Noor Bea Dock
+send Bea Ivo Dock
+send Noor Ivo Dock
+send Bea Ivo Ferry
+trust Bea Noor
+trust Ivo Noor
+trust Ivo Bea
+coin Ready $Rate
+ask Departure Ready
+decide Sail Departure ge 2/3
+
+validate Network
+for Noor expect First Departure eq 3/4
+for Bea expect Second Departure eq 12/19
+for Ivo expect Third Departure eq 11/19
+justify Origin Departure

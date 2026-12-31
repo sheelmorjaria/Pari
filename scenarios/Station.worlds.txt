@@ -1,0 +1,20 @@
+context Station
+roles Agent Event Site Source
+type Agent circle
+type Event capsule
+type Site hexagon
+type Source box
+object Ari Agent
+object Bea Agent
+object Hall Site
+object Notes Source
+object Flash Event
+object Bell Event
+allow occurs
+allow belief
+allow if
+frame Ari Hall Notes 2027-01-01T08:00Z 2027-01-01T09:00Z
+happens A Flash
+scope View belief Bea when Flash
+  happens B Bell
+end

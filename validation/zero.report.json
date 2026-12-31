@@ -1,0 +1,92 @@
+{
+  "format": "Pari validation 0.9",
+  "name": "Boundary",
+  "title": "EdgeRules",
+  "mode": "lab",
+  "domain": "retained",
+  "ok": false,
+  "status": "unknown",
+  "text": "lab Boundary\nagent Noor\nuniform Height 0 10 m\nthreshold Inclusive Height ge 6\nthreshold Strict Height gt 6\nask First Inclusive\nask Second Strict\nthreshold Exact Height eq 6\nobserve Measured Exact\n\nvalidate EdgeRules retained\npossible AtSix Inclusive & !Strict\njustify Proof First",
+  "runs": [
+    {
+      "agent": "Noor",
+      "status": "unknown",
+      "verified": true,
+      "admissible": 5,
+      "retained": 1,
+      "mean": {
+        "Height": null
+      },
+      "evidenceMass": "0",
+      "checks": [
+        {
+          "id": "AtSix",
+          "op": "possible",
+          "statement": "possible AtSix Inclusive & !Strict",
+          "status": "pass",
+          "message": "1 satisfying cases. First witness C3.",
+          "witness": {
+            "id": "C3",
+            "values": {
+              "Inclusive": true,
+              "Strict": false,
+              "Exact": true
+            },
+            "ranges": {
+              "Height": "{6}"
+            },
+            "mass": null,
+            "actual": true,
+            "comparison": null
+          },
+          "tests": 1
+        },
+        {
+          "id": "Proof",
+          "op": "justify",
+          "statement": "justify Proof First",
+          "status": "unknown",
+          "message": "Question First has no defined probability under this evidence.",
+          "witness": null,
+          "tests": 0
+        }
+      ],
+      "queries": [
+        {
+          "id": "First",
+          "formula": "Inclusive",
+          "condition": null,
+          "p": null,
+          "count": 1,
+          "yes": 1,
+          "numerator": "0",
+          "denominator": "0",
+          "examples": [
+            "C3"
+          ],
+          "verified": true
+        },
+        {
+          "id": "Second",
+          "formula": "Strict",
+          "condition": null,
+          "p": null,
+          "count": 1,
+          "yes": 0,
+          "numerator": "0",
+          "denominator": "0",
+          "examples": [],
+          "verified": true
+        }
+      ],
+      "decisions": [],
+      "warnings": [
+        "Compatible cells have zero probability. Probabilities and conditional means are undefined."
+      ]
+    }
+  ],
+  "exchange": {
+    "ledger": [],
+    "deliveries": []
+  }
+}

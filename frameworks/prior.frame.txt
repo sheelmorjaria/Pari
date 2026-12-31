@@ -1,0 +1,3 @@
+frame event chance
+base Heat Dry
+values 1/2 1/2 1/2 1

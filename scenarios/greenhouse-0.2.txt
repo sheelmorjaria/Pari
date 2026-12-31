@@ -1,0 +1,10 @@
+place Tray in Bay at Read
+type Tray SeedTray
+time Survey 05:00
+time Command 05:30
+time Read 06:00
+pump auto
+mass 1 1 1 1 2 2 6 2
+given all
+want Ada [wet Tray at Read] >= 80%
+fold by supply

@@ -1,0 +1,4 @@
+missing = gap
+conflict = both
+alternatives = intersect support
+output = record

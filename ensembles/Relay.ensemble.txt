@@ -1,0 +1,37 @@
+context Relay
+roles Person Event Place Source
+type Person circle
+type Event capsule
+type Place hexagon
+type Source box
+object Ari Person
+object Bea Person
+object Post Place
+object Log Source
+object Ready Event
+object East Event
+object West Event
+allow occurs
+allow belief
+allow if
+allow report
+allow possible
+frame Ari Post Log 2027-03-01T14:00Z 2027-03-01T15:00Z
+happens Light Ready
+scope Desk report Bea
+  take Ready
+  scope Routes belief Ari when Ready
+    take Ready
+  end
+end
+
+ensemble Path in Routes
+vary Ready East West
+uniform
+require One (East | West) & !(East & West)
+report Blue 3 East
+report Red 3 West
+sense Track East 4/5 1/5
+query Outbound East
+query Other West
+query Either East | West

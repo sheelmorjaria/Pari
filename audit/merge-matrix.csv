@@ -1,0 +1,137 @@
+pack_A,pack_B,A_then_B,B_then_A,identical_signed_evidence,shared_declarations,union_facts,merged_facts,new_signed_links,new_positive,new_negative,shared_terms
+gallery,rail-network,pass,pass,yes,4,21,24,3,3,0,object Dune Station | object Vale Station | relation reaches Station Station dashed | type Station box
+gallery,workshop,pass,pass,yes,0,22,22,0,0,0,
+gallery,festival,pass,pass,yes,0,24,24,0,0,0,
+gallery,greenhouse,pass,pass,yes,3,17,17,0,0,0,relation inside Thing Region solid | type Region hexagon extends Thing | type Thing circle
+gallery,parcel-delivery,pass,pass,yes,0,16,16,0,0,0,
+gallery,tool-lending,pass,pass,yes,0,20,20,0,0,0,
+gallery,editorial-review,pass,pass,yes,0,14,14,0,0,0,
+gallery,containment,pass,pass,yes,7,17,18,1,1,0,object Mill Site | relation inside Thing Region solid | type Place hexagon extends Region | type Region hexagon extends Thing | type Room box extends Place | type Site diamond extends Place | type Thing circle
+gallery,hierarchy,pass,pass,yes,0,18,18,0,0,0,
+gallery,time,pass,pass,yes,0,30,30,0,0,0,
+gallery,causality,pass,pass,yes,0,15,15,0,0,0,
+gallery,probability-bands,pass,pass,yes,0,18,18,0,0,0,
+gallery,intention,pass,pass,yes,0,15,15,0,0,0,
+gallery,abstraction,pass,pass,yes,0,17,17,0,0,0,
+gallery,event-roles,pass,pass,yes,0,16,16,0,0,0,
+gallery,couriers,pass,pass,yes,0,14,14,0,0,0,
+rail-network,workshop,pass,pass,yes,0,21,21,0,0,0,
+rail-network,festival,pass,pass,yes,0,23,23,0,0,0,
+rail-network,greenhouse,pass,pass,yes,0,16,16,0,0,0,
+rail-network,parcel-delivery,pass,pass,yes,0,15,15,0,0,0,
+rail-network,tool-lending,pass,pass,yes,0,19,19,0,0,0,
+rail-network,editorial-review,pass,pass,yes,0,13,13,0,0,0,
+rail-network,containment,pass,pass,yes,0,16,16,0,0,0,
+rail-network,hierarchy,pass,pass,yes,0,17,17,0,0,0,
+rail-network,time,pass,pass,yes,0,29,29,0,0,0,
+rail-network,causality,pass,pass,yes,0,14,14,0,0,0,
+rail-network,probability-bands,pass,pass,yes,0,17,17,0,0,0,
+rail-network,intention,pass,pass,yes,0,14,14,0,0,0,
+rail-network,abstraction,pass,pass,yes,0,16,16,0,0,0,
+rail-network,event-roles,pass,pass,yes,0,15,15,0,0,0,
+rail-network,couriers,pass,pass,yes,0,13,13,0,0,0,
+workshop,festival,pass,pass,yes,5,24,25,1,1,0,object Lin Person | object Saw Tool | relation mayUse Person Tool double | type Person circle | type Tool diamond
+workshop,greenhouse,pass,pass,yes,0,17,17,0,0,0,
+workshop,parcel-delivery,pass,pass,yes,0,16,16,0,0,0,
+workshop,tool-lending,pass,pass,yes,4,20,21,1,1,0,object Saw Tool | relation mayUse Person Tool double | type Person circle | type Tool diamond
+workshop,editorial-review,pass,pass,yes,2,14,14,0,0,0,type Person circle | type Tool diamond
+workshop,containment,pass,pass,yes,0,17,17,0,0,0,
+workshop,hierarchy,pass,pass,yes,0,18,18,0,0,0,
+workshop,time,pass,pass,yes,0,30,30,0,0,0,
+workshop,causality,pass,pass,yes,0,15,15,0,0,0,
+workshop,probability-bands,pass,pass,yes,0,18,18,0,0,0,
+workshop,intention,pass,pass,yes,1,15,15,0,0,0,type Person circle
+workshop,abstraction,pass,pass,yes,0,17,17,0,0,0,
+workshop,event-roles,pass,pass,yes,1,16,16,0,0,0,type Person circle
+workshop,couriers,pass,pass,yes,0,14,14,0,0,0,
+festival,greenhouse,pass,pass,yes,0,19,19,0,0,0,
+festival,parcel-delivery,pass,pass,yes,0,18,18,0,0,0,
+festival,tool-lending,pass,pass,yes,4,22,22,0,0,0,object Saw Tool | relation mayUse Person Tool double | type Person circle | type Tool diamond
+festival,editorial-review,pass,pass,yes,2,16,16,0,0,0,type Person circle | type Tool diamond
+festival,containment,pass,pass,yes,0,19,19,0,0,0,
+festival,hierarchy,pass,pass,yes,0,20,20,0,0,0,
+festival,time,pass,pass,yes,3,32,50,18,9,9,object Doors Event | relation before Event Event solid | type Event capsule
+festival,causality,pass,pass,yes,2,17,21,4,1,3,relation before Event Event solid | type Event capsule
+festival,probability-bands,pass,pass,yes,1,20,20,0,0,0,type Event capsule
+festival,intention,pass,pass,yes,2,17,17,0,0,0,type Event capsule | type Person circle
+festival,abstraction,pass,pass,yes,0,19,19,0,0,0,
+festival,event-roles,pass,pass,yes,1,18,18,0,0,0,type Person circle
+festival,couriers,pass,pass,yes,0,16,16,0,0,0,
+greenhouse,parcel-delivery,pass,pass,yes,0,11,11,0,0,0,
+greenhouse,tool-lending,pass,pass,yes,0,15,15,0,0,0,
+greenhouse,editorial-review,pass,pass,yes,0,9,9,0,0,0,
+greenhouse,containment,pass,pass,yes,5,12,16,4,4,0,object Glass House | relation inside Thing Region solid | type House diamond extends Region | type Region hexagon extends Thing | type Thing circle
+greenhouse,hierarchy,pass,pass,yes,0,13,13,0,0,0,
+greenhouse,time,pass,pass,yes,0,25,25,0,0,0,
+greenhouse,causality,pass,pass,yes,0,10,10,0,0,0,
+greenhouse,probability-bands,pass,pass,yes,0,13,13,0,0,0,
+greenhouse,intention,pass,pass,yes,0,10,10,0,0,0,
+greenhouse,abstraction,pass,pass,yes,0,12,12,0,0,0,
+greenhouse,event-roles,pass,pass,yes,0,11,11,0,0,0,
+greenhouse,couriers,pass,pass,yes,0,9,9,0,0,0,
+parcel-delivery,tool-lending,pass,pass,yes,0,14,14,0,0,0,
+parcel-delivery,editorial-review,pass,pass,yes,0,8,8,0,0,0,
+parcel-delivery,containment,pass,pass,yes,0,11,11,0,0,0,
+parcel-delivery,hierarchy,pass,pass,yes,0,12,12,0,0,0,
+parcel-delivery,time,pass,pass,yes,0,24,24,0,0,0,
+parcel-delivery,causality,pass,pass,yes,0,9,9,0,0,0,
+parcel-delivery,probability-bands,pass,pass,yes,0,12,12,0,0,0,
+parcel-delivery,intention,pass,pass,yes,0,9,9,0,0,0,
+parcel-delivery,abstraction,pass,pass,yes,0,11,11,0,0,0,
+parcel-delivery,event-roles,pass,pass,yes,0,10,10,0,0,0,
+parcel-delivery,couriers,pass,pass,yes,6,8,9,1,1,0,object Fern Parcel | object North Zone | object South Zone | relation within Parcel Zone double | type Parcel box | type Zone circle
+tool-lending,editorial-review,pass,pass,yes,6,12,13,1,1,0,object Press Tool | object River Branch | relation storedAt Tool Branch solid | type Branch hexagon | type Person circle | type Tool diamond
+tool-lending,containment,pass,pass,yes,0,15,15,0,0,0,
+tool-lending,hierarchy,pass,pass,yes,0,16,16,0,0,0,
+tool-lending,time,pass,pass,yes,0,28,28,0,0,0,
+tool-lending,causality,pass,pass,yes,0,13,13,0,0,0,
+tool-lending,probability-bands,pass,pass,yes,0,16,16,0,0,0,
+tool-lending,intention,pass,pass,yes,1,13,13,0,0,0,type Person circle
+tool-lending,abstraction,pass,pass,yes,0,15,15,0,0,0,
+tool-lending,event-roles,pass,pass,yes,1,14,14,0,0,0,type Person circle
+tool-lending,couriers,pass,pass,yes,0,12,12,0,0,0,
+editorial-review,containment,pass,pass,yes,0,9,9,0,0,0,
+editorial-review,hierarchy,pass,pass,yes,0,10,10,0,0,0,
+editorial-review,time,pass,pass,yes,0,22,22,0,0,0,
+editorial-review,causality,pass,pass,yes,0,7,7,0,0,0,
+editorial-review,probability-bands,pass,pass,yes,0,10,10,0,0,0,
+editorial-review,intention,pass,pass,yes,1,7,7,0,0,0,type Person circle
+editorial-review,abstraction,pass,pass,yes,0,9,9,0,0,0,
+editorial-review,event-roles,pass,pass,yes,1,8,8,0,0,0,type Person circle
+editorial-review,couriers,pass,pass,yes,0,6,6,0,0,0,
+containment,hierarchy,pass,pass,yes,0,13,13,0,0,0,
+containment,time,pass,pass,yes,0,25,25,0,0,0,
+containment,causality,pass,pass,yes,0,10,10,0,0,0,
+containment,probability-bands,pass,pass,yes,0,13,13,0,0,0,
+containment,intention,pass,pass,yes,0,10,10,0,0,0,
+containment,abstraction,pass,pass,yes,0,12,12,0,0,0,
+containment,event-roles,pass,pass,yes,0,11,11,0,0,0,
+containment,couriers,pass,pass,yes,0,9,9,0,0,0,
+hierarchy,time,pass,pass,yes,0,26,26,0,0,0,
+hierarchy,causality,pass,pass,yes,0,11,11,0,0,0,
+hierarchy,probability-bands,pass,pass,yes,0,14,14,0,0,0,
+hierarchy,intention,pass,pass,yes,0,11,11,0,0,0,
+hierarchy,abstraction,pass,pass,yes,4,13,14,1,1,0,object Supervisor Category | relation instanceOf Item Category solid | type Category triangle | type Item box
+hierarchy,event-roles,pass,pass,yes,3,12,12,0,0,0,relation instanceOf Item Category solid | type Category triangle | type Item box
+hierarchy,couriers,pass,pass,yes,0,10,10,0,0,0,
+time,causality,pass,pass,yes,3,23,39,16,7,9,object Switch Event | relation before Event Event solid | type Event capsule
+time,probability-bands,pass,pass,yes,1,26,26,0,0,0,type Event capsule
+time,intention,pass,pass,yes,1,23,23,0,0,0,type Event capsule
+time,abstraction,pass,pass,yes,0,25,25,0,0,0,
+time,event-roles,pass,pass,yes,0,24,24,0,0,0,
+time,couriers,pass,pass,yes,0,22,22,0,0,0,
+causality,probability-bands,pass,pass,yes,1,11,11,0,0,0,type Event capsule
+causality,intention,pass,pass,yes,1,8,8,0,0,0,type Event capsule
+causality,abstraction,pass,pass,yes,0,10,10,0,0,0,
+causality,event-roles,pass,pass,yes,0,9,9,0,0,0,
+causality,couriers,pass,pass,yes,0,7,7,0,0,0,
+probability-bands,intention,pass,pass,yes,4,11,12,1,1,0,object Likely Band | relation assessedAs Event Band dashed | type Band triangle | type Event capsule
+probability-bands,abstraction,pass,pass,yes,0,13,13,0,0,0,
+probability-bands,event-roles,pass,pass,yes,0,12,12,0,0,0,
+probability-bands,couriers,pass,pass,yes,0,10,10,0,0,0,
+intention,abstraction,pass,pass,yes,0,10,10,0,0,0,
+intention,event-roles,pass,pass,yes,1,9,9,0,0,0,type Person circle
+intention,couriers,pass,pass,yes,0,7,7,0,0,0,
+abstraction,event-roles,pass,pass,yes,4,11,12,1,1,0,object Fan Item | relation instanceOf Item Category solid | type Category triangle | type Item box
+abstraction,couriers,pass,pass,yes,0,9,9,0,0,0,
+event-roles,couriers,pass,pass,yes,0,8,8,0,0,0,

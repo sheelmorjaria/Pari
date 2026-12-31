@@ -1,0 +1,21 @@
+PARI 0.22    /    VALUES AND PURPOSES
+
+Open Pari-0.22.html locally in a modern desktop browser with JavaScript enabled. It needs no installation or internet connection. The illustrated guide is Pari-0.22-Guide.pdf. For the technical reference, limits and a runnable investigation see PURPOSES.md.
+
+1   Discover and revise a purpose
+    Choose Trace the purpose. Compare P1 with P2. In Revision start with four early cases. Add K1–K4. Add exception K5. Relearn from all cases, then add T1–T3. Inspect both generations. Try A low-crew ferry to find a change in behaviour.
+
+2   Separate desire from justification
+    Select Ferry service. In Act, follow immediate desire once. Compare the two suggestions now. Try the safeguard, undo and follow immediate desire instead. The actions are simulated. They do not supply independent historical evidence.
+
+3   Ask what counts as success
+    In Time horizons compare the daily and full-planning schedules and inspect the next reference service after the final turn. In Justification shorten the review period or withdraw one commitment. Observe which evidence survives.
+
+4   Negotiate
+    Compare the two guarantees for the ferry. Try conflicting demands, then try the two bridges. In the earlier comparison change W10 to W11 and compare in this world. The commitments have stayed the same.
+
+5   Read and replay
+    The purposes folder includes 25 complete investigations with their inputs, matched text and SVG, an index, an earlier audit and a file of later checks. Open audit reads .purposes.json, .input.json and .significance.json. Read a sign accepts ledger SVG or text. The ledger is one component of an audit. Save the audit to retain all generations and model assumptions.
+
+6   Reproduce the checks
+    Run node engine/test.js from the extracted directory using recent Node.js. See audit/software-checks-0.22.txt. Workbench and volunteer controls used scripted inputs. Live layout and human comprehension remain unmeasured. Read study/exercise22.md before sharing study/Purpose-study.html.

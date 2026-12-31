@@ -1,0 +1,21 @@
+# pack gallery@0.6
+type Artist circle
+type Work box
+type Thing circle
+type Region hexagon extends Thing
+type Place hexagon extends Region
+type Room box extends Place
+type Site diamond extends Place
+type Station box
+relation made Artist Work solid
+relation hangsIn Work Room dashed
+relation exhibitsIn Artist Room double
+relation createdBy Work Artist solid
+relation nearStation Room Station solid
+relation reaches Station Station dashed
+relation onward Room Station double
+relation inside Thing Region solid
+rule exhibit: ?a made ?w & ?w hangsIn ?r -> ?a exhibitsIn ?r
+rule artworkCredit: ?a made ?w -> ?w createdBy ?a
+rule routeFromRoom: ?r nearStation ?s & ?s reaches ?d -> ?r onward ?d
+action takeDown: ?w hangsIn ?r -> remove ?w hangsIn ?r & add ! ?w hangsIn ?r

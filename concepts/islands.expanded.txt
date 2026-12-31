@@ -1,0 +1,18 @@
+lab Islands
+agent Kim
+coin Permit 1/2
+coin Override 1/3
+coin Storm 1/4
+coin Reef 1/2
+coin Headland 1/2
+coin Cove 1/2
+cause Near Reef & (Permit | Override) & !Storm
+cause Far Headland & (Permit | Override) & !Storm
+cause Inlet Cove & (Permit | Override) & !Storm
+ask Trip Near & Far
+ask Passage Inlet
+
+validate Channels
+expect Joint Trip eq 1/8
+invariant Wind Far -> !Storm
+justify Trace Trip

@@ -1,0 +1,1796 @@
+{
+  "format": "Pari 0.11 concept audit",
+  "base": "lab Signals\nagent Ari\ncoin Permit 1/2\ncoin Override 1/4\ncoin Storm 1/3\ncoin North 1/2\ncoin South 1/2\ncoin West 1/2\ncoin East 1/2\ncoin Centre 1/2\ncause N North & (Permit | Override) & !Storm\ncause S South & (Permit | Override) & !Storm\ncause W West & (Permit | Override) & !Storm\ncause E East & (Permit | Override) & !Storm\ncause C Centre & (Permit | Override) & !Storm\nask First N\nask Double N & S\nask Either N | W\n\nvalidate Signals\ninvariant Protected N -> !Storm\npossible SouthAlone S & !N\nexpect Two Double eq 5/48\njustify Trace First",
+  "compact": "concept XPeOrOvNoS(Arg1) = Arg1 & (Permit | Override) & !Storm\n\nlab Signals\nagent Ari\ncoin Permit 1/2\ncoin Override 1/4\ncoin Storm 1/3\ncoin North 1/2\ncoin South 1/2\ncoin West 1/2\ncoin East 1/2\ncoin Centre 1/2\ncause N XPeOrOvNoS(North)\ncause S XPeOrOvNoS(South)\ncause W XPeOrOvNoS(West)\ncause E XPeOrOvNoS(East)\ncause C XPeOrOvNoS(Centre)\nask First N\nask Double N & S\nask Either N | W\n\nvalidate Signals\ninvariant Protected N -> !Storm\npossible SouthAlone S & !N\nexpect Two Double eq 5/48\njustify Trace First",
+  "csv": "split,North,South,West,East,Centre,Permit,Override,Storm,outcome\ntrain,0,0,0,0,0,0,0,0,0\ntest,1,0,0,0,0,0,0,0,0\ntest,0,1,0,0,0,0,0,0,0\ntrain,1,1,0,0,0,0,0,0,0\ntest,0,0,1,0,0,0,0,0,0\ntrain,1,0,1,0,0,0,0,0,0\ntrain,0,1,1,0,0,0,0,0,0\ntest,1,1,1,0,0,0,0,0,0\ntest,0,0,0,1,0,0,0,0,0\ntrain,1,0,0,1,0,0,0,0,0\ntrain,0,1,0,1,0,0,0,0,0\ntest,1,1,0,1,0,0,0,0,0\ntrain,0,0,1,1,0,0,0,0,0\ntest,1,0,1,1,0,0,0,0,0\ntest,0,1,1,1,0,0,0,0,0\ntrain,1,1,1,1,0,0,0,0,0\ntest,0,0,0,0,1,0,0,0,0\ntrain,1,0,0,0,1,0,0,0,0\ntrain,0,1,0,0,1,0,0,0,0\ntest,1,1,0,0,1,0,0,0,0\ntrain,0,0,1,0,1,0,0,0,0\ntest,1,0,1,0,1,0,0,0,0\ntest,0,1,1,0,1,0,0,0,0\ntrain,1,1,1,0,1,0,0,0,0\ntrain,0,0,0,1,1,0,0,0,0\ntest,1,0,0,1,1,0,0,0,0\ntest,0,1,0,1,1,0,0,0,0\ntrain,1,1,0,1,1,0,0,0,0\ntest,0,0,1,1,1,0,0,0,0\ntrain,1,0,1,1,1,0,0,0,0\ntrain,0,1,1,1,1,0,0,0,0\ntest,1,1,1,1,1,0,0,0,0\ntest,0,0,0,0,0,1,0,0,0\ntrain,1,0,0,0,0,1,0,0,1\ntrain,0,1,0,0,0,1,0,0,0\ntest,1,1,0,0,0,1,0,0,1\ntrain,0,0,1,0,0,1,0,0,0\ntest,1,0,1,0,0,1,0,0,1\ntest,0,1,1,0,0,1,0,0,0\ntrain,1,1,1,0,0,1,0,0,1\ntrain,0,0,0,1,0,1,0,0,0\ntest,1,0,0,1,0,1,0,0,1\ntest,0,1,0,1,0,1,0,0,0\ntrain,1,1,0,1,0,1,0,0,1\ntest,0,0,1,1,0,1,0,0,0\ntrain,1,0,1,1,0,1,0,0,1\ntrain,0,1,1,1,0,1,0,0,0\ntest,1,1,1,1,0,1,0,0,1\ntrain,0,0,0,0,1,1,0,0,0\ntest,1,0,0,0,1,1,0,0,1\ntest,0,1,0,0,1,1,0,0,0\ntrain,1,1,0,0,1,1,0,0,1\ntest,0,0,1,0,1,1,0,0,0\ntrain,1,0,1,0,1,1,0,0,1\ntrain,0,1,1,0,1,1,0,0,0\ntest,1,1,1,0,1,1,0,0,1\ntest,0,0,0,1,1,1,0,0,0\ntrain,1,0,0,1,1,1,0,0,1\ntrain,0,1,0,1,1,1,0,0,0\ntest,1,1,0,1,1,1,0,0,1\ntrain,0,0,1,1,1,1,0,0,0\ntest,1,0,1,1,1,1,0,0,1\ntest,0,1,1,1,1,1,0,0,0\ntrain,1,1,1,1,1,1,0,0,1\ntest,0,0,0,0,0,0,1,0,0\ntrain,1,0,0,0,0,0,1,0,1\ntrain,0,1,0,0,0,0,1,0,0\ntest,1,1,0,0,0,0,1,0,1\ntrain,0,0,1,0,0,0,1,0,0\ntest,1,0,1,0,0,0,1,0,1\ntest,0,1,1,0,0,0,1,0,0\ntrain,1,1,1,0,0,0,1,0,1\ntrain,0,0,0,1,0,0,1,0,0\ntest,1,0,0,1,0,0,1,0,1\ntest,0,1,0,1,0,0,1,0,0\ntrain,1,1,0,1,0,0,1,0,1\ntest,0,0,1,1,0,0,1,0,0\ntrain,1,0,1,1,0,0,1,0,1\ntrain,0,1,1,1,0,0,1,0,0\ntest,1,1,1,1,0,0,1,0,1\ntrain,0,0,0,0,1,0,1,0,0\ntest,1,0,0,0,1,0,1,0,1\ntest,0,1,0,0,1,0,1,0,0\ntrain,1,1,0,0,1,0,1,0,1\ntest,0,0,1,0,1,0,1,0,0\ntrain,1,0,1,0,1,0,1,0,1\ntrain,0,1,1,0,1,0,1,0,0\ntest,1,1,1,0,1,0,1,0,1\ntest,0,0,0,1,1,0,1,0,0\ntrain,1,0,0,1,1,0,1,0,1\ntrain,0,1,0,1,1,0,1,0,0\ntest,1,1,0,1,1,0,1,0,1\ntrain,0,0,1,1,1,0,1,0,0\ntest,1,0,1,1,1,0,1,0,1\ntest,0,1,1,1,1,0,1,0,0\ntrain,1,1,1,1,1,0,1,0,1\ntrain,0,0,0,0,0,1,1,0,0\ntest,1,0,0,0,0,1,1,0,1\ntest,0,1,0,0,0,1,1,0,0\ntrain,1,1,0,0,0,1,1,0,1\ntest,0,0,1,0,0,1,1,0,0\ntrain,1,0,1,0,0,1,1,0,1\ntrain,0,1,1,0,0,1,1,0,0\ntest,1,1,1,0,0,1,1,0,1\ntest,0,0,0,1,0,1,1,0,0\ntrain,1,0,0,1,0,1,1,0,1\ntrain,0,1,0,1,0,1,1,0,0\ntest,1,1,0,1,0,1,1,0,1\ntrain,0,0,1,1,0,1,1,0,0\ntest,1,0,1,1,0,1,1,0,1\ntest,0,1,1,1,0,1,1,0,0\ntrain,1,1,1,1,0,1,1,0,1\ntest,0,0,0,0,1,1,1,0,0\ntrain,1,0,0,0,1,1,1,0,1\ntrain,0,1,0,0,1,1,1,0,0\ntest,1,1,0,0,1,1,1,0,1\ntrain,0,0,1,0,1,1,1,0,0\ntest,1,0,1,0,1,1,1,0,1\ntest,0,1,1,0,1,1,1,0,0\ntrain,1,1,1,0,1,1,1,0,1\ntrain,0,0,0,1,1,1,1,0,0\ntest,1,0,0,1,1,1,1,0,1\ntest,0,1,0,1,1,1,1,0,0\ntrain,1,1,0,1,1,1,1,0,1\ntest,0,0,1,1,1,1,1,0,0\ntrain,1,0,1,1,1,1,1,0,1\ntrain,0,1,1,1,1,1,1,0,0\ntest,1,1,1,1,1,1,1,0,1\ntest,0,0,0,0,0,0,0,1,0\ntrain,1,0,0,0,0,0,0,1,0\ntrain,0,1,0,0,0,0,0,1,0\ntest,1,1,0,0,0,0,0,1,0\ntrain,0,0,1,0,0,0,0,1,0\ntest,1,0,1,0,0,0,0,1,0\ntest,0,1,1,0,0,0,0,1,0\ntrain,1,1,1,0,0,0,0,1,0\ntrain,0,0,0,1,0,0,0,1,0\ntest,1,0,0,1,0,0,0,1,0\ntest,0,1,0,1,0,0,0,1,0\ntrain,1,1,0,1,0,0,0,1,0\ntest,0,0,1,1,0,0,0,1,0\ntrain,1,0,1,1,0,0,0,1,0\ntrain,0,1,1,1,0,0,0,1,0\ntest,1,1,1,1,0,0,0,1,0\ntrain,0,0,0,0,1,0,0,1,0\ntest,1,0,0,0,1,0,0,1,0\ntest,0,1,0,0,1,0,0,1,0\ntrain,1,1,0,0,1,0,0,1,0\ntest,0,0,1,0,1,0,0,1,0\ntrain,1,0,1,0,1,0,0,1,0\ntrain,0,1,1,0,1,0,0,1,0\ntest,1,1,1,0,1,0,0,1,0\ntest,0,0,0,1,1,0,0,1,0\ntrain,1,0,0,1,1,0,0,1,0\ntrain,0,1,0,1,1,0,0,1,0\ntest,1,1,0,1,1,0,0,1,0\ntrain,0,0,1,1,1,0,0,1,0\ntest,1,0,1,1,1,0,0,1,0\ntest,0,1,1,1,1,0,0,1,0\ntrain,1,1,1,1,1,0,0,1,0\ntrain,0,0,0,0,0,1,0,1,0\ntest,1,0,0,0,0,1,0,1,0\ntest,0,1,0,0,0,1,0,1,0\ntrain,1,1,0,0,0,1,0,1,0\ntest,0,0,1,0,0,1,0,1,0\ntrain,1,0,1,0,0,1,0,1,0\ntrain,0,1,1,0,0,1,0,1,0\ntest,1,1,1,0,0,1,0,1,0\ntest,0,0,0,1,0,1,0,1,0\ntrain,1,0,0,1,0,1,0,1,0\ntrain,0,1,0,1,0,1,0,1,0\ntest,1,1,0,1,0,1,0,1,0\ntrain,0,0,1,1,0,1,0,1,0\ntest,1,0,1,1,0,1,0,1,0\ntest,0,1,1,1,0,1,0,1,0\ntrain,1,1,1,1,0,1,0,1,0\ntest,0,0,0,0,1,1,0,1,0\ntrain,1,0,0,0,1,1,0,1,0\ntrain,0,1,0,0,1,1,0,1,0\ntest,1,1,0,0,1,1,0,1,0\ntrain,0,0,1,0,1,1,0,1,0\ntest,1,0,1,0,1,1,0,1,0\ntest,0,1,1,0,1,1,0,1,0\ntrain,1,1,1,0,1,1,0,1,0\ntrain,0,0,0,1,1,1,0,1,0\ntest,1,0,0,1,1,1,0,1,0\ntest,0,1,0,1,1,1,0,1,0\ntrain,1,1,0,1,1,1,0,1,0\ntest,0,0,1,1,1,1,0,1,0\ntrain,1,0,1,1,1,1,0,1,0\ntrain,0,1,1,1,1,1,0,1,0\ntest,1,1,1,1,1,1,0,1,0\ntrain,0,0,0,0,0,0,1,1,0\ntest,1,0,0,0,0,0,1,1,0\ntest,0,1,0,0,0,0,1,1,0\ntrain,1,1,0,0,0,0,1,1,0\ntest,0,0,1,0,0,0,1,1,0\ntrain,1,0,1,0,0,0,1,1,0\ntrain,0,1,1,0,0,0,1,1,0\ntest,1,1,1,0,0,0,1,1,0\ntest,0,0,0,1,0,0,1,1,0\ntrain,1,0,0,1,0,0,1,1,0\ntrain,0,1,0,1,0,0,1,1,0\ntest,1,1,0,1,0,0,1,1,0\ntrain,0,0,1,1,0,0,1,1,0\ntest,1,0,1,1,0,0,1,1,0\ntest,0,1,1,1,0,0,1,1,0\ntrain,1,1,1,1,0,0,1,1,0\ntest,0,0,0,0,1,0,1,1,0\ntrain,1,0,0,0,1,0,1,1,0\ntrain,0,1,0,0,1,0,1,1,0\ntest,1,1,0,0,1,0,1,1,0\ntrain,0,0,1,0,1,0,1,1,0\ntest,1,0,1,0,1,0,1,1,0\ntest,0,1,1,0,1,0,1,1,0\ntrain,1,1,1,0,1,0,1,1,0\ntrain,0,0,0,1,1,0,1,1,0\ntest,1,0,0,1,1,0,1,1,0\ntest,0,1,0,1,1,0,1,1,0\ntrain,1,1,0,1,1,0,1,1,0\ntest,0,0,1,1,1,0,1,1,0\ntrain,1,0,1,1,1,0,1,1,0\ntrain,0,1,1,1,1,0,1,1,0\ntest,1,1,1,1,1,0,1,1,0\ntest,0,0,0,0,0,1,1,1,0\ntrain,1,0,0,0,0,1,1,1,0\ntrain,0,1,0,0,0,1,1,1,0\ntest,1,1,0,0,0,1,1,1,0\ntrain,0,0,1,0,0,1,1,1,0\ntest,1,0,1,0,0,1,1,1,0\ntest,0,1,1,0,0,1,1,1,0\ntrain,1,1,1,0,0,1,1,1,0\ntrain,0,0,0,1,0,1,1,1,0\ntest,1,0,0,1,0,1,1,1,0\ntest,0,1,0,1,0,1,1,1,0\ntrain,1,1,0,1,0,1,1,1,0\ntest,0,0,1,1,0,1,1,1,0\ntrain,1,0,1,1,0,1,1,1,0\ntrain,0,1,1,1,0,1,1,1,0\ntest,1,1,1,1,0,1,1,1,0\ntrain,0,0,0,0,1,1,1,1,0\ntest,1,0,0,0,1,1,1,1,0\ntest,0,1,0,0,1,1,1,1,0\ntrain,1,1,0,0,1,1,1,1,0\ntest,0,0,1,0,1,1,1,1,0\ntrain,1,0,1,0,1,1,1,1,0\ntrain,0,1,1,0,1,1,1,1,0\ntest,1,1,1,0,1,1,1,1,0\ntest,0,0,0,1,1,1,1,1,0\ntrain,1,0,0,1,1,1,1,1,0\ntrain,0,1,0,1,1,1,1,1,0\ntest,1,1,0,1,1,1,1,1,0\ntrain,0,0,1,1,1,1,1,1,0\ntest,1,0,1,1,1,1,1,1,0\ntest,0,1,1,1,1,1,1,1,0\ntrain,1,1,1,1,1,1,1,1,0",
+  "definitions": [
+    {
+      "name": "XPeOrOvNoS",
+      "params": [
+        "Arg1"
+      ],
+      "body": [
+        "and",
+        [
+          "and",
+          "Arg1",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ]
+    }
+  ],
+  "selection": [
+    {
+      "name": "XPeOrOvNoS",
+      "uses": [
+        {
+          "path": [
+            10,
+            2
+          ],
+          "args": [
+            "North"
+          ]
+        },
+        {
+          "path": [
+            11,
+            2
+          ],
+          "args": [
+            "South"
+          ]
+        },
+        {
+          "path": [
+            12,
+            2
+          ],
+          "args": [
+            "West"
+          ]
+        },
+        {
+          "path": [
+            13,
+            2
+          ],
+          "args": [
+            "East"
+          ]
+        },
+        {
+          "path": [
+            14,
+            2
+          ],
+          "args": [
+            "Centre"
+          ]
+        }
+      ],
+      "definitionCost": 11,
+      "gain": 14
+    }
+  ],
+  "proof": {
+    "tree": true,
+    "text": true,
+    "geometry": true,
+    "symbols": true,
+    "report": true,
+    "protected": true,
+    "bindings": 5,
+    "cases": 1280
+  },
+  "metrics": {
+    "structure": {
+      "before": 113,
+      "after": 99,
+      "saved": 14
+    },
+    "text": {
+      "before": 537,
+      "after": 506,
+      "saved": 31
+    },
+    "graphic": {
+      "before": 163,
+      "after": 159,
+      "saved": 4
+    },
+    "svgBytes": {
+      "before": 21785,
+      "after": 22495,
+      "saved": -710
+    },
+    "sourceNodes": {
+      "before": 113,
+      "after": 88,
+      "saved": 25
+    },
+    "definitionNodes": 11,
+    "clauses": 5,
+    "references": 5,
+    "operations": {
+      "before": 20,
+      "after": 20,
+      "saved": 0
+    }
+  },
+  "explanation": [
+    {
+      "name": "XPeOrOvNoS",
+      "instances": 1280,
+      "contexts": [
+        {
+          "agent": "Ari",
+          "label": "XPeOrOvNoS(North)",
+          "args": [
+            "North"
+          ],
+          "fields": [
+            "North",
+            "Permit",
+            "Override",
+            "Storm"
+          ],
+          "total": 256,
+          "yes": 48,
+          "reused": 1,
+          "positive": {
+            "id": "C81",
+            "values": {
+              "North": true,
+              "Permit": false,
+              "Override": true,
+              "Storm": false
+            }
+          },
+          "negative": {
+            "id": "C1",
+            "values": {
+              "North": false,
+              "Permit": false,
+              "Override": false,
+              "Storm": false
+            }
+          },
+          "sufficientTrue": {
+            "facts": {
+              "North": true,
+              "Override": true,
+              "Storm": false
+            },
+            "completions": 2,
+            "tested": 16
+          },
+          "sufficientFalse": {
+            "facts": {
+              "North": false
+            },
+            "completions": 8,
+            "tested": 16
+          }
+        },
+        {
+          "agent": "Ari",
+          "label": "XPeOrOvNoS(South)",
+          "args": [
+            "South"
+          ],
+          "fields": [
+            "South",
+            "Permit",
+            "Override",
+            "Storm"
+          ],
+          "total": 256,
+          "yes": 48,
+          "reused": 1,
+          "positive": {
+            "id": "C73",
+            "values": {
+              "South": true,
+              "Permit": false,
+              "Override": true,
+              "Storm": false
+            }
+          },
+          "negative": {
+            "id": "C1",
+            "values": {
+              "South": false,
+              "Permit": false,
+              "Override": false,
+              "Storm": false
+            }
+          },
+          "sufficientTrue": {
+            "facts": {
+              "South": true,
+              "Override": true,
+              "Storm": false
+            },
+            "completions": 2,
+            "tested": 16
+          },
+          "sufficientFalse": {
+            "facts": {
+              "South": false
+            },
+            "completions": 8,
+            "tested": 16
+          }
+        },
+        {
+          "agent": "Ari",
+          "label": "XPeOrOvNoS(West)",
+          "args": [
+            "West"
+          ],
+          "fields": [
+            "West",
+            "Permit",
+            "Override",
+            "Storm"
+          ],
+          "total": 256,
+          "yes": 48,
+          "reused": 1,
+          "positive": {
+            "id": "C69",
+            "values": {
+              "West": true,
+              "Permit": false,
+              "Override": true,
+              "Storm": false
+            }
+          },
+          "negative": {
+            "id": "C1",
+            "values": {
+              "West": false,
+              "Permit": false,
+              "Override": false,
+              "Storm": false
+            }
+          },
+          "sufficientTrue": {
+            "facts": {
+              "West": true,
+              "Override": true,
+              "Storm": false
+            },
+            "completions": 2,
+            "tested": 16
+          },
+          "sufficientFalse": {
+            "facts": {
+              "West": false
+            },
+            "completions": 8,
+            "tested": 16
+          }
+        },
+        {
+          "agent": "Ari",
+          "label": "XPeOrOvNoS(East)",
+          "args": [
+            "East"
+          ],
+          "fields": [
+            "East",
+            "Permit",
+            "Override",
+            "Storm"
+          ],
+          "total": 256,
+          "yes": 48,
+          "reused": 1,
+          "positive": {
+            "id": "C67",
+            "values": {
+              "East": true,
+              "Permit": false,
+              "Override": true,
+              "Storm": false
+            }
+          },
+          "negative": {
+            "id": "C1",
+            "values": {
+              "East": false,
+              "Permit": false,
+              "Override": false,
+              "Storm": false
+            }
+          },
+          "sufficientTrue": {
+            "facts": {
+              "East": true,
+              "Override": true,
+              "Storm": false
+            },
+            "completions": 2,
+            "tested": 16
+          },
+          "sufficientFalse": {
+            "facts": {
+              "East": false
+            },
+            "completions": 8,
+            "tested": 16
+          }
+        },
+        {
+          "agent": "Ari",
+          "label": "XPeOrOvNoS(Centre)",
+          "args": [
+            "Centre"
+          ],
+          "fields": [
+            "Centre",
+            "Permit",
+            "Override",
+            "Storm"
+          ],
+          "total": 256,
+          "yes": 48,
+          "reused": 1,
+          "positive": {
+            "id": "C66",
+            "values": {
+              "Centre": true,
+              "Permit": false,
+              "Override": true,
+              "Storm": false
+            }
+          },
+          "negative": {
+            "id": "C1",
+            "values": {
+              "Centre": false,
+              "Permit": false,
+              "Override": false,
+              "Storm": false
+            }
+          },
+          "sufficientTrue": {
+            "facts": {
+              "Centre": true,
+              "Override": true,
+              "Storm": false
+            },
+            "completions": 2,
+            "tested": 16
+          },
+          "sufficientFalse": {
+            "facts": {
+              "Centre": false
+            },
+            "completions": 8,
+            "tested": 16
+          }
+        }
+      ],
+      "clauseNumbers": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "operations": {
+        "before": 20,
+        "after": 20,
+        "saved": 0
+      },
+      "inputs": [
+        "Arg1",
+        "Permit",
+        "Override",
+        "Storm"
+      ],
+      "constant": false
+    }
+  ],
+  "checks": {
+    "format": "Pari validation 0.9",
+    "name": "Signals",
+    "title": "Signals",
+    "mode": "lab",
+    "domain": "all",
+    "ok": true,
+    "status": "pass",
+    "text": "lab Signals\nagent Ari\ncoin Permit 1/2\ncoin Override 1/4\ncoin Storm 1/3\ncoin North 1/2\ncoin South 1/2\ncoin West 1/2\ncoin East 1/2\ncoin Centre 1/2\ncause N North & (Permit | Override) & !Storm\ncause S South & (Permit | Override) & !Storm\ncause W West & (Permit | Override) & !Storm\ncause E East & (Permit | Override) & !Storm\ncause C Centre & (Permit | Override) & !Storm\nask First N\nask Double N & S\nask Either N | W\n\nvalidate Signals\ninvariant Protected N -> !Storm\npossible SouthAlone S & !N\nexpect Two Double eq 5/48\njustify Trace First",
+    "runs": [
+      {
+        "agent": "Ari",
+        "status": "pass",
+        "verified": true,
+        "admissible": 256,
+        "retained": 256,
+        "mean": {},
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "Protected",
+            "op": "invariant",
+            "statement": "invariant Protected N -> !Storm",
+            "status": "pass",
+            "message": "All 256 cases agree.",
+            "witness": null,
+            "tests": 256
+          },
+          {
+            "id": "SouthAlone",
+            "op": "possible",
+            "statement": "possible SouthAlone S & !N",
+            "status": "pass",
+            "message": "24 satisfying cases. First witness C73.",
+            "witness": {
+              "id": "C73",
+              "values": {
+                "Permit": false,
+                "Override": true,
+                "Storm": false,
+                "North": false,
+                "South": true,
+                "West": false,
+                "East": false,
+                "Centre": false,
+                "N": false,
+                "S": true,
+                "W": false,
+                "E": false,
+                "C": false
+              },
+              "ranges": {},
+              "mass": "1/384",
+              "actual": true,
+              "comparison": null
+            },
+            "tests": 256
+          },
+          {
+            "id": "Two",
+            "op": "expect",
+            "statement": "expect Two Double eq 5/48",
+            "status": "pass",
+            "message": "Double = 5/48.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Trace",
+            "op": "justify",
+            "statement": "justify Trace First",
+            "status": "pass",
+            "message": "First uses 48 of 256 cases. Matched mass 5/24 divided by eligible mass 1 gives 5/24.",
+            "witness": null,
+            "tests": 256
+          }
+        ],
+        "queries": [
+          {
+            "id": "First",
+            "formula": "N",
+            "condition": null,
+            "p": "5/24",
+            "count": 256,
+            "yes": 48,
+            "numerator": "5/24",
+            "denominator": "1",
+            "examples": [
+              "C81",
+              "C82",
+              "C83"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Double",
+            "formula": "N & S",
+            "condition": null,
+            "p": "5/48",
+            "count": 256,
+            "yes": 24,
+            "numerator": "5/48",
+            "denominator": "1",
+            "examples": [
+              "C89",
+              "C90",
+              "C91"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Either",
+            "formula": "N | W",
+            "condition": null,
+            "p": "5/16",
+            "count": 256,
+            "yes": 72,
+            "numerator": "5/16",
+            "denominator": "1",
+            "examples": [
+              "C69",
+              "C70",
+              "C71"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      }
+    ],
+    "exchange": {
+      "ledger": [],
+      "deliveries": []
+    }
+  },
+  "prediction": {
+    "train": 128,
+    "test": 128,
+    "features": [
+      "North",
+      "South",
+      "West",
+      "East",
+      "Centre",
+      "Permit",
+      "Override",
+      "Storm"
+    ],
+    "repeat": 0,
+    "baseline": {
+      "feature": "North",
+      "concept": null,
+      "brier": 0.11730945821854913,
+      "exact": "511/4356",
+      "errors": 24,
+      "trainBrier": 0.11730945821854913,
+      "trainExact": "511/4356",
+      "leaves": [
+        {
+          "path": [
+            "!North"
+          ],
+          "train": 64,
+          "positive": 0,
+          "test": 64,
+          "probability": "1/66"
+        },
+        {
+          "path": [
+            "North"
+          ],
+          "train": 64,
+          "positive": 24,
+          "test": 64,
+          "probability": "25/66"
+        }
+      ]
+    },
+    "augmented": {
+      "feature": "XPeOrOvNoS(North)",
+      "concept": "XPeOrOvNoS",
+      "brier": 0.0003496790746564824,
+      "exact": "166/474721",
+      "errors": 0,
+      "trainBrier": 0.0003496790746564824,
+      "trainExact": "166/474721",
+      "leaves": [
+        {
+          "path": [
+            "!XPeOrOvNoS(North)"
+          ],
+          "train": 104,
+          "positive": 0,
+          "test": 104,
+          "probability": "1/106"
+        },
+        {
+          "path": [
+            "XPeOrOvNoS(North)"
+          ],
+          "train": 24,
+          "positive": 24,
+          "test": 24,
+          "probability": "25/26"
+        }
+      ]
+    },
+    "tree": {
+      "feature": "North",
+      "concept": null,
+      "brier": 0.04726011292541648,
+      "exact": "59495/1258884",
+      "errors": 8,
+      "trainBrier": 0.04726011292541648,
+      "trainExact": "59495/1258884",
+      "leaves": [
+        {
+          "path": [
+            "!North"
+          ],
+          "train": 64,
+          "positive": 0,
+          "test": 64,
+          "probability": "1/66"
+        },
+        {
+          "path": [
+            "North",
+            "!Storm"
+          ],
+          "train": 32,
+          "positive": 24,
+          "test": 32,
+          "probability": "25/34"
+        },
+        {
+          "path": [
+            "North",
+            "Storm"
+          ],
+          "train": 32,
+          "positive": 0,
+          "test": 32,
+          "probability": "1/34"
+        }
+      ]
+    },
+    "expanded": {
+      "feature": "North & (Permit | Override) & !Storm",
+      "concept": null,
+      "brier": 0.0003496790746564824,
+      "exact": "166/474721",
+      "errors": 0,
+      "trainBrier": 0.0003496790746564824,
+      "trainExact": "166/474721",
+      "leaves": [
+        {
+          "path": [
+            "!North & (Permit | Override) & !Storm"
+          ],
+          "train": 104,
+          "positive": 0,
+          "test": 104,
+          "probability": "1/106"
+        },
+        {
+          "path": [
+            "North & (Permit | Override) & !Storm"
+          ],
+          "train": 24,
+          "positive": 24,
+          "test": 24,
+          "probability": "25/26"
+        }
+      ]
+    },
+    "gain": 0.11695977914389265,
+    "gainExact": "241859335/2067884676",
+    "status": "improved",
+    "candidates": [
+      {
+        "name": "XPeOrOvNoS",
+        "usable": true,
+        "reason": "",
+        "bindings": 5,
+        "model": {
+          "feature": "XPeOrOvNoS(North)",
+          "concept": "XPeOrOvNoS",
+          "brier": 0.0003496790746564824,
+          "exact": "166/474721",
+          "errors": 0,
+          "trainBrier": 0.0003496790746564824,
+          "trainExact": "166/474721",
+          "leaves": [
+            {
+              "path": [
+                "!XPeOrOvNoS(North)"
+              ],
+              "train": 104,
+              "positive": 0,
+              "test": 104,
+              "probability": "1/106"
+            },
+            {
+              "path": [
+                "XPeOrOvNoS(North)"
+              ],
+              "train": 24,
+              "positive": 24,
+              "test": 24,
+              "probability": "25/26"
+            }
+          ]
+        },
+        "gain": 0.11695977914389265,
+        "gainExact": "241859335/2067884676",
+        "status": "improved"
+      }
+    ],
+    "predictions": [
+      {
+        "line": 3,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.7352941176470589,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 4,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 6,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 9,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.7352941176470589,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 10,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 13,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.7352941176470589,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 15,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.7352941176470589,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 16,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 18,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 21,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.7352941176470589,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 23,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.7352941176470589,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 24,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 27,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.7352941176470589,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 28,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 30,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 33,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.7352941176470589,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 34,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 37,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 39,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 40,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 43,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 44,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 46,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 49,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 51,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 52,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 54,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 57,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 58,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 61,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 63,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 64,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 66,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 69,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 71,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 72,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 75,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 76,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 78,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 81,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 83,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 84,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 86,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 89,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 90,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 93,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 95,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 96,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 99,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 100,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 102,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 105,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 106,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 109,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 111,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 112,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 114,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 117,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 119,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 120,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 123,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 124,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 126,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 129,
+        "actual": 1,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.9615384615384616,
+        "tree": 0.7352941176470589,
+        "expanded": 0.9615384615384616
+      },
+      {
+        "line": 130,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 133,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 135,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 136,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 139,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 140,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 142,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 145,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 147,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 148,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 150,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 153,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 154,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 157,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 159,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 160,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 163,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 164,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 166,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 169,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 170,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 173,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 175,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 176,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 178,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 181,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 183,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 184,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 187,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 188,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 190,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 193,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 195,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 196,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 198,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 201,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 202,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 205,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 207,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 208,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 210,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 213,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 215,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 216,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 219,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 220,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 222,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 225,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 226,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 229,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 231,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 232,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 235,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 236,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 238,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 241,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 243,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 244,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 246,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 249,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 250,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 253,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 255,
+        "actual": 0,
+        "baseline": 0.3787878787878788,
+        "augmented": 0.009433962264150943,
+        "tree": 0.029411764705882353,
+        "expanded": 0.009433962264150943
+      },
+      {
+        "line": 256,
+        "actual": 0,
+        "baseline": 0.015151515151515152,
+        "augmented": 0.009433962264150943,
+        "tree": 0.015151515151515152,
+        "expanded": 0.009433962264150943
+      }
+    ],
+    "verified": true,
+    "warnings": []
+  },
+  "diagnostics": {
+    "clauses": 8,
+    "sites": 22,
+    "pairs": 20,
+    "patterns": 5,
+    "returned": 5,
+    "truncated": false,
+    "limits": {
+      "params": 4,
+      "candidates": 64,
+      "selected": 8,
+      "definitions": 64,
+      "pairs": 8192,
+      "perShape": 128,
+      "patterns": 2048
+    }
+  },
+  "automatic": [
+    {
+      "name": "XPeOrOvNoS",
+      "params": [
+        "Arg1"
+      ],
+      "body": [
+        "and",
+        [
+          "and",
+          "Arg1",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ]
+    }
+  ]
+}

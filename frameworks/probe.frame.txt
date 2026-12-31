@@ -1,0 +1,4 @@
+frame event binary
+base Lamp
+axis PulseLt time Pulse lt
+values 0 0 0 1

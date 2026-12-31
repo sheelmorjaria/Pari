@@ -1,0 +1,204 @@
+{
+  "format": "Pari validation 0.9",
+  "name": "TwoPlans",
+  "title": "Plans",
+  "mode": "lab",
+  "domain": "all",
+  "ok": true,
+  "status": "pass",
+  "text": "lab TwoPlans\nagent Ada\nagent Bo\nprior Ada Rate 1 1\nprior Bo Rate 1 1\nsample Log Ada Rate 8 2\nsend Ada Bo Log\ntrust Bo Ada\ncoin Working $Rate\ncoin Staff 1/2\nfor Ada cause Access Working & Staff\nfor Bo cause Access Working | Staff\nask Entry Access\nfor Ada decide Visit Entry ge 1/2\nfor Bo decide Visit Entry ge 4/5\n\nvalidate Plans\nfor Ada expect Joint Entry eq 3/8\nfor Bo expect Either Entry eq 7/8\npossible NoStaff Working & !Staff\njustify Trace Entry",
+  "runs": [
+    {
+      "agent": "Ada",
+      "status": "pass",
+      "verified": true,
+      "admissible": 4,
+      "retained": 4,
+      "mean": {},
+      "evidenceMass": "1",
+      "checks": [
+        {
+          "id": "Joint",
+          "op": "expect",
+          "statement": "for Ada expect Joint Entry eq 3/8",
+          "status": "pass",
+          "message": "Entry = 3/8.",
+          "witness": null,
+          "tests": 0
+        },
+        {
+          "id": "NoStaff",
+          "op": "possible",
+          "statement": "possible NoStaff Working & !Staff",
+          "status": "pass",
+          "message": "1 satisfying cases. First witness C3.",
+          "witness": {
+            "id": "C3",
+            "values": {
+              "Working": true,
+              "Staff": false,
+              "Access": false
+            },
+            "ranges": {},
+            "mass": "3/8",
+            "actual": true,
+            "comparison": null
+          },
+          "tests": 4
+        },
+        {
+          "id": "Trace",
+          "op": "justify",
+          "statement": "justify Trace Entry",
+          "status": "pass",
+          "message": "Entry uses 1 of 4 cases. Matched mass 3/8 divided by eligible mass 1 gives 3/8.",
+          "witness": null,
+          "tests": 4
+        }
+      ],
+      "queries": [
+        {
+          "id": "Entry",
+          "formula": "Access",
+          "condition": null,
+          "p": "3/8",
+          "count": 4,
+          "yes": 1,
+          "numerator": "3/8",
+          "denominator": "1",
+          "examples": [
+            "C4"
+          ],
+          "verified": true
+        }
+      ],
+      "decisions": [
+        {
+          "id": "Visit",
+          "question": "Entry",
+          "op": "ge",
+          "target": "1/2",
+          "answer": false
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "agent": "Bo",
+      "status": "pass",
+      "verified": true,
+      "admissible": 4,
+      "retained": 4,
+      "mean": {},
+      "evidenceMass": "1",
+      "checks": [
+        {
+          "id": "Either",
+          "op": "expect",
+          "statement": "for Bo expect Either Entry eq 7/8",
+          "status": "pass",
+          "message": "Entry = 7/8.",
+          "witness": null,
+          "tests": 0
+        },
+        {
+          "id": "NoStaff",
+          "op": "possible",
+          "statement": "possible NoStaff Working & !Staff",
+          "status": "pass",
+          "message": "1 satisfying cases. First witness C3.",
+          "witness": {
+            "id": "C3",
+            "values": {
+              "Working": true,
+              "Staff": false,
+              "Access": true
+            },
+            "ranges": {},
+            "mass": "3/8",
+            "actual": true,
+            "comparison": null
+          },
+          "tests": 4
+        },
+        {
+          "id": "Trace",
+          "op": "justify",
+          "statement": "justify Trace Entry",
+          "status": "pass",
+          "message": "Entry uses 3 of 4 cases. Matched mass 7/8 divided by eligible mass 1 gives 7/8.",
+          "witness": null,
+          "tests": 4
+        }
+      ],
+      "queries": [
+        {
+          "id": "Entry",
+          "formula": "Access",
+          "condition": null,
+          "p": "7/8",
+          "count": 4,
+          "yes": 3,
+          "numerator": "7/8",
+          "denominator": "1",
+          "examples": [
+            "C2",
+            "C3",
+            "C4"
+          ],
+          "verified": true
+        }
+      ],
+      "decisions": [
+        {
+          "id": "Visit",
+          "question": "Entry",
+          "op": "ge",
+          "target": "4/5",
+          "answer": true
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "exchange": {
+    "ledger": [
+      {
+        "agent": "Ada",
+        "parameter": "Rate",
+        "alpha": 1,
+        "beta": 1,
+        "successes": 8,
+        "failures": 2,
+        "ids": [
+          "Log"
+        ],
+        "mean": "3/4"
+      },
+      {
+        "agent": "Bo",
+        "parameter": "Rate",
+        "alpha": 1,
+        "beta": 1,
+        "successes": 8,
+        "failures": 2,
+        "ids": [
+          "Log"
+        ],
+        "mean": "3/4"
+      }
+    ],
+    "deliveries": [
+      {
+        "from": "Ada",
+        "to": "Bo",
+        "id": "Log",
+        "status": "accepted",
+        "path": [
+          "Ada",
+          "Bo"
+        ]
+      }
+    ]
+  }
+}

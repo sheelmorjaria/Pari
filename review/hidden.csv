@@ -1,0 +1,9 @@
+id,phase,source,field.Heat,field.Dry,outcome
+E1,study,Earlier,0,0,0
+E2,study,Earlier,0,0,1
+E3,study,Earlier,1,0,0
+E4,study,Earlier,1,0,1
+E5,study,Earlier,0,1,0
+E6,study,Earlier,0,1,1
+E7,study,Earlier,1,1,1
+E8,study,Earlier,1,1,1

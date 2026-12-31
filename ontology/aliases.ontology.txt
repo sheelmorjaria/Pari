@@ -1,0 +1,25 @@
+concept Cleared = Badge & !Banned
+concept Ready = !Banned & Badge
+concept Unless = !(Banned | !Badge)
+concept Qualified = Ready & Trained
+concept Admitted = Trained & Cleared
+concept Lenient = Badge | !Banned
+concept Barred = Badge & Banned
+
+lab Distinctions
+agent Bea
+coin Badge 1/2
+coin Banned 1/4
+coin Trained 1/2
+ask First Cleared
+ask Second Ready
+ask Third Unless
+ask A Qualified
+ask B Admitted
+ask Soft Lenient
+ask Rejected Barred
+
+validate Compare
+expect Same First eq 3/8
+expect Both A eq 3/16
+invariant Safe Badge & !Banned -> Badge

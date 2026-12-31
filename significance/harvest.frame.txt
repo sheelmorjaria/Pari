@@ -1,0 +1,9 @@
+depth 2
+ask Ripe 1
+ask Rain 1
+ask Wind 1
+acts Harvest Wait Cover
+world Plot4 4 100 9 18 6
+world Plot5 1 101 9 -6 0
+world Plot6 1 110 9 -6 6
+world Plot7 2 111 9 -6 0

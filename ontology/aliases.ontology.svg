@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="1790" viewBox="0 0 570 1790">
+<rect x="12" y="12" width="496" height="80" rx="8" fill="#edf4fb" stroke="#734c92" stroke-width="1.8"/>
+<polygon points="24,41 32.8,41 35,44.3 37.2,41 46,41 46,59.7 38.3,59.7 35,63 31.7,59.7 24,59.7 24,46.5 27.3,46.5 27.3,56.4 31.7,56.4 31.7,45.4 24,45.4" fill="#734c92"/>
+<circle cx="81" cy="52" r="21" fill="#fffefa" stroke="#066756" stroke-width="1.6"/><polygon points="73.86,42.13 76.8,38.77 81,37.51 85.2,38.77 87.3,43.39 93.39,44.86 95.28,47.38 95.28,50.53 92.55,55.78 92.13,60.4 89.61,63.76 85.41,65.23 81,61.87 74.07,64.81 72.18,64.18 70.92,62.5 70.92,55.15 67.77,49.69 67.77,47.8 69.03,46.12" fill="#066756"/><polygon points="74.7,58.3 79.74,45.7 82.26,45.7 87.3,58.3 83.52,58.3 81,52 78.48,58.3" fill="#fffefa"/><circle cx="93.397" cy="64.397" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/>
+<text x="160.5" y="52" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Cleared</text>
+<rect x="217" y="20" width="279" height="64" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="311,63 319.8,41 324.2,41 333,63 326.4,63 322,52 317.6,63" fill="#006b59"/>
+<text x="264.5" y="52" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Badge</text>
+<rect x="344" y="28" width="140" height="48" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="356,41 378,41 378,63 371.4,63 371.4,47.6 356,47.6" fill="#006b59"/>
+<text x="431" y="52" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Banned</text>
+<rect x="12" y="104" width="474" height="80" rx="8" fill="#edf4fb" stroke="#734c92" stroke-width="1.8"/>
+<polygon points="24,133 32.8,133 35,136.3 37.2,133 46,133 46,151.7 38.3,151.7 35,155 31.7,151.7 24,151.7 24,138.5 27.3,138.5 27.3,148.4 31.7,148.4 31.7,137.4 24,137.4" fill="#734c92"/>
+<circle cx="81" cy="144" r="21" fill="#fffefa" stroke="#066756" stroke-width="1.6"/><polygon points="74.7,135.39 77.85,129.93 81,129.09 84.15,129.93 86.88,136.02 94.23,137.7 95.28,139.38 95.28,141.27 91.29,147.36 91.71,153.66 89.82,155.97 86.88,157.23 81,153.87 74.07,156.81 72.18,156.18 70.92,154.5 69.45,147.78 67.14,143.79 67.14,139.59 69.66,136.02" fill="#066756"/><polygon points="74.7,150.3 79.74,137.7 82.26,137.7 87.3,150.3 83.52,150.3 81,144 78.48,150.3" fill="#fffefa"/><circle cx="68.603" cy="131.603" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/>
+<text x="149.5" y="144" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Ready</text>
+<rect x="195" y="112" width="279" height="64" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="358,155 366.8,133 371.2,133 380,155 373.4,155 369,144 364.6,155" fill="#006b59"/>
+<rect x="207" y="120" width="140" height="48" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="219,133 241,133 241,155 234.4,155 234.4,139.6 219,139.6" fill="#006b59"/>
+<text x="294" y="144" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Banned</text>
+<text x="426.5" y="144" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Badge</text>
+<rect x="12" y="196" width="543" height="96" rx="8" fill="#edf4fb" stroke="#734c92" stroke-width="1.8"/>
+<polygon points="24,233 32.8,233 35,236.3 37.2,233 46,233 46,251.7 38.3,251.7 35,255 31.7,251.7 24,251.7 24,238.5 27.3,238.5 27.3,248.4 31.7,248.4 31.7,237.4 24,237.4" fill="#734c92"/>
+<circle cx="81" cy="244" r="21" fill="#fffefa" stroke="#9e432b" stroke-width="1.6"/><polygon points="74.91,233.5 77.43,230.56 81,229.51 84.57,230.56 86.25,234.97 91.71,236.02 92.97,237.07 93.18,238.75 93.18,244 94.44,247.78 93.6,251.14 91.08,253.87 86.88,254.08 83.52,256.6 81,257.44 78.48,256.6 75.75,253.24 70.08,253.24 68.19,251.56 67.56,248.83 70.5,244 68.82,238.75 69.03,237.07 70.29,236.02" fill="#9e432b"/><polygon points="74.7,237.7 87.3,237.7 87.3,250.3 83.52,250.3 83.52,241.48 74.7,241.48" fill="#fffefa"/><circle cx="93.397" cy="231.603" r="1.35" fill="#9e432b" stroke="#9e432b" stroke-width="1.6"/>
+<text x="155" y="244" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Unless</text>
+<rect x="206" y="204" width="337" height="80" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="218,233 240,233 240,255 233.4,255 233.4,239.6 218,239.6" fill="#006b59"/>
+<rect x="252" y="212" width="279" height="64" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="357,233 363.6,233 368,244 372.4,233 379,233 370.2,255 365.8,255" fill="#006b59"/>
+<text x="305" y="244" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Banned</text>
+<rect x="390" y="220" width="129" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="402,233 424,233 424,255 417.4,255 417.4,239.6 402,239.6" fill="#006b59"/>
+<text x="471.5" y="244" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Badge</text>
+<rect x="12" y="304" width="446" height="78" rx="8" fill="#edf4fb" stroke="#734c92" stroke-width="1.8"/>
+<polygon points="24,332 32.8,332 35,335.3 37.2,332 46,332 46,350.7 38.3,350.7 35,354 31.7,350.7 24,350.7 24,337.5 27.3,337.5 27.3,347.4 31.7,347.4 31.7,336.4 24,336.4" fill="#734c92"/>
+<circle cx="81" cy="343" r="21" fill="#fffefa" stroke="#066756" stroke-width="1.6"/><polygon points="73.44,335.44 77.22,329.14 81,328.09 84.78,329.14 88.35,335.65 94.23,340.69 94.86,343 94.23,345.31 87.93,349.93 83.31,357.49 81,358.12 78.69,357.49 73.44,350.56 67.14,346.78 66.09,343 67.14,339.22" fill="#066756"/><polygon points="74.7,349.3 79.74,336.7 82.26,336.7 87.3,349.3 83.52,349.3 81,343 78.48,349.3" fill="#fffefa"/><circle cx="93.397" cy="355.397" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/><circle cx="87.71" cy="359.2" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/>
+<text x="171.5" y="343" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Qualified</text>
+<rect x="239" y="312" width="207" height="62" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="308,354 316.8,332 321.2,332 330,354 323.4,354 319,343 314.6,354" fill="#006b59"/>
+<circle cx="274" cy="343" r="21" fill="#fffefa" stroke="#066756" stroke-width="1.6"/><polygon points="267.7,334.39 270.85,328.93 274,328.09 277.15,328.93 279.88,335.02 287.23,336.7 288.28,338.38 288.28,340.27 284.29,346.36 284.71,352.66 282.82,354.97 279.88,356.23 274,352.87 267.07,355.81 265.18,355.18 263.92,353.5 262.45,346.78 260.14,342.79 260.14,338.59 262.66,335.02" fill="#066756"/><polygon points="267.7,349.3 272.74,336.7 275.26,336.7 280.3,349.3 276.52,349.3 274,343 271.48,349.3" fill="#fffefa"/><circle cx="261.603" cy="330.603" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/>
+<text x="387.5" y="343" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Trained</text>
+<rect x="12" y="394" width="435" height="78" rx="8" fill="#edf4fb" stroke="#734c92" stroke-width="1.8"/>
+<polygon points="24,422 32.8,422 35,425.3 37.2,422 46,422 46,440.7 38.3,440.7 35,444 31.7,440.7 24,440.7 24,427.5 27.3,427.5 27.3,437.4 31.7,437.4 31.7,426.4 24,426.4" fill="#734c92"/>
+<circle cx="81" cy="433" r="21" fill="#fffefa" stroke="#066756" stroke-width="1.6"/><polygon points="73.44,425.44 77.22,419.14 81,418.09 84.78,419.14 89.61,424.39 94.02,427.96 95.49,433 94.02,438.04 87.93,439.93 83.31,447.49 81,448.12 78.69,447.49 72.39,441.61 67.98,438.04 66.51,433 67.98,427.96" fill="#066756"/><polygon points="74.7,439.3 79.74,426.7 82.26,426.7 87.3,439.3 83.52,439.3 81,433 78.48,439.3" fill="#fffefa"/><circle cx="81" cy="415.465" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/><circle cx="87.71" cy="416.8" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/>
+<text x="166" y="433" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Admitted</text>
+<rect x="228" y="402" width="207" height="62" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="344,444 352.8,422 357.2,422 366,444 359.4,444 355,433 350.6,444" fill="#006b59"/>
+<text x="286.5" y="433" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Trained</text>
+<circle cx="400" cy="433" r="21" fill="#fffefa" stroke="#066756" stroke-width="1.6"/><polygon points="392.86,423.13 395.8,419.77 400,418.51 404.2,419.77 406.3,424.39 412.39,425.86 414.28,428.38 414.28,431.53 411.55,436.78 411.13,441.4 408.61,444.76 404.41,446.23 400,442.87 393.07,445.81 391.18,445.18 389.92,443.5 389.92,436.15 386.77,430.69 386.77,428.8 388.03,427.12" fill="#066756"/><polygon points="393.7,439.3 398.74,426.7 401.26,426.7 406.3,439.3 402.52,439.3 400,433 397.48,439.3" fill="#fffefa"/><circle cx="412.397" cy="445.397" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/>
+<rect x="12" y="484" width="496" height="80" rx="8" fill="#edf4fb" stroke="#734c92" stroke-width="1.8"/>
+<polygon points="24,513 32.8,513 35,516.3 37.2,513 46,513 46,531.7 38.3,531.7 35,535 31.7,531.7 24,531.7 24,518.5 27.3,518.5 27.3,528.4 31.7,528.4 31.7,517.4 24,517.4" fill="#734c92"/>
+<circle cx="81" cy="524" r="21" fill="#fffefa" stroke="#345e9b" stroke-width="1.6"/><polygon points="75.12,516.02 79.11,509.51 81,508.88 82.89,509.51 86.88,516.02 94.23,517.7 95.28,519.38 95.28,521.27 90.45,527.15 91.08,534.5 89.82,536.18 87.93,536.81 81,534.71 75.12,537.23 72.18,535.97 70.29,533.66 70.08,527.57 68.19,522.95 68.19,519.8 70.08,517.28" fill="#345e9b"/><polygon points="74.7,517.7 78.48,517.7 81,524 83.52,517.7 87.3,517.7 82.26,530.3 79.74,530.3" fill="#fffefa"/><circle cx="68.603" cy="511.603" r="1.35" fill="#345e9b" stroke="#345e9b" stroke-width="1.6"/>
+<text x="160.5" y="524" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Lenient</text>
+<rect x="217" y="492" width="279" height="64" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="311,513 317.6,513 322,524 326.4,513 333,513 324.2,535 319.8,535" fill="#006b59"/>
+<text x="264.5" y="524" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Badge</text>
+<rect x="344" y="500" width="140" height="48" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="356,513 378,513 378,535 371.4,535 371.4,519.6 356,519.6" fill="#006b59"/>
+<text x="431" y="524" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Banned</text>
+<rect x="12" y="576" width="427" height="64" rx="8" fill="#edf4fb" stroke="#734c92" stroke-width="1.8"/>
+<polygon points="24,597 32.8,597 35,600.3 37.2,597 46,597 46,615.7 38.3,615.7 35,619 31.7,615.7 24,615.7 24,602.5 27.3,602.5 27.3,612.4 31.7,612.4 31.7,601.4 24,601.4" fill="#734c92"/>
+<circle cx="81" cy="608" r="21" fill="#fffefa" stroke="#066756" stroke-width="1.6"/><polygon points="72.81,599.81 77.22,595.61 81,594.56 84.78,595.61 89.19,599.81 93.39,604.22 94.44,608 93.39,611.78 87.93,614.93 83.31,622.49 81,623.12 78.69,622.49 74.07,614.93 66.51,610.31 65.88,608 66.51,605.69" fill="#066756"/><polygon points="74.7,614.3 79.74,601.7 82.26,601.7 87.3,614.3 83.52,614.3 81,608 78.48,614.3" fill="#fffefa"/><circle cx="63.465" cy="608" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/>
+<text x="155" y="608" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Barred</text>
+<rect x="206" y="584" width="221" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="300,619 308.8,597 313.2,597 322,619 315.4,619 311,608 306.6,619" fill="#006b59"/>
+<text x="253.5" y="608" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Badge</text>
+<text x="374" y="608" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Banned</text>
+<rect x="12" y="652" width="206" height="48" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,670.5 29.5,665 40.5,665 46,670.5 46,687 24,687" fill="#25598c"/>
+<text x="132" y="676" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Distinctions</text>
+<rect x="12" y="712" width="107" height="48" rx="8" fill="#f4effa" stroke="#714b93" stroke-width="1.8"/>
+<polygon points="24,747 26.2,740.4 31.7,737.1 28.4,732.7 28.4,728.3 32.8,725 37.2,725 41.6,728.3 41.6,732.7 38.3,737.1 43.8,740.4 46,747" fill="#714b93"/>
+<text x="82.5" y="736" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Bea</text>
+<rect x="12" y="772" width="188" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,785 31.7,785 35,790.5 38.3,785 46,785 46,807 38.3,807 35,799.3 31.7,807 24,807" fill="#006b59"/>
+<text x="93.5" y="796" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Badge</text>
+<text x="163.5" y="796" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/2</text>
+<rect x="12" y="832" width="199" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,845 31.7,845 35,850.5 38.3,845 46,845 46,867 38.3,867 35,859.3 31.7,867 24,867" fill="#006b59"/>
+<text x="99" y="856" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Banned</text>
+<text x="174.5" y="856" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/4</text>
+<rect x="12" y="892" width="210" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,905 31.7,905 35,910.5 38.3,905 46,905 46,927 38.3,927 35,919.3 31.7,927 24,927" fill="#006b59"/>
+<text x="104.5" y="916" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Trained</text>
+<text x="185.5" y="916" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/2</text>
+<rect x="12" y="952" width="185" height="62" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,976.4 29.5,972 40.5,972 46,976.4 46,981.9 38.3,986.3 38.3,994 31.7,994 31.7,983 39.4,979.7 39.4,977.5 30.6,977.5 30.6,980.8 24,980.8" fill="#25598c"/>
+<text x="93.5" y="983" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">First</text>
+<circle cx="162" cy="983" r="21" fill="#fffefa" stroke="#066756" stroke-width="1.6"/><polygon points="154.86,973.13 157.8,969.77 162,968.51 166.2,969.77 168.3,974.39 174.39,975.86 176.28,978.38 176.28,981.53 173.55,986.78 173.13,991.4 170.61,994.76 166.41,996.23 162,992.87 155.07,995.81 153.18,995.18 151.92,993.5 151.92,986.15 148.77,980.69 148.77,978.8 150.03,977.12" fill="#066756"/><polygon points="155.7,989.3 160.74,976.7 163.26,976.7 168.3,989.3 164.52,989.3 162,983 159.48,989.3" fill="#fffefa"/><circle cx="174.397" cy="995.397" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/>
+<rect x="12" y="1026" width="196" height="62" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,1050.4 29.5,1046 40.5,1046 46,1050.4 46,1055.9 38.3,1060.3 38.3,1068 31.7,1068 31.7,1057 39.4,1053.7 39.4,1051.5 30.6,1051.5 30.6,1054.8 24,1054.8" fill="#25598c"/>
+<text x="99" y="1057" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Second</text>
+<circle cx="173" cy="1057" r="21" fill="#fffefa" stroke="#066756" stroke-width="1.6"/><polygon points="166.7,1048.39 169.85,1042.93 173,1042.09 176.15,1042.93 178.88,1049.02 186.23,1050.7 187.28,1052.38 187.28,1054.27 183.29,1060.36 183.71,1066.66 181.82,1068.97 178.88,1070.23 173,1066.87 166.07,1069.81 164.18,1069.18 162.92,1067.5 161.45,1060.78 159.14,1056.79 159.14,1052.59 161.66,1049.02" fill="#066756"/><polygon points="166.7,1063.3 171.74,1050.7 174.26,1050.7 179.3,1063.3 175.52,1063.3 173,1057 170.48,1063.3" fill="#fffefa"/><circle cx="160.603" cy="1044.603" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/>
+<rect x="12" y="1100" width="185" height="62" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,1124.4 29.5,1120 40.5,1120 46,1124.4 46,1129.9 38.3,1134.3 38.3,1142 31.7,1142 31.7,1131 39.4,1127.7 39.4,1125.5 30.6,1125.5 30.6,1128.8 24,1128.8" fill="#25598c"/>
+<text x="93.5" y="1131" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Third</text>
+<circle cx="162" cy="1131" r="21" fill="#fffefa" stroke="#9e432b" stroke-width="1.6"/><polygon points="155.91,1120.5 158.43,1117.56 162,1116.51 165.57,1117.56 167.25,1121.97 172.71,1123.02 173.97,1124.07 174.18,1125.75 174.18,1131 175.44,1134.78 174.6,1138.14 172.08,1140.87 167.88,1141.08 164.52,1143.6 162,1144.44 159.48,1143.6 156.75,1140.24 151.08,1140.24 149.19,1138.56 148.56,1135.83 151.5,1131 149.82,1125.75 150.03,1124.07 151.29,1123.02" fill="#9e432b"/><polygon points="155.7,1124.7 168.3,1124.7 168.3,1137.3 164.52,1137.3 164.52,1128.48 155.7,1128.48" fill="#fffefa"/><circle cx="174.397" cy="1118.603" r="1.35" fill="#9e432b" stroke="#9e432b" stroke-width="1.6"/>
+<rect x="12" y="1174" width="146" height="62" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,1198.4 29.5,1194 40.5,1194 46,1198.4 46,1203.9 38.3,1208.3 38.3,1216 31.7,1216 31.7,1205 39.4,1201.7 39.4,1199.5 30.6,1199.5 30.6,1202.8 24,1202.8" fill="#25598c"/>
+<text x="74" y="1205" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">A</text>
+<circle cx="123" cy="1205" r="21" fill="#fffefa" stroke="#066756" stroke-width="1.6"/><polygon points="115.44,1197.44 119.22,1191.14 123,1190.09 126.78,1191.14 130.35,1197.65 136.23,1202.69 136.86,1205 136.23,1207.31 129.93,1211.93 125.31,1219.49 123,1220.12 120.69,1219.49 115.44,1212.56 109.14,1208.78 108.09,1205 109.14,1201.22" fill="#066756"/><polygon points="116.7,1211.3 121.74,1198.7 124.26,1198.7 129.3,1211.3 125.52,1211.3 123,1205 120.48,1211.3" fill="#fffefa"/><circle cx="135.397" cy="1217.397" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/><circle cx="129.71" cy="1221.2" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/>
+<rect x="12" y="1248" width="146" height="62" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,1272.4 29.5,1268 40.5,1268 46,1272.4 46,1277.9 38.3,1282.3 38.3,1290 31.7,1290 31.7,1279 39.4,1275.7 39.4,1273.5 30.6,1273.5 30.6,1276.8 24,1276.8" fill="#25598c"/>
+<text x="74" y="1279" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">B</text>
+<circle cx="123" cy="1279" r="21" fill="#fffefa" stroke="#066756" stroke-width="1.6"/><polygon points="115.44,1271.44 119.22,1265.14 123,1264.09 126.78,1265.14 131.61,1270.39 136.02,1273.96 137.49,1279 136.02,1284.04 129.93,1285.93 125.31,1293.49 123,1294.12 120.69,1293.49 114.39,1287.61 109.98,1284.04 108.51,1279 109.98,1273.96" fill="#066756"/><polygon points="116.7,1285.3 121.74,1272.7 124.26,1272.7 129.3,1285.3 125.52,1285.3 123,1279 120.48,1285.3" fill="#fffefa"/><circle cx="123" cy="1261.465" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/><circle cx="129.71" cy="1262.8" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/>
+<rect x="12" y="1322" width="174" height="62" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,1346.4 29.5,1342 40.5,1342 46,1346.4 46,1351.9 38.3,1356.3 38.3,1364 31.7,1364 31.7,1353 39.4,1349.7 39.4,1347.5 30.6,1347.5 30.6,1350.8 24,1350.8" fill="#25598c"/>
+<text x="88" y="1353" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Soft</text>
+<circle cx="151" cy="1353" r="21" fill="#fffefa" stroke="#345e9b" stroke-width="1.6"/><polygon points="145.12,1345.02 149.11,1338.51 151,1337.88 152.89,1338.51 156.88,1345.02 164.23,1346.7 165.28,1348.38 165.28,1350.27 160.45,1356.15 161.08,1363.5 159.82,1365.18 157.93,1365.81 151,1363.71 145.12,1366.23 142.18,1364.97 140.29,1362.66 140.08,1356.57 138.19,1351.95 138.19,1348.8 140.08,1346.28" fill="#345e9b"/><polygon points="144.7,1346.7 148.48,1346.7 151,1353 153.52,1346.7 157.3,1346.7 152.26,1359.3 149.74,1359.3" fill="#fffefa"/><circle cx="138.603" cy="1340.603" r="1.35" fill="#345e9b" stroke="#345e9b" stroke-width="1.6"/>
+<rect x="12" y="1396" width="218" height="62" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,1420.4 29.5,1416 40.5,1416 46,1420.4 46,1425.9 38.3,1430.3 38.3,1438 31.7,1438 31.7,1427 39.4,1423.7 39.4,1421.5 30.6,1421.5 30.6,1424.8 24,1424.8" fill="#25598c"/>
+<text x="110" y="1427" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Rejected</text>
+<circle cx="195" cy="1427" r="21" fill="#fffefa" stroke="#066756" stroke-width="1.6"/><polygon points="186.81,1418.81 191.22,1414.61 195,1413.56 198.78,1414.61 203.19,1418.81 207.39,1423.22 208.44,1427 207.39,1430.78 201.93,1433.93 197.31,1441.49 195,1442.12 192.69,1441.49 188.07,1433.93 180.51,1429.31 179.88,1427 180.51,1424.69" fill="#066756"/><polygon points="188.7,1433.3 193.74,1420.7 196.26,1420.7 201.3,1433.3 197.52,1433.3 195,1427 192.48,1433.3" fill="#fffefa"/><circle cx="177.465" cy="1427" r="1.35" fill="#066756" stroke="#066756" stroke-width="1.6"/>
+<rect x="12" y="1470" width="151" height="48" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,1494 28.4,1489.6 32.8,1495.1 41.6,1483 46,1487.4 32.8,1505" fill="#a04423"/>
+<text x="104.5" y="1494" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Compare</text>
+<rect x="12" y="1530" width="316" height="64" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,1551 30.6,1555.4 35,1551 39.4,1555.4 46,1551 46,1567.5 40.5,1573 29.5,1573 24,1567.5" fill="#a04423"/>
+<text x="88" y="1562" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Same</text>
+<rect x="128" y="1538" width="188" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="222,1551 244,1551 244,1557.6 226.4,1557.6 226.4,1566.4 244,1566.4 244,1573 222,1573" fill="#006b59"/>
+<text x="175.5" y="1562" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">First</text>
+<text x="279.5" y="1562" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">3/8</text>
+<rect x="12" y="1606" width="288" height="64" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,1627 30.6,1631.4 35,1627 39.4,1631.4 46,1627 46,1643.5 40.5,1649 29.5,1649 24,1643.5" fill="#a04423"/>
+<text x="88" y="1638" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Both</text>
+<rect x="128" y="1614" width="160" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="183,1627 205,1627 205,1633.6 187.4,1633.6 187.4,1642.4 205,1642.4 205,1649 183,1649" fill="#006b59"/>
+<text x="156" y="1638" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">A</text>
+<text x="246" y="1638" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">3/16</text>
+<rect x="12" y="1682" width="546" height="96" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,1719 29.5,1719 32.8,1727.8 37.2,1727.8 40.5,1719 46,1719 37.2,1741 32.8,1741" fill="#a04423"/>
+<text x="88" y="1730" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Safe</text>
+<rect x="128" y="1690" width="418" height="80" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="430,1726.7 442.1,1726.7 442.1,1719 452,1730 442.1,1741 442.1,1733.3 430,1733.3" fill="#006b59"/>
+<rect x="140" y="1698" width="279" height="64" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="234,1741 242.8,1719 247.2,1719 256,1741 249.4,1741 245,1730 240.6,1741" fill="#006b59"/>
+<text x="187.5" y="1730" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Badge</text>
+<rect x="267" y="1706" width="140" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="279,1719 301,1719 301,1741 294.4,1741 294.4,1725.6 279,1725.6" fill="#006b59"/>
+<text x="354" y="1730" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Banned</text>
+<text x="498.5" y="1730" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Badge</text>
+</svg>

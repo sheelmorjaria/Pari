@@ -1,0 +1,4 @@
+type Package -> Parcel
+type Hub -> Depot
+object Harbour -> Park
+relation waitsAt -> at

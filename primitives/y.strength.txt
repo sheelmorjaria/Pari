@@ -1,0 +1,2 @@
+distance = gap(y)
+strength = clip(0.96 - 0.07 * distance,0,1)

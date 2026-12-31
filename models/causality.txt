@@ -1,0 +1,19 @@
+# pack causality@0.6
+type Event capsule
+
+object Switch Event
+object Light Event
+object Bell Event
+
+relation causes Event Event double
+relation before Event Event solid
+
+tell Switch causes Light
+tell Light before Bell
+deny Switch causes Bell
+
+rule precedence: ?a causes ?b -> ?a before ?b
+action retractCause: ?a causes ?b -> remove ?a causes ?b
+
+ask Switch before Light
+ask Light causes Bell

@@ -1,0 +1,65 @@
+{
+  "source": "lab TwoPlans\nagent Ada\nagent Bo\nprior Ada Rate 1 1\nprior Bo Rate 1 1\nsample Log Ada Rate 8 2\nsend Ada Bo Log\ntrust Bo Ada\ncoin Working $Rate\ncoin Staff 1/2\nfor Ada cause Access Working & Staff\nfor Bo cause Access Working | Staff\nask Entry Access\nfor Ada decide Visit Entry ge 1/2\nfor Bo decide Visit Entry ge 4/5\n\nvalidate Plans\nfor Ada expect Joint Entry eq 3/8\nfor Bo expect Either Entry eq 7/8\npossible NoStaff Working & !Staff\njustify Trace Entry",
+  "status": "pass",
+  "summary": "All current checks pass. No revision is proposed.",
+  "warnings": [],
+  "diagnostics": [],
+  "conflicts": [],
+  "vacuous": [],
+  "redundant": [],
+  "examined": 2,
+  "limit": 32,
+  "skipped": 0,
+  "truncated": false,
+  "tied": [],
+  "distinguish": "",
+  "probe": null,
+  "candidates": [
+    {
+      "line": 11,
+      "before": "for Ada cause Access Working & Staff",
+      "after": "for Ada cause Access Working | Staff",
+      "note": "Change AND to OR. Earlier checks regress.",
+      "id": "R1",
+      "status": "fail",
+      "score": -1,
+      "safe": false,
+      "gained": [],
+      "lost": [
+        "Ada / Joint"
+      ],
+      "remaining": [
+        "Ada / Joint · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Ada / Entry 3/8 → 7/8",
+        "Ada / Visit no → yes"
+      ],
+      "witness": "Ada / Staff=yes, Working=no. Current gives Access=no. Trial gives Access=yes."
+    },
+    {
+      "line": 12,
+      "before": "for Bo cause Access Working | Staff",
+      "after": "for Bo cause Access Working & Staff",
+      "note": "Change OR to AND. Earlier checks regress.",
+      "id": "R2",
+      "status": "fail",
+      "score": -1,
+      "safe": false,
+      "gained": [],
+      "lost": [
+        "Bo / Either"
+      ],
+      "remaining": [
+        "Bo / Either · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Bo / Entry 7/8 → 3/8",
+        "Bo / Visit yes → no"
+      ],
+      "witness": "Bo / Staff=yes, Working=no. Current gives Access=yes. Trial gives Access=no."
+    }
+  ]
+}

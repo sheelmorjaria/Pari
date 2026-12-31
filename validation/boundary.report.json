@@ -1,0 +1,133 @@
+{
+  "format": "Pari validation 0.9",
+  "name": "Boundary",
+  "title": "EdgeRules",
+  "mode": "lab",
+  "domain": "all",
+  "ok": false,
+  "status": "fail",
+  "text": "lab Boundary\nagent Noor\nuniform Height 0 10 m\nthreshold Inclusive Height ge 6\nthreshold Strict Height gt 6\nask First Inclusive\nask Second Strict\n\nvalidate EdgeRules\nexpect Area First eq 2/5\nexpect OtherArea Second eq 2/5\nequivalent BoundaryCheck Inclusive == Strict\npossible AtSix Inclusive & !Strict\njustify Proof First",
+  "runs": [
+    {
+      "agent": "Noor",
+      "status": "fail",
+      "verified": true,
+      "admissible": 5,
+      "retained": 5,
+      "mean": {
+        "Height": "5"
+      },
+      "evidenceMass": "1",
+      "checks": [
+        {
+          "id": "Area",
+          "op": "expect",
+          "statement": "expect Area First eq 2/5",
+          "status": "pass",
+          "message": "First = 2/5.",
+          "witness": null,
+          "tests": 0
+        },
+        {
+          "id": "OtherArea",
+          "op": "expect",
+          "statement": "expect OtherArea Second eq 2/5",
+          "status": "pass",
+          "message": "Second = 2/5.",
+          "witness": null,
+          "tests": 0
+        },
+        {
+          "id": "BoundaryCheck",
+          "op": "equivalent",
+          "statement": "equivalent BoundaryCheck Inclusive == Strict",
+          "status": "fail",
+          "message": "1 counterexample(s). First C3.",
+          "witness": {
+            "id": "C3",
+            "values": {
+              "Inclusive": true,
+              "Strict": false
+            },
+            "ranges": {
+              "Height": "{6}"
+            },
+            "mass": "0",
+            "actual": true,
+            "comparison": false
+          },
+          "tests": 5
+        },
+        {
+          "id": "AtSix",
+          "op": "possible",
+          "statement": "possible AtSix Inclusive & !Strict",
+          "status": "pass",
+          "message": "1 satisfying cases. First witness C3.",
+          "witness": {
+            "id": "C3",
+            "values": {
+              "Inclusive": true,
+              "Strict": false
+            },
+            "ranges": {
+              "Height": "{6}"
+            },
+            "mass": "0",
+            "actual": true,
+            "comparison": null
+          },
+          "tests": 5
+        },
+        {
+          "id": "Proof",
+          "op": "justify",
+          "statement": "justify Proof First",
+          "status": "pass",
+          "message": "First uses 3 of 5 cases. Matched mass 2/5 divided by eligible mass 1 gives 2/5.",
+          "witness": null,
+          "tests": 5
+        }
+      ],
+      "queries": [
+        {
+          "id": "First",
+          "formula": "Inclusive",
+          "condition": null,
+          "p": "2/5",
+          "count": 5,
+          "yes": 3,
+          "numerator": "2/5",
+          "denominator": "1",
+          "examples": [
+            "C3",
+            "C4",
+            "C5"
+          ],
+          "verified": true
+        },
+        {
+          "id": "Second",
+          "formula": "Strict",
+          "condition": null,
+          "p": "2/5",
+          "count": 5,
+          "yes": 2,
+          "numerator": "2/5",
+          "denominator": "1",
+          "examples": [
+            "C4",
+            "C5"
+          ],
+          "verified": true
+        }
+      ],
+      "decisions": [],
+      "warnings": []
+    }
+  ],
+  "exchange": {
+    "ledger": [],
+    "deliveries": []
+  }
+}

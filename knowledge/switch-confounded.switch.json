@@ -1,0 +1,1 @@
+{"rows":[{"id":"O1","background":"A","mode":"see","x":0,"y":0},{"id":"O2","background":"B","mode":"see","x":1,"y":1},{"id":"D1","background":"A","mode":"do","x":1,"y":0},{"id":"D2","background":"B","mode":"do","x":0,"y":1}],"assumptions":[],"goal":"positive"}

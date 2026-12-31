@@ -1,0 +1,1355 @@
+{
+  "format": "Pari 0.12 ontology",
+  "source": "concept XPeOrOvNoSNorth = North & (Permit | Override) & !Storm\nconcept XPeOrOvNoSSouth = South & (Permit | Override) & !Storm\nconcept XPeOrOvNoSWest = West & (Permit | Override) & !Storm\nconcept XPeOrOvNoSEast = East & (Permit | Override) & !Storm\nconcept XPeOrOvNoSCentre = Centre & (Permit | Override) & !Storm\n\nlab Signals\nagent Ari\ncoin Permit 1/2\ncoin Override 1/4\ncoin Storm 1/3\ncoin North 1/2\ncoin South 1/2\ncoin West 1/2\ncoin East 1/2\ncoin Centre 1/2\ncause N XPeOrOvNoSNorth\ncause S XPeOrOvNoSSouth\ncause W XPeOrOvNoSWest\ncause E XPeOrOvNoSEast\ncause C XPeOrOvNoSCentre\nask First N\nask Double N & S\nask Either N | W\n\nvalidate Signals\ninvariant Protected N -> !Storm\npossible SouthAlone S & !N\nexpect Two Double eq 5/48\njustify Trace First",
+  "limit": 16,
+  "prune": false,
+  "csv": null,
+  "expanded": "lab Signals\nagent Ari\ncoin Permit 1/2\ncoin Override 1/4\ncoin Storm 1/3\ncoin North 1/2\ncoin South 1/2\ncoin West 1/2\ncoin East 1/2\ncoin Centre 1/2\ncause N North & (Permit | Override) & !Storm\ncause S South & (Permit | Override) & !Storm\ncause W West & (Permit | Override) & !Storm\ncause E East & (Permit | Override) & !Storm\ncause C Centre & (Permit | Override) & !Storm\nask First N\nask Double N & S\nask Either N | W\n\nvalidate Signals\ninvariant Protected N -> !Storm\npossible SouthAlone S & !N\nexpect Two Double eq 5/48\njustify Trace First",
+  "text": "concept XPeOrOvNoSNorth = North & (Permit | Override) & !Storm\nconcept XPeOrOvNoSSouth = South & (Permit | Override) & !Storm\nconcept XPeOrOvNoSWest = West & (Permit | Override) & !Storm\nconcept XPeOrOvNoSEast = East & (Permit | Override) & !Storm\nconcept XPeOrOvNoSCentre = Centre & (Permit | Override) & !Storm\n\nlab Signals\nagent Ari\ncoin Permit 1/2\ncoin Override 1/4\ncoin Storm 1/3\ncoin North 1/2\ncoin South 1/2\ncoin West 1/2\ncoin East 1/2\ncoin Centre 1/2\ncause N XPeOrOvNoSNorth\ncause S XPeOrOvNoSSouth\ncause W XPeOrOvNoSWest\ncause E XPeOrOvNoSEast\ncause C XPeOrOvNoSCentre\nask First N\nask Double N & S\nask Either N | W\n\nvalidate Signals\ninvariant Protected N -> !Storm\npossible SouthAlone S & !N\nexpect Two Double eq 5/48\njustify Trace First",
+  "history": [
+    {
+      "index": 0,
+      "action": "source",
+      "changed": [
+        "XPeOrOvNoSNorth",
+        "XPeOrOvNoSSouth",
+        "XPeOrOvNoSWest",
+        "XPeOrOvNoSEast",
+        "XPeOrOvNoSCentre"
+      ],
+      "terms": 5,
+      "depth": 1,
+      "classes": 5,
+      "edges": 0,
+      "nodes": 128,
+      "saved": -15,
+      "bytes": 746,
+      "marks": 218,
+      "worlds": 256,
+      "comparisons": 1280,
+      "status": "pass",
+      "errors": null,
+      "baseline": null
+    }
+  ],
+  "review": {
+    "measures": [
+      "nodes",
+      "bytes",
+      "marks"
+    ],
+    "frontier": [
+      0
+    ],
+    "minimum": {
+      "nodes": 128,
+      "bytes": 746,
+      "marks": 218
+    },
+    "earliestBest": null
+  },
+  "growth": {
+    "rounds": 0,
+    "limit": 16,
+    "prune": false,
+    "blocked": false,
+    "more": false,
+    "retired": 0
+  },
+  "archive": [],
+  "nodes": [
+    {
+      "name": "XPeOrOvNoSNorth",
+      "body": [
+        "and",
+        [
+          "and",
+          "North",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ],
+      "deps": [],
+      "level": 1,
+      "raw": [
+        "and",
+        [
+          "and",
+          "North",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ],
+      "fields": [
+        "North",
+        "Permit",
+        "Override",
+        "Storm"
+      ],
+      "references": 1,
+      "marginal": -3,
+      "steps": [
+        "North & (Permit | Override) & !Storm"
+      ]
+    },
+    {
+      "name": "XPeOrOvNoSSouth",
+      "body": [
+        "and",
+        [
+          "and",
+          "South",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ],
+      "deps": [],
+      "level": 1,
+      "raw": [
+        "and",
+        [
+          "and",
+          "South",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ],
+      "fields": [
+        "South",
+        "Permit",
+        "Override",
+        "Storm"
+      ],
+      "references": 1,
+      "marginal": -3,
+      "steps": [
+        "South & (Permit | Override) & !Storm"
+      ]
+    },
+    {
+      "name": "XPeOrOvNoSWest",
+      "body": [
+        "and",
+        [
+          "and",
+          "West",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ],
+      "deps": [],
+      "level": 1,
+      "raw": [
+        "and",
+        [
+          "and",
+          "West",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ],
+      "fields": [
+        "West",
+        "Permit",
+        "Override",
+        "Storm"
+      ],
+      "references": 1,
+      "marginal": -3,
+      "steps": [
+        "West & (Permit | Override) & !Storm"
+      ]
+    },
+    {
+      "name": "XPeOrOvNoSEast",
+      "body": [
+        "and",
+        [
+          "and",
+          "East",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ],
+      "deps": [],
+      "level": 1,
+      "raw": [
+        "and",
+        [
+          "and",
+          "East",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ],
+      "fields": [
+        "East",
+        "Permit",
+        "Override",
+        "Storm"
+      ],
+      "references": 1,
+      "marginal": -3,
+      "steps": [
+        "East & (Permit | Override) & !Storm"
+      ]
+    },
+    {
+      "name": "XPeOrOvNoSCentre",
+      "body": [
+        "and",
+        [
+          "and",
+          "Centre",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ],
+      "deps": [],
+      "level": 1,
+      "raw": [
+        "and",
+        [
+          "and",
+          "Centre",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ],
+      "fields": [
+        "Centre",
+        "Permit",
+        "Override",
+        "Storm"
+      ],
+      "references": 1,
+      "marginal": -3,
+      "steps": [
+        "Centre & (Permit | Override) & !Storm"
+      ]
+    }
+  ],
+  "meaning": {
+    "inputs": [
+      "Centre",
+      "East",
+      "North",
+      "Override",
+      "Permit",
+      "South",
+      "Storm",
+      "West"
+    ],
+    "worlds": 256,
+    "classes": [
+      {
+        "name": "XPeOrOvNoSNorth",
+        "members": [
+          "XPeOrOvNoSNorth"
+        ],
+        "kind": "ordinary",
+        "trueCount": 48
+      },
+      {
+        "name": "XPeOrOvNoSSouth",
+        "members": [
+          "XPeOrOvNoSSouth"
+        ],
+        "kind": "ordinary",
+        "trueCount": 48
+      },
+      {
+        "name": "XPeOrOvNoSWest",
+        "members": [
+          "XPeOrOvNoSWest"
+        ],
+        "kind": "ordinary",
+        "trueCount": 48
+      },
+      {
+        "name": "XPeOrOvNoSEast",
+        "members": [
+          "XPeOrOvNoSEast"
+        ],
+        "kind": "ordinary",
+        "trueCount": 48
+      },
+      {
+        "name": "XPeOrOvNoSCentre",
+        "members": [
+          "XPeOrOvNoSCentre"
+        ],
+        "kind": "ordinary",
+        "trueCount": 48
+      }
+    ],
+    "edges": [],
+    "pairs": [
+      {
+        "a": "XPeOrOvNoSNorth",
+        "b": "XPeOrOvNoSSouth",
+        "relation": "overlap",
+        "witnessAB": {
+          "Centre": false,
+          "East": false,
+          "North": true,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "witnessBA": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": true,
+          "Storm": false,
+          "West": false
+        },
+        "both": {
+          "Centre": false,
+          "East": false,
+          "North": true,
+          "Override": true,
+          "Permit": false,
+          "South": true,
+          "Storm": false,
+          "West": false
+        },
+        "neither": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": false,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "counts": {
+          "onlyA": 24,
+          "onlyB": 24,
+          "both": 24,
+          "neither": 184
+        }
+      },
+      {
+        "a": "XPeOrOvNoSNorth",
+        "b": "XPeOrOvNoSWest",
+        "relation": "overlap",
+        "witnessAB": {
+          "Centre": false,
+          "East": false,
+          "North": true,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "witnessBA": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": true
+        },
+        "both": {
+          "Centre": false,
+          "East": false,
+          "North": true,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": true
+        },
+        "neither": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": false,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "counts": {
+          "onlyA": 24,
+          "onlyB": 24,
+          "both": 24,
+          "neither": 184
+        }
+      },
+      {
+        "a": "XPeOrOvNoSNorth",
+        "b": "XPeOrOvNoSEast",
+        "relation": "overlap",
+        "witnessAB": {
+          "Centre": false,
+          "East": false,
+          "North": true,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "witnessBA": {
+          "Centre": false,
+          "East": true,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "both": {
+          "Centre": false,
+          "East": true,
+          "North": true,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "neither": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": false,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "counts": {
+          "onlyA": 24,
+          "onlyB": 24,
+          "both": 24,
+          "neither": 184
+        }
+      },
+      {
+        "a": "XPeOrOvNoSNorth",
+        "b": "XPeOrOvNoSCentre",
+        "relation": "overlap",
+        "witnessAB": {
+          "Centre": false,
+          "East": false,
+          "North": true,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "witnessBA": {
+          "Centre": true,
+          "East": false,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "both": {
+          "Centre": true,
+          "East": false,
+          "North": true,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "neither": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": false,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "counts": {
+          "onlyA": 24,
+          "onlyB": 24,
+          "both": 24,
+          "neither": 184
+        }
+      },
+      {
+        "a": "XPeOrOvNoSSouth",
+        "b": "XPeOrOvNoSWest",
+        "relation": "overlap",
+        "witnessAB": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": true,
+          "Storm": false,
+          "West": false
+        },
+        "witnessBA": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": true
+        },
+        "both": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": true,
+          "Storm": false,
+          "West": true
+        },
+        "neither": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": false,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "counts": {
+          "onlyA": 24,
+          "onlyB": 24,
+          "both": 24,
+          "neither": 184
+        }
+      },
+      {
+        "a": "XPeOrOvNoSSouth",
+        "b": "XPeOrOvNoSEast",
+        "relation": "overlap",
+        "witnessAB": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": true,
+          "Storm": false,
+          "West": false
+        },
+        "witnessBA": {
+          "Centre": false,
+          "East": true,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "both": {
+          "Centre": false,
+          "East": true,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": true,
+          "Storm": false,
+          "West": false
+        },
+        "neither": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": false,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "counts": {
+          "onlyA": 24,
+          "onlyB": 24,
+          "both": 24,
+          "neither": 184
+        }
+      },
+      {
+        "a": "XPeOrOvNoSSouth",
+        "b": "XPeOrOvNoSCentre",
+        "relation": "overlap",
+        "witnessAB": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": true,
+          "Storm": false,
+          "West": false
+        },
+        "witnessBA": {
+          "Centre": true,
+          "East": false,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "both": {
+          "Centre": true,
+          "East": false,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": true,
+          "Storm": false,
+          "West": false
+        },
+        "neither": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": false,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "counts": {
+          "onlyA": 24,
+          "onlyB": 24,
+          "both": 24,
+          "neither": 184
+        }
+      },
+      {
+        "a": "XPeOrOvNoSWest",
+        "b": "XPeOrOvNoSEast",
+        "relation": "overlap",
+        "witnessAB": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": true
+        },
+        "witnessBA": {
+          "Centre": false,
+          "East": true,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "both": {
+          "Centre": false,
+          "East": true,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": true
+        },
+        "neither": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": false,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "counts": {
+          "onlyA": 24,
+          "onlyB": 24,
+          "both": 24,
+          "neither": 184
+        }
+      },
+      {
+        "a": "XPeOrOvNoSWest",
+        "b": "XPeOrOvNoSCentre",
+        "relation": "overlap",
+        "witnessAB": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": true
+        },
+        "witnessBA": {
+          "Centre": true,
+          "East": false,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "both": {
+          "Centre": true,
+          "East": false,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": true
+        },
+        "neither": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": false,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "counts": {
+          "onlyA": 24,
+          "onlyB": 24,
+          "both": 24,
+          "neither": 184
+        }
+      },
+      {
+        "a": "XPeOrOvNoSEast",
+        "b": "XPeOrOvNoSCentre",
+        "relation": "overlap",
+        "witnessAB": {
+          "Centre": false,
+          "East": true,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "witnessBA": {
+          "Centre": true,
+          "East": false,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "both": {
+          "Centre": true,
+          "East": true,
+          "North": false,
+          "Override": true,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "neither": {
+          "Centre": false,
+          "East": false,
+          "North": false,
+          "Override": false,
+          "Permit": false,
+          "South": false,
+          "Storm": false,
+          "West": false
+        },
+        "counts": {
+          "onlyA": 24,
+          "onlyB": 24,
+          "both": 24,
+          "neither": 184
+        }
+      }
+    ]
+  },
+  "quotient": {
+    "tree": [
+      [
+        "lab",
+        "Signals"
+      ],
+      [
+        "agent",
+        "Ari"
+      ],
+      [
+        "coin",
+        "Permit",
+        "1/2"
+      ],
+      [
+        "coin",
+        "Override",
+        "1/4"
+      ],
+      [
+        "coin",
+        "Storm",
+        "1/3"
+      ],
+      [
+        "coin",
+        "North",
+        "1/2"
+      ],
+      [
+        "coin",
+        "South",
+        "1/2"
+      ],
+      [
+        "coin",
+        "West",
+        "1/2"
+      ],
+      [
+        "coin",
+        "East",
+        "1/2"
+      ],
+      [
+        "coin",
+        "Centre",
+        "1/2"
+      ],
+      [
+        "cause",
+        "N",
+        "XPeOrOvNoSNorth"
+      ],
+      [
+        "cause",
+        "S",
+        "XPeOrOvNoSSouth"
+      ],
+      [
+        "cause",
+        "W",
+        "XPeOrOvNoSWest"
+      ],
+      [
+        "cause",
+        "E",
+        "XPeOrOvNoSEast"
+      ],
+      [
+        "cause",
+        "C",
+        "XPeOrOvNoSCentre"
+      ],
+      [
+        "ask",
+        "First",
+        "N"
+      ],
+      [
+        "ask",
+        "Double",
+        [
+          "and",
+          "N",
+          "S"
+        ]
+      ],
+      [
+        "ask",
+        "Either",
+        [
+          "or",
+          "N",
+          "W"
+        ]
+      ],
+      [
+        "validate",
+        "Signals"
+      ],
+      [
+        "invariant",
+        "Protected",
+        [
+          "implies",
+          "N",
+          [
+            "not",
+            "Storm"
+          ]
+        ]
+      ],
+      [
+        "possible",
+        "SouthAlone",
+        [
+          "and",
+          "S",
+          [
+            "not",
+            "N"
+          ]
+        ]
+      ],
+      [
+        "expect",
+        "Two",
+        [
+          "eq",
+          "Double",
+          "5/48"
+        ]
+      ],
+      [
+        "justify",
+        "Trace",
+        "First"
+      ]
+    ],
+    "defs": [
+      {
+        "name": "XPeOrOvNoSNorth",
+        "body": [
+          "and",
+          [
+            "and",
+            "North",
+            [
+              "or",
+              "Permit",
+              "Override"
+            ]
+          ],
+          [
+            "not",
+            "Storm"
+          ]
+        ]
+      },
+      {
+        "name": "XPeOrOvNoSSouth",
+        "body": [
+          "and",
+          [
+            "and",
+            "South",
+            [
+              "or",
+              "Permit",
+              "Override"
+            ]
+          ],
+          [
+            "not",
+            "Storm"
+          ]
+        ]
+      },
+      {
+        "name": "XPeOrOvNoSWest",
+        "body": [
+          "and",
+          [
+            "and",
+            "West",
+            [
+              "or",
+              "Permit",
+              "Override"
+            ]
+          ],
+          [
+            "not",
+            "Storm"
+          ]
+        ]
+      },
+      {
+        "name": "XPeOrOvNoSEast",
+        "body": [
+          "and",
+          [
+            "and",
+            "East",
+            [
+              "or",
+              "Permit",
+              "Override"
+            ]
+          ],
+          [
+            "not",
+            "Storm"
+          ]
+        ]
+      },
+      {
+        "name": "XPeOrOvNoSCentre",
+        "body": [
+          "and",
+          [
+            "and",
+            "Centre",
+            [
+              "or",
+              "Permit",
+              "Override"
+            ]
+          ],
+          [
+            "not",
+            "Storm"
+          ]
+        ]
+      }
+    ],
+    "removed": [],
+    "patches": []
+  },
+  "proof": {
+    "grammar": true,
+    "geometry": true,
+    "symbols": true,
+    "expansion": true,
+    "report": true,
+    "ledger": true,
+    "comparisons": 1280
+  },
+  "checks": {
+    "format": "Pari validation 0.9",
+    "name": "Signals",
+    "title": "Signals",
+    "mode": "lab",
+    "domain": "all",
+    "ok": true,
+    "status": "pass",
+    "text": "lab Signals\nagent Ari\ncoin Permit 1/2\ncoin Override 1/4\ncoin Storm 1/3\ncoin North 1/2\ncoin South 1/2\ncoin West 1/2\ncoin East 1/2\ncoin Centre 1/2\ncause N North & (Permit | Override) & !Storm\ncause S South & (Permit | Override) & !Storm\ncause W West & (Permit | Override) & !Storm\ncause E East & (Permit | Override) & !Storm\ncause C Centre & (Permit | Override) & !Storm\nask First N\nask Double N & S\nask Either N | W\n\nvalidate Signals\ninvariant Protected N -> !Storm\npossible SouthAlone S & !N\nexpect Two Double eq 5/48\njustify Trace First",
+    "runs": [
+      {
+        "agent": "Ari",
+        "status": "pass",
+        "verified": true,
+        "admissible": 256,
+        "retained": 256,
+        "mean": {},
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "Protected",
+            "op": "invariant",
+            "statement": "invariant Protected N -> !Storm",
+            "status": "pass",
+            "message": "All 256 cases agree.",
+            "witness": null,
+            "tests": 256
+          },
+          {
+            "id": "SouthAlone",
+            "op": "possible",
+            "statement": "possible SouthAlone S & !N",
+            "status": "pass",
+            "message": "24 satisfying cases. First witness C73.",
+            "witness": {
+              "id": "C73",
+              "values": {
+                "Permit": false,
+                "Override": true,
+                "Storm": false,
+                "North": false,
+                "South": true,
+                "West": false,
+                "East": false,
+                "Centre": false,
+                "N": false,
+                "S": true,
+                "W": false,
+                "E": false,
+                "C": false
+              },
+              "ranges": {},
+              "mass": "1/384",
+              "actual": true,
+              "comparison": null
+            },
+            "tests": 256
+          },
+          {
+            "id": "Two",
+            "op": "expect",
+            "statement": "expect Two Double eq 5/48",
+            "status": "pass",
+            "message": "Double = 5/48.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Trace",
+            "op": "justify",
+            "statement": "justify Trace First",
+            "status": "pass",
+            "message": "First uses 48 of 256 cases. Matched mass 5/24 divided by eligible mass 1 gives 5/24.",
+            "witness": null,
+            "tests": 256
+          }
+        ],
+        "queries": [
+          {
+            "id": "First",
+            "formula": "N",
+            "condition": null,
+            "p": "5/24",
+            "count": 256,
+            "yes": 48,
+            "numerator": "5/24",
+            "denominator": "1",
+            "examples": [
+              "C81",
+              "C82",
+              "C83"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Double",
+            "formula": "N & S",
+            "condition": null,
+            "p": "5/48",
+            "count": 256,
+            "yes": 24,
+            "numerator": "5/48",
+            "denominator": "1",
+            "examples": [
+              "C89",
+              "C90",
+              "C91"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Either",
+            "formula": "N | W",
+            "condition": null,
+            "p": "5/16",
+            "count": 256,
+            "yes": 72,
+            "numerator": "5/16",
+            "denominator": "1",
+            "examples": [
+              "C69",
+              "C70",
+              "C71"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      }
+    ],
+    "exchange": {
+      "ledger": [],
+      "deliveries": []
+    }
+  },
+  "forecastVocabulary": [
+    {
+      "name": "XPeOrOvNoSNorth",
+      "body": [
+        "and",
+        [
+          "and",
+          "North",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ]
+    },
+    {
+      "name": "XPeOrOvNoSSouth",
+      "body": [
+        "and",
+        [
+          "and",
+          "South",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ]
+    },
+    {
+      "name": "XPeOrOvNoSWest",
+      "body": [
+        "and",
+        [
+          "and",
+          "West",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ]
+    },
+    {
+      "name": "XPeOrOvNoSEast",
+      "body": [
+        "and",
+        [
+          "and",
+          "East",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ]
+    },
+    {
+      "name": "XPeOrOvNoSCentre",
+      "body": [
+        "and",
+        [
+          "and",
+          "Centre",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ]
+    }
+  ],
+  "evidence": null,
+  "versions": []
+}

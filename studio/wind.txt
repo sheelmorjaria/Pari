@@ -1,0 +1,12 @@
+lab Wind
+agent Ada
+agent Bo
+uniform Wind 0 10 mps
+threshold Halt Wind gt 6
+for Bo do Wind 6
+ask Stop Halt
+
+validate Trigger
+for Ada expect Area Stop eq 2/5
+for Bo expect Limit Stop eq 1
+justify Trace Stop

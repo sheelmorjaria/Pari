@@ -1,0 +1,25 @@
+# pack abstraction@0.6
+type Item box
+type Category triangle
+
+object Kite Item
+object Toy Category
+object Object Category
+object Supervisor Category
+object Worker Category
+object Keepsake Category
+object Fan Item
+
+relation instanceOf Item Category solid
+relation narrower Category Category double
+
+tell Kite instanceOf Toy
+tell Toy narrower Object
+tell Supervisor narrower Worker
+tell Fan instanceOf Keepsake
+deny Kite instanceOf Object
+
+rule generalise: ?i instanceOf ?k & ?k narrower ?g -> ?i instanceOf ?g
+action withdrawDenial: ?i instanceOf ?k & ! ?i instanceOf ?k -> remove ! ?i instanceOf ?k
+
+ask Kite instanceOf Object

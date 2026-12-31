@@ -1,0 +1,11 @@
+# pack intention@0.6
+type Person circle
+type Event capsule
+type Task box extends Event
+type Band triangle
+relation intends Person Task dashed
+relation finished Person Task solid
+relation plans Person Task double
+relation assessedAs Event Band dashed
+rule plan: ?a intends ?t -> ?a plans ?t
+action complete: ?a intends ?t -> remove ?a intends ?t & add ?a finished ?t

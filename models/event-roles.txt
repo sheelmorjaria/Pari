@@ -1,0 +1,30 @@
+# pack event-roles@0.6
+type Person circle
+type Item box
+type Category triangle
+type Transfer hexagon
+
+object Alex Person
+object Mara Person
+object Fan Item
+object Swap Transfer
+
+relation giver Transfer Person solid
+relation recipient Transfer Person solid
+relation item Transfer Item solid
+relation received Person Item double
+relation gaveTo Person Person double
+relation instanceOf Item Category solid
+relation receivedKind Person Category double
+
+tell Swap giver Alex
+tell Swap recipient Mara
+tell Swap item Fan
+
+rule receive: ?e recipient ?who & ?e item ?what -> ?who received ?what
+rule handover: ?e giver ?a & ?e recipient ?b & ?a != ?b -> ?a gaveTo ?b
+rule receivedCategory: ?p received ?i & ?i instanceOf ?k -> ?p receivedKind ?k
+action returnToGiver: ?t recipient ?b & ?t giver ?a & ?a != ?b -> remove ?t recipient ?b & add ?t recipient ?a
+
+ask Mara received Fan
+ask Alex gaveTo Mara

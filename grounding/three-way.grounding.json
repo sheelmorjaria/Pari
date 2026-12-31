@@ -1,0 +1,2362 @@
+{
+  "format": "Pari 0.13 grounding",
+  "csv": "batch,kind,control.Pump,control.Heat,control.Drain,control.Vent,left.L1,left.L2,left.L3,left.L4,right.R1,right.R2,right.R3,right.R4,outcome\n1,see,0,0,0,0,0,0,0,0,1,0,0,0,0\n1,see,1,1,1,1,1,1,1,1,0,1,1,1,1\n1,probe,0,0,0,1,0,1,0,0,1,0,1,0,0\n1,probe,0,0,1,0,0,0,1,0,1,1,0,0,1\n1,probe,0,1,0,0,0,0,0,1,0,0,0,0,1\n1,probe,0,1,1,1,0,1,1,1,0,1,1,0,0\n1,probe,1,0,0,0,1,0,0,0,1,0,0,1,1\n1,test,1,1,0,0,1,0,0,1,0,0,0,1,0\n1,test,1,0,1,0,1,0,1,0,1,1,0,1,0\n1,test,0,1,1,0,0,0,1,1,0,1,0,0,0\n1,test,1,1,1,0,1,0,1,1,0,1,0,1,1\n1,test,1,0,0,1,1,1,0,0,1,0,1,1,1\n1,test,0,1,0,1,0,1,0,1,0,0,1,0,1\n1,test,1,1,0,1,1,1,0,1,0,0,1,1,0\n1,test,0,0,1,1,0,1,1,0,1,1,1,0,1\n1,test,1,0,1,1,1,1,1,0,1,1,1,1,0",
+  "rounds": [
+    {
+      "batch": 1,
+      "fitIDs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "tests": [
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "novel": 9,
+      "missing": [],
+      "gate": {
+        "left": [
+          {
+            "side": "left",
+            "name": "L1",
+            "status": "grounded",
+            "control": "Pump",
+            "inverted": false,
+            "formula": "Pump",
+            "candidates": [
+              {
+                "control": "Pump",
+                "inverted": false,
+                "formula": "Pump"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Pump",
+                "off": "E6",
+                "on": "E2"
+              },
+              {
+                "control": "Pump",
+                "off": "E1",
+                "on": "E7"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Pump",
+                "inverted": true,
+                "formula": "!Pump",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": false,
+                "formula": "Heat",
+                "id": "E5",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": true,
+                "formula": "!Heat",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": false,
+                "formula": "Drain",
+                "id": "E4",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": true,
+                "formula": "!Drain",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": false,
+                "formula": "Vent",
+                "id": "E3",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": true,
+                "formula": "!Vent",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E6",
+            "refutedAt": null
+          },
+          {
+            "side": "left",
+            "name": "L2",
+            "status": "grounded",
+            "control": "Vent",
+            "inverted": false,
+            "formula": "Vent",
+            "candidates": [
+              {
+                "control": "Vent",
+                "inverted": false,
+                "formula": "Vent"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Vent",
+                "off": "E1",
+                "on": "E3"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Pump",
+                "inverted": false,
+                "formula": "Pump",
+                "id": "E3",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pump",
+                "inverted": true,
+                "formula": "!Pump",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": false,
+                "formula": "Heat",
+                "id": "E3",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Heat",
+                "inverted": true,
+                "formula": "!Heat",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": false,
+                "formula": "Drain",
+                "id": "E3",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Drain",
+                "inverted": true,
+                "formula": "!Drain",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": true,
+                "formula": "!Vent",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E3",
+            "refutedAt": null
+          },
+          {
+            "side": "left",
+            "name": "L3",
+            "status": "grounded",
+            "control": "Drain",
+            "inverted": false,
+            "formula": "Drain",
+            "candidates": [
+              {
+                "control": "Drain",
+                "inverted": false,
+                "formula": "Drain"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Drain",
+                "off": "E1",
+                "on": "E4"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Pump",
+                "inverted": false,
+                "formula": "Pump",
+                "id": "E4",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pump",
+                "inverted": true,
+                "formula": "!Pump",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": false,
+                "formula": "Heat",
+                "id": "E4",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Heat",
+                "inverted": true,
+                "formula": "!Heat",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": true,
+                "formula": "!Drain",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": false,
+                "formula": "Vent",
+                "id": "E3",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": true,
+                "formula": "!Vent",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E4",
+            "refutedAt": null
+          },
+          {
+            "side": "left",
+            "name": "L4",
+            "status": "grounded",
+            "control": "Heat",
+            "inverted": false,
+            "formula": "Heat",
+            "candidates": [
+              {
+                "control": "Heat",
+                "inverted": false,
+                "formula": "Heat"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Heat",
+                "off": "E1",
+                "on": "E5"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Pump",
+                "inverted": false,
+                "formula": "Pump",
+                "id": "E5",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pump",
+                "inverted": true,
+                "formula": "!Pump",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": true,
+                "formula": "!Heat",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": false,
+                "formula": "Drain",
+                "id": "E4",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": true,
+                "formula": "!Drain",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": false,
+                "formula": "Vent",
+                "id": "E3",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": true,
+                "formula": "!Vent",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E5",
+            "refutedAt": null
+          }
+        ],
+        "right": [
+          {
+            "side": "right",
+            "name": "R1",
+            "status": "grounded",
+            "control": "Heat",
+            "inverted": true,
+            "formula": "!Heat",
+            "candidates": [
+              {
+                "control": "Heat",
+                "inverted": true,
+                "formula": "!Heat"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Heat",
+                "off": "E1",
+                "on": "E5"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Pump",
+                "inverted": false,
+                "formula": "Pump",
+                "id": "E1",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pump",
+                "inverted": true,
+                "formula": "!Pump",
+                "id": "E5",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": false,
+                "formula": "Heat",
+                "id": "E1",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Drain",
+                "inverted": false,
+                "formula": "Drain",
+                "id": "E1",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Drain",
+                "inverted": true,
+                "formula": "!Drain",
+                "id": "E4",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Vent",
+                "inverted": false,
+                "formula": "Vent",
+                "id": "E1",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Vent",
+                "inverted": true,
+                "formula": "!Vent",
+                "id": "E3",
+                "expected": 0,
+                "observed": 1
+              }
+            ],
+            "origin": "E5",
+            "refutedAt": null
+          },
+          {
+            "side": "right",
+            "name": "R2",
+            "status": "grounded",
+            "control": "Drain",
+            "inverted": false,
+            "formula": "Drain",
+            "candidates": [
+              {
+                "control": "Drain",
+                "inverted": false,
+                "formula": "Drain"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Drain",
+                "off": "E1",
+                "on": "E4"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Pump",
+                "inverted": false,
+                "formula": "Pump",
+                "id": "E4",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pump",
+                "inverted": true,
+                "formula": "!Pump",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": false,
+                "formula": "Heat",
+                "id": "E4",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Heat",
+                "inverted": true,
+                "formula": "!Heat",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": true,
+                "formula": "!Drain",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": false,
+                "formula": "Vent",
+                "id": "E3",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": true,
+                "formula": "!Vent",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E4",
+            "refutedAt": null
+          },
+          {
+            "side": "right",
+            "name": "R3",
+            "status": "grounded",
+            "control": "Vent",
+            "inverted": false,
+            "formula": "Vent",
+            "candidates": [
+              {
+                "control": "Vent",
+                "inverted": false,
+                "formula": "Vent"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Vent",
+                "off": "E1",
+                "on": "E3"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Pump",
+                "inverted": false,
+                "formula": "Pump",
+                "id": "E3",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pump",
+                "inverted": true,
+                "formula": "!Pump",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": false,
+                "formula": "Heat",
+                "id": "E3",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Heat",
+                "inverted": true,
+                "formula": "!Heat",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": false,
+                "formula": "Drain",
+                "id": "E3",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Drain",
+                "inverted": true,
+                "formula": "!Drain",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": true,
+                "formula": "!Vent",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E3",
+            "refutedAt": null
+          },
+          {
+            "side": "right",
+            "name": "R4",
+            "status": "grounded",
+            "control": "Pump",
+            "inverted": false,
+            "formula": "Pump",
+            "candidates": [
+              {
+                "control": "Pump",
+                "inverted": false,
+                "formula": "Pump"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Pump",
+                "off": "E6",
+                "on": "E2"
+              },
+              {
+                "control": "Pump",
+                "off": "E1",
+                "on": "E7"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Pump",
+                "inverted": true,
+                "formula": "!Pump",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": false,
+                "formula": "Heat",
+                "id": "E5",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": true,
+                "formula": "!Heat",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": false,
+                "formula": "Drain",
+                "id": "E4",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": true,
+                "formula": "!Drain",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": false,
+                "formula": "Vent",
+                "id": "E3",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": true,
+                "formula": "!Vent",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E6",
+            "refutedAt": null
+          }
+        ],
+        "channels": [
+          {
+            "side": "left",
+            "name": "L1",
+            "status": "grounded",
+            "control": "Pump",
+            "inverted": false,
+            "formula": "Pump",
+            "candidates": [
+              {
+                "control": "Pump",
+                "inverted": false,
+                "formula": "Pump"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Pump",
+                "off": "E6",
+                "on": "E2"
+              },
+              {
+                "control": "Pump",
+                "off": "E1",
+                "on": "E7"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Pump",
+                "inverted": true,
+                "formula": "!Pump",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": false,
+                "formula": "Heat",
+                "id": "E5",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": true,
+                "formula": "!Heat",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": false,
+                "formula": "Drain",
+                "id": "E4",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": true,
+                "formula": "!Drain",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": false,
+                "formula": "Vent",
+                "id": "E3",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": true,
+                "formula": "!Vent",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E6",
+            "refutedAt": null
+          },
+          {
+            "side": "left",
+            "name": "L2",
+            "status": "grounded",
+            "control": "Vent",
+            "inverted": false,
+            "formula": "Vent",
+            "candidates": [
+              {
+                "control": "Vent",
+                "inverted": false,
+                "formula": "Vent"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Vent",
+                "off": "E1",
+                "on": "E3"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Pump",
+                "inverted": false,
+                "formula": "Pump",
+                "id": "E3",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pump",
+                "inverted": true,
+                "formula": "!Pump",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": false,
+                "formula": "Heat",
+                "id": "E3",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Heat",
+                "inverted": true,
+                "formula": "!Heat",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": false,
+                "formula": "Drain",
+                "id": "E3",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Drain",
+                "inverted": true,
+                "formula": "!Drain",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": true,
+                "formula": "!Vent",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E3",
+            "refutedAt": null
+          },
+          {
+            "side": "left",
+            "name": "L3",
+            "status": "grounded",
+            "control": "Drain",
+            "inverted": false,
+            "formula": "Drain",
+            "candidates": [
+              {
+                "control": "Drain",
+                "inverted": false,
+                "formula": "Drain"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Drain",
+                "off": "E1",
+                "on": "E4"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Pump",
+                "inverted": false,
+                "formula": "Pump",
+                "id": "E4",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pump",
+                "inverted": true,
+                "formula": "!Pump",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": false,
+                "formula": "Heat",
+                "id": "E4",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Heat",
+                "inverted": true,
+                "formula": "!Heat",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": true,
+                "formula": "!Drain",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": false,
+                "formula": "Vent",
+                "id": "E3",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": true,
+                "formula": "!Vent",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E4",
+            "refutedAt": null
+          },
+          {
+            "side": "left",
+            "name": "L4",
+            "status": "grounded",
+            "control": "Heat",
+            "inverted": false,
+            "formula": "Heat",
+            "candidates": [
+              {
+                "control": "Heat",
+                "inverted": false,
+                "formula": "Heat"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Heat",
+                "off": "E1",
+                "on": "E5"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Pump",
+                "inverted": false,
+                "formula": "Pump",
+                "id": "E5",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pump",
+                "inverted": true,
+                "formula": "!Pump",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": true,
+                "formula": "!Heat",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": false,
+                "formula": "Drain",
+                "id": "E4",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": true,
+                "formula": "!Drain",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": false,
+                "formula": "Vent",
+                "id": "E3",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": true,
+                "formula": "!Vent",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E5",
+            "refutedAt": null
+          },
+          {
+            "side": "right",
+            "name": "R1",
+            "status": "grounded",
+            "control": "Heat",
+            "inverted": true,
+            "formula": "!Heat",
+            "candidates": [
+              {
+                "control": "Heat",
+                "inverted": true,
+                "formula": "!Heat"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Heat",
+                "off": "E1",
+                "on": "E5"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Pump",
+                "inverted": false,
+                "formula": "Pump",
+                "id": "E1",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pump",
+                "inverted": true,
+                "formula": "!Pump",
+                "id": "E5",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": false,
+                "formula": "Heat",
+                "id": "E1",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Drain",
+                "inverted": false,
+                "formula": "Drain",
+                "id": "E1",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Drain",
+                "inverted": true,
+                "formula": "!Drain",
+                "id": "E4",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Vent",
+                "inverted": false,
+                "formula": "Vent",
+                "id": "E1",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Vent",
+                "inverted": true,
+                "formula": "!Vent",
+                "id": "E3",
+                "expected": 0,
+                "observed": 1
+              }
+            ],
+            "origin": "E5",
+            "refutedAt": null
+          },
+          {
+            "side": "right",
+            "name": "R2",
+            "status": "grounded",
+            "control": "Drain",
+            "inverted": false,
+            "formula": "Drain",
+            "candidates": [
+              {
+                "control": "Drain",
+                "inverted": false,
+                "formula": "Drain"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Drain",
+                "off": "E1",
+                "on": "E4"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Pump",
+                "inverted": false,
+                "formula": "Pump",
+                "id": "E4",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pump",
+                "inverted": true,
+                "formula": "!Pump",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": false,
+                "formula": "Heat",
+                "id": "E4",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Heat",
+                "inverted": true,
+                "formula": "!Heat",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": true,
+                "formula": "!Drain",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": false,
+                "formula": "Vent",
+                "id": "E3",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": true,
+                "formula": "!Vent",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E4",
+            "refutedAt": null
+          },
+          {
+            "side": "right",
+            "name": "R3",
+            "status": "grounded",
+            "control": "Vent",
+            "inverted": false,
+            "formula": "Vent",
+            "candidates": [
+              {
+                "control": "Vent",
+                "inverted": false,
+                "formula": "Vent"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Vent",
+                "off": "E1",
+                "on": "E3"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Pump",
+                "inverted": false,
+                "formula": "Pump",
+                "id": "E3",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Pump",
+                "inverted": true,
+                "formula": "!Pump",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": false,
+                "formula": "Heat",
+                "id": "E3",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Heat",
+                "inverted": true,
+                "formula": "!Heat",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": false,
+                "formula": "Drain",
+                "id": "E3",
+                "expected": 0,
+                "observed": 1
+              },
+              {
+                "control": "Drain",
+                "inverted": true,
+                "formula": "!Drain",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": true,
+                "formula": "!Vent",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E3",
+            "refutedAt": null
+          },
+          {
+            "side": "right",
+            "name": "R4",
+            "status": "grounded",
+            "control": "Pump",
+            "inverted": false,
+            "formula": "Pump",
+            "candidates": [
+              {
+                "control": "Pump",
+                "inverted": false,
+                "formula": "Pump"
+              }
+            ],
+            "pairs": [
+              {
+                "control": "Pump",
+                "off": "E6",
+                "on": "E2"
+              },
+              {
+                "control": "Pump",
+                "off": "E1",
+                "on": "E7"
+              }
+            ],
+            "counterexamples": [
+              {
+                "control": "Pump",
+                "inverted": true,
+                "formula": "!Pump",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": false,
+                "formula": "Heat",
+                "id": "E5",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Heat",
+                "inverted": true,
+                "formula": "!Heat",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": false,
+                "formula": "Drain",
+                "id": "E4",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Drain",
+                "inverted": true,
+                "formula": "!Drain",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": false,
+                "formula": "Vent",
+                "id": "E3",
+                "expected": 1,
+                "observed": 0
+              },
+              {
+                "control": "Vent",
+                "inverted": true,
+                "formula": "!Vent",
+                "id": "E1",
+                "expected": 1,
+                "observed": 0
+              }
+            ],
+            "origin": "E6",
+            "refutedAt": null
+          }
+        ],
+        "grounded": 8,
+        "total": 8,
+        "seen": 7,
+        "possible": 16,
+        "contrasts": [
+          {
+            "control": "Vent",
+            "off": "E1",
+            "on": "E3"
+          },
+          {
+            "control": "Drain",
+            "off": "E1",
+            "on": "E4"
+          },
+          {
+            "control": "Heat",
+            "off": "E1",
+            "on": "E5"
+          },
+          {
+            "control": "Pump",
+            "off": "E6",
+            "on": "E2"
+          },
+          {
+            "control": "Pump",
+            "off": "E1",
+            "on": "E7"
+          }
+        ],
+        "complete": false,
+        "conflicts": []
+      },
+      "match": {
+        "left": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "right": [
+          "R1",
+          "R2",
+          "R3",
+          "R4"
+        ],
+        "ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7"
+        ],
+        "rows": 7,
+        "status": "aligned",
+        "count": 1,
+        "hypotheses": 384,
+        "map": {
+          "R1": {
+            "name": "L4",
+            "inverted": true
+          },
+          "R2": {
+            "name": "L3",
+            "inverted": false
+          },
+          "R3": {
+            "name": "L2",
+            "inverted": false
+          },
+          "R4": {
+            "name": "L1",
+            "inverted": false
+          }
+        },
+        "forced": {
+          "R1": {
+            "name": "L4",
+            "inverted": true
+          },
+          "R2": {
+            "name": "L3",
+            "inverted": false
+          },
+          "R3": {
+            "name": "L2",
+            "inverted": false
+          },
+          "R4": {
+            "name": "L1",
+            "inverted": false
+          }
+        },
+        "possible": {
+          "R1": [
+            {
+              "name": "L4",
+              "inverted": true
+            }
+          ],
+          "R2": [
+            {
+              "name": "L3",
+              "inverted": false
+            }
+          ],
+          "R3": [
+            {
+              "name": "L2",
+              "inverted": false
+            }
+          ],
+          "R4": [
+            {
+              "name": "L1",
+              "inverted": false
+            }
+          ]
+        },
+        "examples": [
+          {
+            "R1": {
+              "name": "L4",
+              "inverted": true
+            },
+            "R2": {
+              "name": "L3",
+              "inverted": false
+            },
+            "R3": {
+              "name": "L2",
+              "inverted": false
+            },
+            "R4": {
+              "name": "L1",
+              "inverted": false
+            }
+          }
+        ],
+        "minimumErrors": 0,
+        "closest": {
+          "R1": {
+            "name": "L4",
+            "inverted": true
+          },
+          "R2": {
+            "name": "L3",
+            "inverted": false
+          },
+          "R3": {
+            "name": "L2",
+            "inverted": false
+          },
+          "R4": {
+            "name": "L1",
+            "inverted": false
+          }
+        },
+        "closestCount": 1,
+        "witness": null,
+        "unresolved": [],
+        "details": [
+          {
+            "right": "R1",
+            "seen": [
+              3,
+              4
+            ],
+            "zero": "E2",
+            "one": "E1",
+            "decision": "matched",
+            "match": {
+              "name": "L4",
+              "inverted": true
+            },
+            "options": [
+              {
+                "name": "L4",
+                "inverted": true
+              }
+            ]
+          },
+          {
+            "right": "R2",
+            "seen": [
+              4,
+              3
+            ],
+            "zero": "E1",
+            "one": "E2",
+            "decision": "matched",
+            "match": {
+              "name": "L3",
+              "inverted": false
+            },
+            "options": [
+              {
+                "name": "L3",
+                "inverted": false
+              }
+            ]
+          },
+          {
+            "right": "R3",
+            "seen": [
+              4,
+              3
+            ],
+            "zero": "E1",
+            "one": "E2",
+            "decision": "matched",
+            "match": {
+              "name": "L2",
+              "inverted": false
+            },
+            "options": [
+              {
+                "name": "L2",
+                "inverted": false
+              }
+            ]
+          },
+          {
+            "right": "R4",
+            "seen": [
+              5,
+              2
+            ],
+            "zero": "E1",
+            "one": "E2",
+            "decision": "matched",
+            "match": {
+              "name": "L1",
+              "inverted": false
+            },
+            "options": [
+              {
+                "name": "L1",
+                "inverted": false
+              }
+            ]
+          }
+        ],
+        "reason": "Exactly one signed bijection fits these episodes and every local event took both values."
+      },
+      "left": {
+        "status": "unique",
+        "name": "SeenL1OrNoL2L3OrL4",
+        "body": [
+          "or",
+          "L1",
+          [
+            "and",
+            [
+              "not",
+              "L2"
+            ],
+            [
+              "or",
+              "L3",
+              "L4"
+            ]
+          ]
+        ],
+        "formula": "L1 | !L2 & (L3 | L4)",
+        "signature": "0101110111011101",
+        "fields": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "reason": "One truth function fits within the four-leaf language.",
+        "rows": 7,
+        "positives": 4,
+        "negatives": 3,
+        "distinct": 7,
+        "worlds": 16,
+        "guesses": 1254,
+        "consistent": 1,
+        "shortest": 1,
+        "leaves": 4,
+        "used": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "origin": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7"
+        ],
+        "rivals": [],
+        "probe": null,
+        "conflicts": [],
+        "closest": null,
+        "verified": true
+      },
+      "right": {
+        "status": "unique",
+        "name": "SeenNoR1OrR2NoR3OrR4",
+        "body": [
+          "or",
+          [
+            "and",
+            [
+              "or",
+              [
+                "not",
+                "R1"
+              ],
+              "R2"
+            ],
+            [
+              "not",
+              "R3"
+            ]
+          ],
+          "R4"
+        ],
+        "formula": "(!R1 | R2) & !R3 | R4",
+        "signature": "1011000011111111",
+        "fields": [
+          "R1",
+          "R2",
+          "R3",
+          "R4"
+        ],
+        "reason": "One truth function fits within the four-leaf language.",
+        "rows": 7,
+        "positives": 4,
+        "negatives": 3,
+        "distinct": 7,
+        "worlds": 16,
+        "guesses": 1254,
+        "consistent": 1,
+        "shortest": 1,
+        "leaves": 4,
+        "used": [
+          "R1",
+          "R2",
+          "R3",
+          "R4"
+        ],
+        "origin": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7"
+        ],
+        "rivals": [],
+        "probe": null,
+        "conflicts": [],
+        "closest": null,
+        "verified": true
+      },
+      "bridge": {
+        "left": [
+          "or",
+          "Pump",
+          [
+            "and",
+            [
+              "not",
+              "Vent"
+            ],
+            [
+              "or",
+              "Drain",
+              "Heat"
+            ]
+          ]
+        ],
+        "right": [
+          "or",
+          [
+            "and",
+            [
+              "or",
+              "Heat",
+              "Drain"
+            ],
+            [
+              "not",
+              "Vent"
+            ]
+          ],
+          "Pump"
+        ],
+        "rightInLeft": [
+          "or",
+          [
+            "and",
+            [
+              "or",
+              "L4",
+              "L3"
+            ],
+            [
+              "not",
+              "L2"
+            ]
+          ],
+          "L1"
+        ],
+        "wiring": true,
+        "same": true,
+        "ok": true,
+        "worlds": 16,
+        "disagreements": [],
+        "body": [
+          "or",
+          "Pump",
+          [
+            "and",
+            [
+              "not",
+              "Vent"
+            ],
+            [
+              "or",
+              "Drain",
+              "Heat"
+            ]
+          ]
+        ],
+        "source": "left",
+        "links": {
+          "left": {
+            "L1": {
+              "name": "Pump",
+              "inverted": false
+            },
+            "L2": {
+              "name": "Vent",
+              "inverted": false
+            },
+            "L3": {
+              "name": "Drain",
+              "inverted": false
+            },
+            "L4": {
+              "name": "Heat",
+              "inverted": false
+            }
+          },
+          "right": {
+            "R1": {
+              "name": "Heat",
+              "inverted": true
+            },
+            "R2": {
+              "name": "Drain",
+              "inverted": false
+            },
+            "R3": {
+              "name": "Vent",
+              "inverted": false
+            },
+            "R4": {
+              "name": "Pump",
+              "inverted": false
+            }
+          }
+        }
+      },
+      "ready": true,
+      "reason": "Both agents independently identified a single function in the bounded grammar. Their translations agree on every control assignment.",
+      "plan": null,
+      "contest": {
+        "items": [
+          {
+            "label": "One sensor",
+            "body": "L1",
+            "formula": "L1",
+            "fit": {
+              "rows": 7,
+              "errors": 2,
+              "misses": [
+                {
+                  "id": "E4",
+                  "controls": {
+                    "Pump": 0,
+                    "Heat": 0,
+                    "Drain": 1,
+                    "Vent": 0
+                  },
+                  "predicted": 0,
+                  "actual": 1
+                },
+                {
+                  "id": "E5",
+                  "controls": {
+                    "Pump": 0,
+                    "Heat": 1,
+                    "Drain": 0,
+                    "Vent": 0
+                  },
+                  "predicted": 0,
+                  "actual": 1
+                }
+              ]
+            },
+            "test": {
+              "rows": 9,
+              "errors": 6,
+              "misses": [
+                {
+                  "id": "E8",
+                  "controls": {
+                    "Pump": 1,
+                    "Heat": 1,
+                    "Drain": 0,
+                    "Vent": 0
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                },
+                {
+                  "id": "E9",
+                  "controls": {
+                    "Pump": 1,
+                    "Heat": 0,
+                    "Drain": 1,
+                    "Vent": 0
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                },
+                {
+                  "id": "E13",
+                  "controls": {
+                    "Pump": 0,
+                    "Heat": 1,
+                    "Drain": 0,
+                    "Vent": 1
+                  },
+                  "predicted": 0,
+                  "actual": 1
+                },
+                {
+                  "id": "E14",
+                  "controls": {
+                    "Pump": 1,
+                    "Heat": 1,
+                    "Drain": 0,
+                    "Vent": 1
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                },
+                {
+                  "id": "E15",
+                  "controls": {
+                    "Pump": 0,
+                    "Heat": 0,
+                    "Drain": 1,
+                    "Vent": 1
+                  },
+                  "predicted": 0,
+                  "actual": 1
+                },
+                {
+                  "id": "E16",
+                  "controls": {
+                    "Pump": 1,
+                    "Heat": 0,
+                    "Drain": 1,
+                    "Vent": 1
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                }
+              ]
+            },
+            "nodes": 1
+          },
+          {
+            "label": "Left",
+            "body": [
+              "or",
+              "L1",
+              [
+                "and",
+                [
+                  "not",
+                  "L2"
+                ],
+                [
+                  "or",
+                  "L3",
+                  "L4"
+                ]
+              ]
+            ],
+            "formula": "L1 | !L2 & (L3 | L4)",
+            "fit": {
+              "rows": 7,
+              "errors": 0,
+              "misses": []
+            },
+            "test": {
+              "rows": 9,
+              "errors": 7,
+              "misses": [
+                {
+                  "id": "E8",
+                  "controls": {
+                    "Pump": 1,
+                    "Heat": 1,
+                    "Drain": 0,
+                    "Vent": 0
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                },
+                {
+                  "id": "E9",
+                  "controls": {
+                    "Pump": 1,
+                    "Heat": 0,
+                    "Drain": 1,
+                    "Vent": 0
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                },
+                {
+                  "id": "E10",
+                  "controls": {
+                    "Pump": 0,
+                    "Heat": 1,
+                    "Drain": 1,
+                    "Vent": 0
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                },
+                {
+                  "id": "E13",
+                  "controls": {
+                    "Pump": 0,
+                    "Heat": 1,
+                    "Drain": 0,
+                    "Vent": 1
+                  },
+                  "predicted": 0,
+                  "actual": 1
+                },
+                {
+                  "id": "E14",
+                  "controls": {
+                    "Pump": 1,
+                    "Heat": 1,
+                    "Drain": 0,
+                    "Vent": 1
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                },
+                {
+                  "id": "E15",
+                  "controls": {
+                    "Pump": 0,
+                    "Heat": 0,
+                    "Drain": 1,
+                    "Vent": 1
+                  },
+                  "predicted": 0,
+                  "actual": 1
+                },
+                {
+                  "id": "E16",
+                  "controls": {
+                    "Pump": 1,
+                    "Heat": 0,
+                    "Drain": 1,
+                    "Vent": 1
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                }
+              ]
+            },
+            "nodes": 8
+          },
+          {
+            "label": "Right",
+            "body": [
+              "or",
+              [
+                "and",
+                [
+                  "or",
+                  [
+                    "not",
+                    "R1"
+                  ],
+                  "R2"
+                ],
+                [
+                  "not",
+                  "R3"
+                ]
+              ],
+              "R4"
+            ],
+            "formula": "(!R1 | R2) & !R3 | R4",
+            "fit": {
+              "rows": 7,
+              "errors": 0,
+              "misses": []
+            },
+            "test": {
+              "rows": 9,
+              "errors": 7,
+              "misses": [
+                {
+                  "id": "E8",
+                  "controls": {
+                    "Pump": 1,
+                    "Heat": 1,
+                    "Drain": 0,
+                    "Vent": 0
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                },
+                {
+                  "id": "E9",
+                  "controls": {
+                    "Pump": 1,
+                    "Heat": 0,
+                    "Drain": 1,
+                    "Vent": 0
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                },
+                {
+                  "id": "E10",
+                  "controls": {
+                    "Pump": 0,
+                    "Heat": 1,
+                    "Drain": 1,
+                    "Vent": 0
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                },
+                {
+                  "id": "E13",
+                  "controls": {
+                    "Pump": 0,
+                    "Heat": 1,
+                    "Drain": 0,
+                    "Vent": 1
+                  },
+                  "predicted": 0,
+                  "actual": 1
+                },
+                {
+                  "id": "E14",
+                  "controls": {
+                    "Pump": 1,
+                    "Heat": 1,
+                    "Drain": 0,
+                    "Vent": 1
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                },
+                {
+                  "id": "E15",
+                  "controls": {
+                    "Pump": 0,
+                    "Heat": 0,
+                    "Drain": 1,
+                    "Vent": 1
+                  },
+                  "predicted": 0,
+                  "actual": 1
+                },
+                {
+                  "id": "E16",
+                  "controls": {
+                    "Pump": 1,
+                    "Heat": 0,
+                    "Drain": 1,
+                    "Vent": 1
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                }
+              ]
+            },
+            "nodes": 9
+          },
+          {
+            "label": "Shared",
+            "body": [
+              "or",
+              "Pump",
+              [
+                "and",
+                [
+                  "not",
+                  "Vent"
+                ],
+                [
+                  "or",
+                  "Drain",
+                  "Heat"
+                ]
+              ]
+            ],
+            "formula": "Pump | !Vent & (Drain | Heat)",
+            "fit": {
+              "rows": 7,
+              "errors": 0,
+              "misses": []
+            },
+            "test": {
+              "rows": 9,
+              "errors": 7,
+              "misses": [
+                {
+                  "id": "E8",
+                  "controls": {
+                    "Pump": 1,
+                    "Heat": 1,
+                    "Drain": 0,
+                    "Vent": 0
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                },
+                {
+                  "id": "E9",
+                  "controls": {
+                    "Pump": 1,
+                    "Heat": 0,
+                    "Drain": 1,
+                    "Vent": 0
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                },
+                {
+                  "id": "E10",
+                  "controls": {
+                    "Pump": 0,
+                    "Heat": 1,
+                    "Drain": 1,
+                    "Vent": 0
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                },
+                {
+                  "id": "E13",
+                  "controls": {
+                    "Pump": 0,
+                    "Heat": 1,
+                    "Drain": 0,
+                    "Vent": 1
+                  },
+                  "predicted": 0,
+                  "actual": 1
+                },
+                {
+                  "id": "E14",
+                  "controls": {
+                    "Pump": 1,
+                    "Heat": 1,
+                    "Drain": 0,
+                    "Vent": 1
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                },
+                {
+                  "id": "E15",
+                  "controls": {
+                    "Pump": 0,
+                    "Heat": 0,
+                    "Drain": 1,
+                    "Vent": 1
+                  },
+                  "predicted": 0,
+                  "actual": 1
+                },
+                {
+                  "id": "E16",
+                  "controls": {
+                    "Pump": 1,
+                    "Heat": 0,
+                    "Drain": 1,
+                    "Vent": 1
+                  },
+                  "predicted": 1,
+                  "actual": 0
+                }
+              ]
+            },
+            "nodes": 8
+          }
+        ],
+        "selected": "Shared",
+        "chosen": [
+          "or",
+          "Pump",
+          [
+            "and",
+            [
+              "not",
+              "Vent"
+            ],
+            [
+              "or",
+              "Drain",
+              "Heat"
+            ]
+          ]
+        ]
+      },
+      "prior": null,
+      "oldMap": null,
+      "reGrounded": false,
+      "oldDialect": null,
+      "held": {
+        "ok": true,
+        "errors": 0,
+        "comparisons": 36,
+        "rows": 9,
+        "complete": true,
+        "witness": null,
+        "ids": [
+          "E8",
+          "E9",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16"
+        ]
+      },
+      "checks": [],
+      "failure": true,
+      "action": "quarantine",
+      "label": null,
+      "version": null,
+      "message": "A frozen rule or channel failed a reserved test. Keep the failure and collect a fresh batch.",
+      "change": null,
+      "code": null,
+      "certified": false,
+      "proof": {
+        "reserved": 9,
+        "groundFaults": 0,
+        "translationFaults": 0,
+        "cases": 16,
+        "proofs": 0
+      },
+      "ontology": null
+    }
+  ],
+  "book": [],
+  "dictionary": null,
+  "dialogue": {
+    "repeats": 8,
+    "timeline": [
+      {
+        "batch": 1,
+        "choice": "abstain",
+        "reason": "A frozen rule or channel failed a reserved test. Keep the failure and collect a fresh batch."
+      }
+    ],
+    "traffic": 0,
+    "uncompressed": 0,
+    "saved": 0
+  }
+}

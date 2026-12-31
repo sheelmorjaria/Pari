@@ -1,0 +1,6 @@
+frame event binary
+base Lamp
+axis EastNear1 space East near 1
+axis PulseLt time Pulse lt
+axis TeamSame context Team same
+values 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 1

@@ -1,0 +1,11 @@
+lab Beacon
+agent Jo
+coin Power 1/2
+coin Storm 1/2
+cause Lit Power & Storm
+observe Outage !Power
+ask Lights Lit
+
+validate Warning retained
+invariant Trigger Storm & Power -> Lit
+justify Trace Lights

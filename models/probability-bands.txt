@@ -1,0 +1,34 @@
+# pack probability-bands@0.6
+type Event capsule
+type Band triangle
+type Review box
+
+object Rain Event
+object Likely Band
+object Routine Review
+object Extra Review
+object Unlikely Band
+
+relation assessedAs Event Band dashed
+relation callsFor Band Review solid
+relation reviewLevel Event Review double
+relation revisedTo Event Band dashed
+
+tell Rain assessedAs Likely
+tell Likely callsFor Extra
+tell Rain revisedTo Unlikely
+tell Unlikely callsFor Routine
+deny Rain reviewLevel Extra
+
+rule handling: ?e assessedAs ?b & ?b callsFor ?r -> ?e reviewLevel ?r
+action revise: ?e assessedAs ?a & ?e revisedTo ?b & ?a != ?b -> remove ?e assessedAs ?a & remove ?e revisedTo ?b & add ?e assessedAs ?b & set RainChance UpdatedChance
+
+ask Rain reviewLevel Extra
+
+relation meetsCutoff Event Band double
+value RainChance probability 0.80
+value UpdatedChance probability 0.35
+value LikelyCutoff probability 0.70
+calc DryChance complement RainChance
+test rainCutoff: RainChance ge LikelyCutoff -> Rain meetsCutoff Likely
+want Rain meetsCutoff Likely

@@ -1,0 +1,619 @@
+{
+  "format": "Pari 0.11 concept audit",
+  "base": "lab Access\nagent Ada\ncoin Badge 1/2\ncoin Trained 1/2\ncoin Suspended 1/4\ncoin Morning 1/2\ncoin Escort 1/2\ncause Front Badge & Trained & !Suspended & Morning\ncause Back Badge & Trained & !Suspended & !Morning\ncause Archive Badge & Trained & !Suspended & Escort\ncause Solo Badge & Trained & !Suspended & !Escort\nask Eligible Badge & Trained & !Suspended\nask InMorning Badge & Trained & !Suspended given Morning\nask InArchive Archive\n\nvalidate DoorPolicy\ninvariant FrontGate Front -> Badge\ninvariant NoSuspension Archive -> !Suspended\npossible CanEnter Front & !Escort\nexpect Rate Eligible eq 3/16\nexpect Chance InArchive eq 3/32\njustify Trace Eligible",
+  "compact": "concept BadTraNoSu = Badge & Trained & !Suspended\n\nlab Access\nagent Ada\ncoin Badge 1/2\ncoin Trained 1/2\ncoin Suspended 1/4\ncoin Morning 1/2\ncoin Escort 1/2\ncause Front BadTraNoSu & Morning\ncause Back BadTraNoSu & !Morning\ncause Archive BadTraNoSu & Escort\ncause Solo BadTraNoSu & !Escort\nask Eligible BadTraNoSu\nask InMorning BadTraNoSu given Morning\nask InArchive Archive\n\nvalidate DoorPolicy\ninvariant FrontGate Front -> Badge\ninvariant NoSuspension Archive -> !Suspended\npossible CanEnter Front & !Escort\nexpect Rate Eligible eq 3/16\nexpect Chance InArchive eq 3/32\njustify Trace Eligible",
+  "csv": "split,Badge,Trained,Suspended,outcome\ntrain,0,0,0,0\ntrain,0,0,1,0\ntrain,0,1,0,0\ntrain,0,1,1,0\ntrain,1,0,0,1\ntrain,1,0,1,1\ntrain,1,1,0,1\ntrain,1,1,1,1\ntrain,0,0,0,0\ntrain,0,0,1,0\ntrain,0,1,0,0\ntrain,0,1,1,0\ntrain,1,0,0,1\ntrain,1,0,1,1\ntrain,1,1,0,1\ntrain,1,1,1,1\ntrain,0,0,0,0\ntrain,0,0,1,0\ntrain,0,1,0,0\ntrain,0,1,1,0\ntrain,1,0,0,1\ntrain,1,0,1,1\ntrain,1,1,0,1\ntrain,1,1,1,1\ntest,0,0,0,0\ntest,0,0,1,0\ntest,0,1,0,0\ntest,0,1,1,0\ntest,1,0,0,1\ntest,1,0,1,1\ntest,1,1,0,1\ntest,1,1,1,1",
+  "definitions": [
+    {
+      "name": "BadTraNoSu",
+      "params": [],
+      "body": [
+        "and",
+        [
+          "and",
+          "Badge",
+          "Trained"
+        ],
+        [
+          "not",
+          "Suspended"
+        ]
+      ]
+    }
+  ],
+  "selection": [
+    {
+      "name": "BadTraNoSu",
+      "uses": [
+        {
+          "path": [
+            7,
+            2,
+            1
+          ],
+          "args": []
+        },
+        {
+          "path": [
+            8,
+            2,
+            1
+          ],
+          "args": []
+        },
+        {
+          "path": [
+            9,
+            2,
+            1
+          ],
+          "args": []
+        },
+        {
+          "path": [
+            10,
+            2,
+            1
+          ],
+          "args": []
+        },
+        {
+          "path": [
+            11,
+            2
+          ],
+          "args": []
+        },
+        {
+          "path": [
+            12,
+            2,
+            1
+          ],
+          "args": []
+        }
+      ],
+      "definitionCost": 8,
+      "gain": 22
+    }
+  ],
+  "proof": {
+    "tree": true,
+    "text": true,
+    "geometry": true,
+    "symbols": true,
+    "report": true,
+    "protected": true,
+    "bindings": 1,
+    "cases": 32
+  },
+  "metrics": {
+    "structure": {
+      "before": 114,
+      "after": 92,
+      "saved": 22
+    },
+    "text": {
+      "before": 648,
+      "after": 591,
+      "saved": 57
+    },
+    "graphic": {
+      "before": 167,
+      "after": 153,
+      "saved": 14
+    },
+    "svgBytes": {
+      "before": 22214,
+      "after": 21463,
+      "saved": 751
+    },
+    "sourceNodes": {
+      "before": 114,
+      "after": 84,
+      "saved": 30
+    },
+    "definitionNodes": 8,
+    "clauses": 6,
+    "references": 6,
+    "operations": {
+      "before": 18,
+      "after": 3,
+      "saved": 15
+    }
+  },
+  "explanation": [
+    {
+      "name": "BadTraNoSu",
+      "instances": 32,
+      "contexts": [
+        {
+          "agent": "Ada",
+          "label": "BadTraNoSu",
+          "args": [],
+          "fields": [
+            "Badge",
+            "Trained",
+            "Suspended"
+          ],
+          "total": 32,
+          "yes": 4,
+          "reused": 6,
+          "positive": {
+            "id": "C25",
+            "values": {
+              "Badge": true,
+              "Trained": true,
+              "Suspended": false
+            }
+          },
+          "negative": {
+            "id": "C1",
+            "values": {
+              "Badge": false,
+              "Trained": false,
+              "Suspended": false
+            }
+          },
+          "sufficientTrue": {
+            "facts": {
+              "Badge": true,
+              "Trained": true,
+              "Suspended": false
+            },
+            "completions": 1,
+            "tested": 8
+          },
+          "sufficientFalse": {
+            "facts": {
+              "Badge": false
+            },
+            "completions": 4,
+            "tested": 8
+          }
+        }
+      ],
+      "clauseNumbers": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "operations": {
+        "before": 18,
+        "after": 3,
+        "saved": 15
+      },
+      "inputs": [
+        "Badge",
+        "Trained",
+        "Suspended"
+      ],
+      "constant": false
+    }
+  ],
+  "checks": {
+    "format": "Pari validation 0.9",
+    "name": "Access",
+    "title": "DoorPolicy",
+    "mode": "lab",
+    "domain": "all",
+    "ok": true,
+    "status": "pass",
+    "text": "lab Access\nagent Ada\ncoin Badge 1/2\ncoin Trained 1/2\ncoin Suspended 1/4\ncoin Morning 1/2\ncoin Escort 1/2\ncause Front Badge & Trained & !Suspended & Morning\ncause Back Badge & Trained & !Suspended & !Morning\ncause Archive Badge & Trained & !Suspended & Escort\ncause Solo Badge & Trained & !Suspended & !Escort\nask Eligible Badge & Trained & !Suspended\nask InMorning Badge & Trained & !Suspended given Morning\nask InArchive Archive\n\nvalidate DoorPolicy\ninvariant FrontGate Front -> Badge\ninvariant NoSuspension Archive -> !Suspended\npossible CanEnter Front & !Escort\nexpect Rate Eligible eq 3/16\nexpect Chance InArchive eq 3/32\njustify Trace Eligible",
+    "runs": [
+      {
+        "agent": "Ada",
+        "status": "pass",
+        "verified": true,
+        "admissible": 32,
+        "retained": 32,
+        "mean": {},
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "FrontGate",
+            "op": "invariant",
+            "statement": "invariant FrontGate Front -> Badge",
+            "status": "pass",
+            "message": "All 32 cases agree.",
+            "witness": null,
+            "tests": 32
+          },
+          {
+            "id": "NoSuspension",
+            "op": "invariant",
+            "statement": "invariant NoSuspension Archive -> !Suspended",
+            "status": "pass",
+            "message": "All 32 cases agree.",
+            "witness": null,
+            "tests": 32
+          },
+          {
+            "id": "CanEnter",
+            "op": "possible",
+            "statement": "possible CanEnter Front & !Escort",
+            "status": "pass",
+            "message": "1 satisfying cases. First witness C27.",
+            "witness": {
+              "id": "C27",
+              "values": {
+                "Badge": true,
+                "Trained": true,
+                "Suspended": false,
+                "Morning": true,
+                "Escort": false,
+                "Front": true,
+                "Back": false,
+                "Archive": false,
+                "Solo": true
+              },
+              "ranges": {},
+              "mass": "3/64",
+              "actual": true,
+              "comparison": null
+            },
+            "tests": 32
+          },
+          {
+            "id": "Rate",
+            "op": "expect",
+            "statement": "expect Rate Eligible eq 3/16",
+            "status": "pass",
+            "message": "Eligible = 3/16.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Chance",
+            "op": "expect",
+            "statement": "expect Chance InArchive eq 3/32",
+            "status": "pass",
+            "message": "InArchive = 3/32.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Trace",
+            "op": "justify",
+            "statement": "justify Trace Eligible",
+            "status": "pass",
+            "message": "Eligible uses 4 of 32 cases. Matched mass 3/16 divided by eligible mass 1 gives 3/16.",
+            "witness": null,
+            "tests": 32
+          }
+        ],
+        "queries": [
+          {
+            "id": "Eligible",
+            "formula": "Badge & Trained & !Suspended",
+            "condition": null,
+            "p": "3/16",
+            "count": 32,
+            "yes": 4,
+            "numerator": "3/16",
+            "denominator": "1",
+            "examples": [
+              "C25",
+              "C26",
+              "C27"
+            ],
+            "verified": true
+          },
+          {
+            "id": "InMorning",
+            "formula": "Badge & Trained & !Suspended",
+            "condition": "Morning",
+            "p": "3/16",
+            "count": 16,
+            "yes": 2,
+            "numerator": "3/32",
+            "denominator": "1/2",
+            "examples": [
+              "C27",
+              "C28"
+            ],
+            "verified": true
+          },
+          {
+            "id": "InArchive",
+            "formula": "Archive",
+            "condition": null,
+            "p": "3/32",
+            "count": 32,
+            "yes": 2,
+            "numerator": "3/32",
+            "denominator": "1",
+            "examples": [
+              "C26",
+              "C28"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      }
+    ],
+    "exchange": {
+      "ledger": [],
+      "deliveries": []
+    }
+  },
+  "prediction": {
+    "train": 24,
+    "test": 8,
+    "features": [
+      "Badge",
+      "Trained",
+      "Suspended"
+    ],
+    "repeat": 8,
+    "baseline": {
+      "feature": "Badge",
+      "concept": null,
+      "brier": 0.00510204081632653,
+      "exact": "1/196",
+      "errors": 0,
+      "trainBrier": 0.00510204081632653,
+      "trainExact": "1/196",
+      "leaves": [
+        {
+          "path": [
+            "!Badge"
+          ],
+          "train": 12,
+          "positive": 0,
+          "test": 4,
+          "probability": "1/14"
+        },
+        {
+          "path": [
+            "Badge"
+          ],
+          "train": 12,
+          "positive": 12,
+          "test": 4,
+          "probability": "13/14"
+        }
+      ]
+    },
+    "augmented": {
+      "feature": "Badge",
+      "concept": null,
+      "brier": 0.00510204081632653,
+      "exact": "1/196",
+      "errors": 0,
+      "trainBrier": 0.00510204081632653,
+      "trainExact": "1/196",
+      "leaves": [
+        {
+          "path": [
+            "!Badge"
+          ],
+          "train": 12,
+          "positive": 0,
+          "test": 4,
+          "probability": "1/14"
+        },
+        {
+          "path": [
+            "Badge"
+          ],
+          "train": 12,
+          "positive": 12,
+          "test": 4,
+          "probability": "13/14"
+        }
+      ]
+    },
+    "tree": {
+      "feature": "Badge",
+      "concept": null,
+      "brier": 0.00510204081632653,
+      "exact": "1/196",
+      "errors": 0,
+      "trainBrier": 0.00510204081632653,
+      "trainExact": "1/196",
+      "leaves": [
+        {
+          "path": [
+            "!Badge"
+          ],
+          "train": 12,
+          "positive": 0,
+          "test": 4,
+          "probability": "1/14"
+        },
+        {
+          "path": [
+            "Badge"
+          ],
+          "train": 12,
+          "positive": 12,
+          "test": 4,
+          "probability": "13/14"
+        }
+      ]
+    },
+    "expanded": {
+      "feature": "Badge",
+      "concept": null,
+      "brier": 0.00510204081632653,
+      "exact": "1/196",
+      "errors": 0,
+      "trainBrier": 0.00510204081632653,
+      "trainExact": "1/196",
+      "leaves": [
+        {
+          "path": [
+            "!Badge"
+          ],
+          "train": 12,
+          "positive": 0,
+          "test": 4,
+          "probability": "1/14"
+        },
+        {
+          "path": [
+            "Badge"
+          ],
+          "train": 12,
+          "positive": 12,
+          "test": 4,
+          "probability": "13/14"
+        }
+      ]
+    },
+    "gain": 0,
+    "gainExact": "0",
+    "status": "tie",
+    "candidates": [
+      {
+        "name": "BadTraNoSu",
+        "usable": true,
+        "reason": "",
+        "bindings": 1,
+        "model": {
+          "feature": "Badge",
+          "concept": null,
+          "brier": 0.00510204081632653,
+          "exact": "1/196",
+          "errors": 0,
+          "trainBrier": 0.00510204081632653,
+          "trainExact": "1/196",
+          "leaves": [
+            {
+              "path": [
+                "!Badge"
+              ],
+              "train": 12,
+              "positive": 0,
+              "test": 4,
+              "probability": "1/14"
+            },
+            {
+              "path": [
+                "Badge"
+              ],
+              "train": 12,
+              "positive": 12,
+              "test": 4,
+              "probability": "13/14"
+            }
+          ]
+        },
+        "gain": 0,
+        "gainExact": "0",
+        "status": "tie"
+      }
+    ],
+    "predictions": [
+      {
+        "line": 26,
+        "actual": 0,
+        "baseline": 0.07142857142857142,
+        "augmented": 0.07142857142857142,
+        "tree": 0.07142857142857142,
+        "expanded": 0.07142857142857142
+      },
+      {
+        "line": 27,
+        "actual": 0,
+        "baseline": 0.07142857142857142,
+        "augmented": 0.07142857142857142,
+        "tree": 0.07142857142857142,
+        "expanded": 0.07142857142857142
+      },
+      {
+        "line": 28,
+        "actual": 0,
+        "baseline": 0.07142857142857142,
+        "augmented": 0.07142857142857142,
+        "tree": 0.07142857142857142,
+        "expanded": 0.07142857142857142
+      },
+      {
+        "line": 29,
+        "actual": 0,
+        "baseline": 0.07142857142857142,
+        "augmented": 0.07142857142857142,
+        "tree": 0.07142857142857142,
+        "expanded": 0.07142857142857142
+      },
+      {
+        "line": 30,
+        "actual": 1,
+        "baseline": 0.9285714285714286,
+        "augmented": 0.9285714285714286,
+        "tree": 0.9285714285714286,
+        "expanded": 0.9285714285714286
+      },
+      {
+        "line": 31,
+        "actual": 1,
+        "baseline": 0.9285714285714286,
+        "augmented": 0.9285714285714286,
+        "tree": 0.9285714285714286,
+        "expanded": 0.9285714285714286
+      },
+      {
+        "line": 32,
+        "actual": 1,
+        "baseline": 0.9285714285714286,
+        "augmented": 0.9285714285714286,
+        "tree": 0.9285714285714286,
+        "expanded": 0.9285714285714286
+      },
+      {
+        "line": 33,
+        "actual": 1,
+        "baseline": 0.9285714285714286,
+        "augmented": 0.9285714285714286,
+        "tree": 0.9285714285714286,
+        "expanded": 0.9285714285714286
+      }
+    ],
+    "verified": true,
+    "warnings": [
+      "8 of 8 test rows repeat training input combinations. This is not a test solely on new combinations."
+    ]
+  },
+  "diagnostics": {
+    "clauses": 7,
+    "sites": 24,
+    "pairs": 3,
+    "patterns": 6,
+    "returned": 6,
+    "truncated": false,
+    "limits": {
+      "params": 4,
+      "candidates": 64,
+      "selected": 8,
+      "definitions": 64,
+      "pairs": 8192,
+      "perShape": 128,
+      "patterns": 2048
+    }
+  },
+  "automatic": [
+    {
+      "name": "BadTraNoSu",
+      "params": [],
+      "body": [
+        "and",
+        [
+          "and",
+          "Badge",
+          "Trained"
+        ],
+        [
+          "not",
+          "Suspended"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="486" height="888" viewBox="0 0 486 888">
+<rect x="12" y="12" width="162" height="48" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,30.5 29.5,25 40.5,25 46,30.5 46,47 24,47" fill="#25598c"/>
+<text x="110" y="36" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Boundary</text>
+<rect x="12" y="72" width="118" height="48" rx="8" fill="#f4effa" stroke="#714b93" stroke-width="1.8"/>
+<polygon points="24,107 26.2,100.4 31.7,97.1 28.4,92.7 28.4,88.3 32.8,85 37.2,85 41.6,88.3 41.6,92.7 38.3,97.1 43.8,100.4 46,107" fill="#714b93"/>
+<text x="88" y="96" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Noor</text>
+<rect x="12" y="132" width="272" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,145 31.7,145 35,150.5 38.3,145 46,145 46,167 24,167" fill="#006b59"/>
+<text x="99" y="156" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Height</text>
+<text x="166" y="156" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">0</text>
+<text x="211" y="156" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">10</text>
+<text x="256" y="156" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">m</text>
+<rect x="12" y="192" width="365" height="64" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,213 31.7,213 35,218.5 38.3,213 46,213 46,229.5 35,235 24,229.5" fill="#006b59"/>
+<text x="115.5" y="224" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Inclusive</text>
+<rect x="183" y="200" width="182" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="310,220.7 288,213 288,218.5 297.9,221.8 288,225.1 288,228.4 305.6,228.4 305.6,230.6 288,230.6 288,235 310,235" fill="#006b59"/>
+<text x="236" y="224" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Height</text>
+<text x="337" y="224" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">6</text>
+<rect x="12" y="268" width="332" height="64" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,289 31.7,289 35,294.5 38.3,289 46,289 46,305.5 35,311 24,305.5" fill="#006b59"/>
+<text x="99" y="300" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Strict</text>
+<rect x="150" y="276" width="182" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="277,300 255,289 255,295.6 264.9,300 255,304.4 255,311" fill="#006b59"/>
+<text x="203" y="300" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Height</text>
+<text x="304" y="300" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">6</text>
+<rect x="12" y="344" width="254" height="48" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,361.4 29.5,357 40.5,357 46,361.4 46,366.9 38.3,371.3 38.3,379 31.7,379 31.7,368 39.4,364.7 39.4,362.5 30.6,362.5 30.6,365.8 24,365.8" fill="#25598c"/>
+<text x="93.5" y="368" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">First</text>
+<text x="196.5" y="368" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Inclusive</text>
+<rect x="12" y="404" width="232" height="48" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,421.4 29.5,417 40.5,417 46,421.4 46,426.9 38.3,431.3 38.3,439 31.7,439 31.7,428 39.4,424.7 39.4,422.5 30.6,422.5 30.6,425.8 24,425.8" fill="#25598c"/>
+<text x="99" y="428" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Second</text>
+<text x="191" y="428" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Strict</text>
+<rect x="12" y="464" width="173" height="48" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,488 28.4,483.6 32.8,489.1 41.6,477 46,481.4 32.8,499" fill="#a04423"/>
+<text x="115.5" y="488" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">EdgeRules</text>
+<rect x="12" y="524" width="316" height="64" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,545 30.6,549.4 35,545 39.4,549.4 46,545 46,561.5 40.5,567 29.5,567 24,561.5" fill="#a04423"/>
+<text x="88" y="556" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Area</text>
+<rect x="128" y="532" width="188" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="222,545 244,545 244,551.6 226.4,551.6 226.4,560.4 244,560.4 244,567 222,567" fill="#006b59"/>
+<text x="175.5" y="556" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">First</text>
+<text x="279.5" y="556" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">2/5</text>
+<rect x="12" y="600" width="382" height="64" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,621 30.6,625.4 35,621 39.4,625.4 46,621 46,637.5 40.5,643 29.5,643 24,637.5" fill="#a04423"/>
+<text x="115.5" y="632" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">OtherArea</text>
+<rect x="183" y="608" width="199" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="288,621 310,621 310,627.6 292.4,627.6 292.4,636.4 310,636.4 310,643 288,643" fill="#006b59"/>
+<text x="236" y="632" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Second</text>
+<text x="345.5" y="632" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">2/5</text>
+<rect x="12" y="676" width="434" height="48" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,689 46,689 46,693.4 27.3,693.4 27.3,697.8 46,697.8 46,702.2 27.3,702.2 27.3,706.6 46,706.6 46,711 24,711" fill="#a04423"/>
+<text x="137.5" y="700" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">BoundaryCheck</text>
+<text x="284.5" y="700" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Inclusive</text>
+<text x="393" y="700" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Strict</text>
+<rect x="12" y="736" width="462" height="80" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,765 46,765 46,787 24,787 24,782.6 40.5,782.6 40.5,778.2 29.5,778.2 29.5,773.8 40.5,773.8 40.5,769.4 24,769.4" fill="#a04423"/>
+<text x="93.5" y="776" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">AtSix</text>
+<rect x="139" y="744" width="323" height="64" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="277,787 285.8,765 290.2,765 299,787 292.4,787 288,776 283.6,787" fill="#006b59"/>
+<text x="208.5" y="776" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Inclusive</text>
+<rect x="310" y="752" width="140" height="48" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="322,765 344,765 344,787 337.4,787 337.4,771.6 322,771.6" fill="#006b59"/>
+<text x="397" y="776" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Strict</text>
+<rect x="12" y="828" width="210" height="48" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,841 30.6,845.4 35,841 39.4,845.4 46,841 46,854.2 24,863" fill="#a04423"/>
+<text x="93.5" y="852" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Proof</text>
+<text x="174.5" y="852" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">First</text>
+</svg>

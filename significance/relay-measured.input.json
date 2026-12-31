@@ -1,0 +1,143 @@
+{
+  "scene": {
+    "id": "Relay11Set0",
+    "features": [
+      {
+        "id": "NaturalM",
+        "cost": 1
+      },
+      {
+        "id": "YwhenM0",
+        "cost": 2
+      },
+      {
+        "id": "YwhenM1",
+        "cost": 2
+      }
+    ],
+    "actions": [
+      "SayZero",
+      "SayOne",
+      "Defer"
+    ],
+    "outcomes": [
+      "Right",
+      "Wrong",
+      "Delay"
+    ],
+    "worlds": [
+      {
+        "id": "M101",
+        "weight": 8,
+        "bits": "101",
+        "results": [
+          "Right",
+          "Wrong",
+          "Delay"
+        ]
+      }
+    ],
+    "goals": [
+      {
+        "id": "Accuracy",
+        "scores": [
+          10,
+          0,
+          4
+        ]
+      },
+      {
+        "id": "Caution",
+        "scores": [
+          10,
+          -12,
+          4
+        ]
+      }
+    ]
+  },
+  "origin": {
+    "initial": {
+      "names": [
+        "Switch",
+        "Power",
+        "Relay",
+        "Lamp"
+      ],
+      "cases": [
+        {
+          "id": "C1",
+          "ab": "00",
+          "force": null,
+          "m": 0,
+          "y": 0
+        },
+        {
+          "id": "C2",
+          "ab": "01",
+          "force": null,
+          "m": 0,
+          "y": 0
+        },
+        {
+          "id": "C3",
+          "ab": "10",
+          "force": null,
+          "m": 0,
+          "y": 0
+        },
+        {
+          "id": "C4",
+          "ab": "11",
+          "force": null,
+          "m": 1,
+          "y": 1
+        }
+      ],
+      "query": {
+        "ab": "11",
+        "force": 0
+      }
+    },
+    "observations": [
+      {
+        "id": "Trial1",
+        "ab": "11",
+        "force": 0,
+        "m": 0,
+        "y": 0
+      }
+    ],
+    "pair": [
+      "Direct",
+      "Compact"
+    ],
+    "encoding": 22,
+    "study": {
+      "kind": "generated",
+      "task": "predict",
+      "shift": "all",
+      "complete": true
+    }
+  },
+  "start": "Accuracy",
+  "depth": 1,
+  "steps": [],
+  "report": {
+    "world": "M101",
+    "literal": "NaturalM",
+    "claims": [
+      {
+        "id": "NaturalM",
+        "bit": 1
+      }
+    ],
+    "kind": "choice",
+    "action": "SayZero",
+    "rival": "SayOne"
+  },
+  "seen": [
+    "M101"
+  ],
+  "demos": []
+}

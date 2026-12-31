@@ -1,0 +1,33 @@
+# pack time@0.6
+type Event capsule
+
+object Dawn Event
+object Departure Event
+object Arrival Event
+object Switch Event
+object Doors Event
+
+relation before Event Event solid
+
+tell Dawn before Departure
+tell Departure before Arrival
+tell Arrival before Switch
+tell Arrival before Doors
+
+rule order: ?a before ?b & ?b before ?c -> ?a before ?c
+rule reverse: ?a before ?b -> ! ?b before ?a
+action withdrawOrder: ?a before ?b -> remove ?a before ?b
+
+ask Dawn before Arrival
+ask Arrival before Dawn
+
+relation withinWindow Event Event dashed
+value DepartureAt instant 2026-12-31T23:50+00:00
+value ArrivalAt instant 2027-01-01T01:25+01:00
+value TimeLimit duration 40
+value DelayBy duration 10
+calc TravelTime elapsed DepartureAt ArrivalAt
+calc LateArrival shift ArrivalAt DelayBy
+test punctual: TravelTime le TimeLimit -> Departure withinWindow Arrival
+action delay: ?d withinWindow ?a -> set ArrivalAt LateArrival
+ask Departure withinWindow Arrival

@@ -1,0 +1,20 @@
+# pack unknown-dependence@0.6
+type Plan hexagon
+type Cutoff diamond
+object Route Plan
+object Target Cutoff
+relation guaranteed Plan Cutoff solid
+relation impossible Plan Cutoff dashed
+relation underIndependence Plan Cutoff double
+value StartOK probability 0.90
+value RouteOK probability 0.80
+value Threshold probability 0.75
+calc Low bothLower StartOK RouteOK
+calc High bothUpper StartOK RouteOK
+calc Independent independentBoth StartOK RouteOK
+test lower: Low ge Threshold -> support Route guaranteed Target
+test upper: High lt Threshold -> support Route impossible Target
+test model: Independent ge Threshold -> Route underIndependence Target
+ask Route guaranteed Target
+ask Route impossible Target
+ask Route underIndependence Target

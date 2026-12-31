@@ -1,0 +1,10 @@
+lab Short
+agent Ada
+coin Rain 1/3
+coin Cold 1/2
+ask Both Rain & Cold
+ask Still Rain & Cold given Cold
+
+validate Small
+expect Rate Both eq 1/6
+justify Conditional Still

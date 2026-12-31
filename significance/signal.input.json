@@ -1,0 +1,105 @@
+{
+  "scene": {
+    "id": "Signal",
+    "features": [
+      {
+        "id": "North",
+        "cost": 1
+      },
+      {
+        "id": "South",
+        "cost": 1
+      }
+    ],
+    "actions": [
+      "Match",
+      "Differ"
+    ],
+    "outcomes": [
+      "Hit",
+      "Miss",
+      "OtherHit",
+      "OtherMiss"
+    ],
+    "worlds": [
+      {
+        "id": "W00",
+        "weight": 1,
+        "bits": "00",
+        "results": [
+          "Hit",
+          "Miss"
+        ]
+      },
+      {
+        "id": "W01",
+        "weight": 1,
+        "bits": "01",
+        "results": [
+          "OtherMiss",
+          "OtherHit"
+        ]
+      },
+      {
+        "id": "W10",
+        "weight": 1,
+        "bits": "10",
+        "results": [
+          "Miss",
+          "Hit"
+        ]
+      },
+      {
+        "id": "W11",
+        "weight": 1,
+        "bits": "11",
+        "results": [
+          "OtherHit",
+          "OtherMiss"
+        ]
+      }
+    ],
+    "goals": [
+      {
+        "id": "Parity",
+        "scores": [
+          10,
+          0,
+          10,
+          0
+        ]
+      },
+      {
+        "id": "Pattern",
+        "scores": [
+          8,
+          0,
+          0,
+          8
+        ]
+      }
+    ]
+  },
+  "origin": null,
+  "start": "Parity",
+  "depth": 2,
+  "steps": [],
+  "report": {
+    "world": "W10",
+    "literal": "North",
+    "claims": [
+      {
+        "id": "North",
+        "bit": 1
+      }
+    ],
+    "kind": "choice",
+    "action": "Match",
+    "rival": "Differ"
+  },
+  "seen": [
+    "W00",
+    "W11"
+  ],
+  "demos": []
+}

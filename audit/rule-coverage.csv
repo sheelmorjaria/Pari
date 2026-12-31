@@ -1,0 +1,33 @@
+pack,rule,templates,pattern
+gallery,exhibit,chain,template
+gallery,artworkCredit,inverse,template
+gallery,routeFromRoom,chain,template
+rail-network,start,implication,template
+rail-network,railPath,guarded,template
+workshop,qualify,implication,template
+workshop,stop,exclusive,template
+workshop,releaseBatch,,custom
+festival,order,transitive chain,template
+festival,reverse,negativeInverse,template
+festival,staffEvent,commonTarget,template
+greenhouse,nest,guarded,template
+greenhouse,houseLocation,chain,template
+parcel-delivery,locate,chain,template
+tool-lending,custody,implication,template
+tool-lending,optionAt,chain,template
+editorial-review,permit,implication,template
+editorial-review,publishCredit,targetWitness,template
+editorial-review,printingSite,chain,template
+containment,nest,guarded,template
+hierarchy,directLead,implication,template
+hierarchy,leadChain,guarded,template
+time,order,transitive chain,template
+time,reverse,negativeInverse,template
+causality,precedence,implication,template
+probability-bands,handling,chain,template
+intention,plan,implication,template
+abstraction,generalise,chain,template
+event-roles,receive,openSource,template
+event-roles,handover,commonSource,template
+event-roles,receivedCategory,chain,template
+couriers,assign,commonTarget,template

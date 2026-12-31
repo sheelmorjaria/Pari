@@ -1,0 +1,12 @@
+concept RaiCol = Rain & Cold
+
+lab Short
+agent Ada
+coin Rain 1/3
+coin Cold 1/2
+ask Both RaiCol
+ask Still RaiCol given Cold
+
+validate Small
+expect Rate Both eq 1/6
+justify Conditional Still

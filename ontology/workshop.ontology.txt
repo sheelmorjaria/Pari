@@ -1,0 +1,14 @@
+concept Safe = Powered & !Fault
+concept Open = Safe & Permit
+
+lab Workshop
+agent Vale
+coin Powered 1/2
+coin Fault 1/4
+coin Permit 1/2
+ask Ready Safe
+ask Entry Open
+
+validate Workshop
+expect Rate Entry eq 3/16
+invariant NoFault Powered & !Fault & Permit -> !Fault

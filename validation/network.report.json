@@ -1,0 +1,262 @@
+{
+  "format": "Pari validation 0.9",
+  "name": "Messages",
+  "title": "Network",
+  "mode": "lab",
+  "domain": "all",
+  "ok": true,
+  "status": "pass",
+  "text": "lab Messages\nagent Noor\nagent Bea\nagent Ivo\nprior Noor Rate 1 1\nprior Bea Rate 2 2\nprior Ivo Rate 1 3\nsample Dock Noor Rate 8 2\nsample Ferry Bea Rate 2 3\nsend Noor Bea Dock\nsend Bea Ivo Dock\nsend Noor Ivo Dock\nsend Bea Ivo Ferry\ntrust Bea Noor\ntrust Ivo Noor\ntrust Ivo Bea\ncoin Ready $Rate\nask Departure Ready\ndecide Sail Departure ge 2/3\n\nvalidate Network\nfor Noor expect First Departure eq 3/4\nfor Bea expect Second Departure eq 12/19\nfor Ivo expect Third Departure eq 11/19\njustify Origin Departure",
+  "runs": [
+    {
+      "agent": "Noor",
+      "status": "pass",
+      "verified": true,
+      "admissible": 2,
+      "retained": 2,
+      "mean": {},
+      "evidenceMass": "1",
+      "checks": [
+        {
+          "id": "First",
+          "op": "expect",
+          "statement": "for Noor expect First Departure eq 3/4",
+          "status": "pass",
+          "message": "Departure = 3/4.",
+          "witness": null,
+          "tests": 0
+        },
+        {
+          "id": "Origin",
+          "op": "justify",
+          "statement": "justify Origin Departure",
+          "status": "pass",
+          "message": "Departure uses 1 of 2 cases. Matched mass 3/4 divided by eligible mass 1 gives 3/4.",
+          "witness": null,
+          "tests": 2
+        }
+      ],
+      "queries": [
+        {
+          "id": "Departure",
+          "formula": "Ready",
+          "condition": null,
+          "p": "3/4",
+          "count": 2,
+          "yes": 1,
+          "numerator": "3/4",
+          "denominator": "1",
+          "examples": [
+            "C2"
+          ],
+          "verified": true
+        }
+      ],
+      "decisions": [
+        {
+          "id": "Sail",
+          "question": "Departure",
+          "op": "ge",
+          "target": "2/3",
+          "answer": true
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "agent": "Bea",
+      "status": "pass",
+      "verified": true,
+      "admissible": 2,
+      "retained": 2,
+      "mean": {},
+      "evidenceMass": "1",
+      "checks": [
+        {
+          "id": "Second",
+          "op": "expect",
+          "statement": "for Bea expect Second Departure eq 12/19",
+          "status": "pass",
+          "message": "Departure = 12/19.",
+          "witness": null,
+          "tests": 0
+        },
+        {
+          "id": "Origin",
+          "op": "justify",
+          "statement": "justify Origin Departure",
+          "status": "pass",
+          "message": "Departure uses 1 of 2 cases. Matched mass 12/19 divided by eligible mass 1 gives 12/19.",
+          "witness": null,
+          "tests": 2
+        }
+      ],
+      "queries": [
+        {
+          "id": "Departure",
+          "formula": "Ready",
+          "condition": null,
+          "p": "12/19",
+          "count": 2,
+          "yes": 1,
+          "numerator": "12/19",
+          "denominator": "1",
+          "examples": [
+            "C2"
+          ],
+          "verified": true
+        }
+      ],
+      "decisions": [
+        {
+          "id": "Sail",
+          "question": "Departure",
+          "op": "ge",
+          "target": "2/3",
+          "answer": false
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "agent": "Ivo",
+      "status": "pass",
+      "verified": true,
+      "admissible": 2,
+      "retained": 2,
+      "mean": {},
+      "evidenceMass": "1",
+      "checks": [
+        {
+          "id": "Third",
+          "op": "expect",
+          "statement": "for Ivo expect Third Departure eq 11/19",
+          "status": "pass",
+          "message": "Departure = 11/19.",
+          "witness": null,
+          "tests": 0
+        },
+        {
+          "id": "Origin",
+          "op": "justify",
+          "statement": "justify Origin Departure",
+          "status": "pass",
+          "message": "Departure uses 1 of 2 cases. Matched mass 11/19 divided by eligible mass 1 gives 11/19.",
+          "witness": null,
+          "tests": 2
+        }
+      ],
+      "queries": [
+        {
+          "id": "Departure",
+          "formula": "Ready",
+          "condition": null,
+          "p": "11/19",
+          "count": 2,
+          "yes": 1,
+          "numerator": "11/19",
+          "denominator": "1",
+          "examples": [
+            "C2"
+          ],
+          "verified": true
+        }
+      ],
+      "decisions": [
+        {
+          "id": "Sail",
+          "question": "Departure",
+          "op": "ge",
+          "target": "2/3",
+          "answer": false
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "exchange": {
+    "ledger": [
+      {
+        "agent": "Noor",
+        "parameter": "Rate",
+        "alpha": 1,
+        "beta": 1,
+        "successes": 8,
+        "failures": 2,
+        "ids": [
+          "Dock"
+        ],
+        "mean": "3/4"
+      },
+      {
+        "agent": "Bea",
+        "parameter": "Rate",
+        "alpha": 2,
+        "beta": 2,
+        "successes": 10,
+        "failures": 5,
+        "ids": [
+          "Dock",
+          "Ferry"
+        ],
+        "mean": "12/19"
+      },
+      {
+        "agent": "Ivo",
+        "parameter": "Rate",
+        "alpha": 1,
+        "beta": 3,
+        "successes": 10,
+        "failures": 5,
+        "ids": [
+          "Dock",
+          "Ferry"
+        ],
+        "mean": "11/19"
+      }
+    ],
+    "deliveries": [
+      {
+        "from": "Noor",
+        "to": "Bea",
+        "id": "Dock",
+        "status": "accepted",
+        "path": [
+          "Noor",
+          "Bea"
+        ]
+      },
+      {
+        "from": "Bea",
+        "to": "Ivo",
+        "id": "Dock",
+        "status": "duplicate",
+        "path": [
+          "Noor",
+          "Bea",
+          "Ivo"
+        ]
+      },
+      {
+        "from": "Noor",
+        "to": "Ivo",
+        "id": "Dock",
+        "status": "accepted",
+        "path": [
+          "Noor",
+          "Ivo"
+        ]
+      },
+      {
+        "from": "Bea",
+        "to": "Ivo",
+        "id": "Ferry",
+        "status": "accepted",
+        "path": [
+          "Bea",
+          "Ivo"
+        ]
+      }
+    ]
+  }
+}

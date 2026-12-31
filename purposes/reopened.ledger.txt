@@ -1,0 +1,11 @@
+features Reserve Cargo Crew
+target Riders floor 4
+learn L1 0 1 1 -> 0
+learn L2 1 3 2 -> 5
+learn L3 0 2 2 -> 0
+learn L4 2 4 4 -> 6
+learn K1 1 1 2 -> 5
+learn K2 0 1 1 -> 0
+learn K3 2 4 4 -> 6
+learn K4 1 3 3 -> 5
+learn K5 1 1 0 -> 0

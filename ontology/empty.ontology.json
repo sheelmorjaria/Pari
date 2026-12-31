@@ -1,0 +1,203 @@
+{
+  "format": "Pari 0.12 ontology",
+  "source": "lab Unique\nagent Ada\ncoin Rain 1/3\ncoin Wind 1/2\nask Any Rain | Wind\n\nvalidate Small\ninvariant Repetition Rain | Wind -> Rain | Wind\nexpect Rate Any eq 2/3",
+  "limit": 16,
+  "prune": false,
+  "csv": null,
+  "expanded": "lab Unique\nagent Ada\ncoin Rain 1/3\ncoin Wind 1/2\nask Any Rain | Wind\n\nvalidate Small\ninvariant Repetition Rain | Wind -> Rain | Wind\nexpect Rate Any eq 2/3",
+  "text": "lab Unique\nagent Ada\ncoin Rain 1/3\ncoin Wind 1/2\nask Any Rain | Wind\n\nvalidate Small\ninvariant Repetition Rain | Wind -> Rain | Wind\nexpect Rate Any eq 2/3",
+  "history": [
+    {
+      "index": 0,
+      "action": "source",
+      "changed": [],
+      "terms": 0,
+      "depth": 0,
+      "classes": 0,
+      "edges": 0,
+      "nodes": 31,
+      "saved": 0,
+      "bytes": 155,
+      "marks": 44,
+      "worlds": 1,
+      "comparisons": 0,
+      "status": "pass",
+      "errors": null,
+      "baseline": null
+    }
+  ],
+  "review": {
+    "measures": [
+      "nodes",
+      "bytes",
+      "marks"
+    ],
+    "frontier": [
+      0
+    ],
+    "minimum": {
+      "nodes": 31,
+      "bytes": 155,
+      "marks": 44
+    },
+    "earliestBest": null
+  },
+  "growth": {
+    "rounds": 0,
+    "limit": 16,
+    "prune": false,
+    "blocked": false,
+    "more": false,
+    "retired": 0
+  },
+  "archive": [],
+  "nodes": [],
+  "meaning": {
+    "inputs": [],
+    "worlds": 1,
+    "classes": [],
+    "edges": [],
+    "pairs": []
+  },
+  "quotient": {
+    "tree": [
+      [
+        "lab",
+        "Unique"
+      ],
+      [
+        "agent",
+        "Ada"
+      ],
+      [
+        "coin",
+        "Rain",
+        "1/3"
+      ],
+      [
+        "coin",
+        "Wind",
+        "1/2"
+      ],
+      [
+        "ask",
+        "Any",
+        [
+          "or",
+          "Rain",
+          "Wind"
+        ]
+      ],
+      [
+        "validate",
+        "Small"
+      ],
+      [
+        "invariant",
+        "Repetition",
+        [
+          "implies",
+          [
+            "or",
+            "Rain",
+            "Wind"
+          ],
+          [
+            "or",
+            "Rain",
+            "Wind"
+          ]
+        ]
+      ],
+      [
+        "expect",
+        "Rate",
+        [
+          "eq",
+          "Any",
+          "2/3"
+        ]
+      ]
+    ],
+    "defs": [],
+    "removed": [],
+    "patches": []
+  },
+  "proof": {
+    "grammar": true,
+    "geometry": true,
+    "symbols": true,
+    "expansion": true,
+    "report": true,
+    "ledger": true,
+    "comparisons": 0
+  },
+  "checks": {
+    "format": "Pari validation 0.9",
+    "name": "Unique",
+    "title": "Small",
+    "mode": "lab",
+    "domain": "all",
+    "ok": true,
+    "status": "pass",
+    "text": "lab Unique\nagent Ada\ncoin Rain 1/3\ncoin Wind 1/2\nask Any Rain | Wind\n\nvalidate Small\ninvariant Repetition Rain | Wind -> Rain | Wind\nexpect Rate Any eq 2/3",
+    "runs": [
+      {
+        "agent": "Ada",
+        "status": "pass",
+        "verified": true,
+        "admissible": 4,
+        "retained": 4,
+        "mean": {},
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "Repetition",
+            "op": "invariant",
+            "statement": "invariant Repetition Rain | Wind -> Rain | Wind",
+            "status": "pass",
+            "message": "All 4 cases agree.",
+            "witness": null,
+            "tests": 4
+          },
+          {
+            "id": "Rate",
+            "op": "expect",
+            "statement": "expect Rate Any eq 2/3",
+            "status": "pass",
+            "message": "Any = 2/3.",
+            "witness": null,
+            "tests": 0
+          }
+        ],
+        "queries": [
+          {
+            "id": "Any",
+            "formula": "Rain | Wind",
+            "condition": null,
+            "p": "2/3",
+            "count": 4,
+            "yes": 3,
+            "numerator": "2/3",
+            "denominator": "1",
+            "examples": [
+              "C2",
+              "C3",
+              "C4"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      }
+    ],
+    "exchange": {
+      "ledger": [],
+      "deliveries": []
+    }
+  },
+  "forecastVocabulary": [],
+  "evidence": null,
+  "versions": []
+}

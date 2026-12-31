@@ -1,0 +1,11 @@
+concept IsNoPusPulOrPusNoPul = !Push & Pull | Push & !Pull
+
+lab PariSpace
+agent PariAgent
+coin Push 1/2
+coin Pull 1/2
+coin Upper 1/2
+ask PariRead1 IsNoPusPulOrPusNoPul
+
+validate PariTruth
+equivalent PariCheck1 !Push & Pull | Push & !Pull == !Push & Pull | Push & !Pull

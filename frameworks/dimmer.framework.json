@@ -1,0 +1,904 @@
+{
+  "format": "Pari 0.15 framework review",
+  "csv": "id,phase,source,base.Lamp,degree\nS1,study,First,0,1/4\nS2,study,First,1,3/4\nS3,choose,Second,0,1/4\nS4,choose,Second,1,3/4\nS5,check,Third,0,1/4\nS6,check,Third,1,3/4\nS7,repeat,Fourth,0,1/4\nS8,repeat,Fourth,1,3/4",
+  "origin": null,
+  "manifest": {
+    "generation": 1,
+    "probe": null,
+    "selected": "F2",
+    "baseline": "F1",
+    "ids": {
+      "study": [
+        "S1",
+        "S2"
+      ],
+      "choose": [
+        "S3",
+        "S4"
+      ],
+      "check": [
+        "S5",
+        "S6"
+      ],
+      "repeat": [
+        "S7",
+        "S8"
+      ]
+    },
+    "prior": null
+  },
+  "discovery": {
+    "axes": {
+      "defs": [],
+      "trials": [],
+      "aliases": [],
+      "separations": [],
+      "againstBase": [],
+      "cuts": [],
+      "limits": {
+        "rows": 512,
+        "fields": 5,
+        "channels": 3,
+        "perNumeric": 5,
+        "max": 99999
+      }
+    },
+    "candidates": [
+      {
+        "id": "F1",
+        "frame": {
+          "model": {
+            "task": "degree",
+            "kind": "binary",
+            "axes": [
+              {
+                "name": "Lamp",
+                "role": "base"
+              }
+            ],
+            "values": [
+              "0",
+              "1"
+            ]
+          },
+          "defs": []
+        },
+        "cells": 2,
+        "bytes": 40,
+        "study": {
+          "loss": "1/16",
+          "count": 2,
+          "covered": 2,
+          "smallest": 1,
+          "imperfect": 2
+        }
+      },
+      {
+        "id": "F2",
+        "frame": {
+          "model": {
+            "task": "degree",
+            "kind": "grade",
+            "axes": [
+              {
+                "name": "Lamp",
+                "role": "base"
+              }
+            ],
+            "values": [
+              "1/4",
+              "3/4"
+            ]
+          },
+          "defs": []
+        },
+        "cells": 2,
+        "bytes": 43,
+        "study": {
+          "loss": "0",
+          "count": 2,
+          "covered": 2,
+          "smallest": 1,
+          "imperfect": 0
+        }
+      }
+    ],
+    "skipped": []
+  },
+  "choice": {
+    "phase": "choose",
+    "winner": "F2",
+    "ranking": [
+      "F2",
+      "F1"
+    ],
+    "ties": [
+      "F2"
+    ],
+    "ambiguity": null,
+    "frontier": [
+      "F2",
+      "F1"
+    ],
+    "scores": [
+      {
+        "loss": "1/16",
+        "count": 2,
+        "covered": 2,
+        "smallest": 1,
+        "imperfect": 2
+      },
+      {
+        "loss": "0",
+        "count": 2,
+        "covered": 2,
+        "smallest": 1,
+        "imperfect": 0
+      }
+    ]
+  },
+  "scores": [
+    {
+      "id": "F1",
+      "study": {
+        "loss": "1/16",
+        "count": 2,
+        "covered": 2,
+        "smallest": 1,
+        "imperfect": 2
+      },
+      "choose": {
+        "loss": "1/16",
+        "count": 2,
+        "covered": 2,
+        "smallest": 1,
+        "imperfect": 2
+      },
+      "check": {
+        "loss": "1/16",
+        "count": 2,
+        "covered": 2,
+        "smallest": 1,
+        "imperfect": 2
+      },
+      "repeat": {
+        "loss": "1/16",
+        "count": 2,
+        "covered": 2,
+        "smallest": 1,
+        "imperfect": 2
+      }
+    },
+    {
+      "id": "F2",
+      "study": {
+        "loss": "0",
+        "count": 2,
+        "covered": 2,
+        "smallest": 1,
+        "imperfect": 0
+      },
+      "choose": {
+        "loss": "0",
+        "count": 2,
+        "covered": 2,
+        "smallest": 1,
+        "imperfect": 0
+      },
+      "check": {
+        "loss": "0",
+        "count": 2,
+        "covered": 2,
+        "smallest": 1,
+        "imperfect": 0
+      },
+      "repeat": {
+        "loss": "0",
+        "count": 2,
+        "covered": 2,
+        "smallest": 1,
+        "imperfect": 0
+      }
+    }
+  ],
+  "verdict": {
+    "state": "generalise",
+    "accepted": true,
+    "reason": "The frozen candidate improved on the binary baseline in all four panels. No alternative beat it on either later panel.",
+    "panels": [
+      {
+        "phase": "study",
+        "sources": [
+          "First"
+        ],
+        "before": {
+          "loss": "1/16",
+          "count": 2,
+          "covered": 2,
+          "smallest": 1,
+          "imperfect": 2
+        },
+        "after": {
+          "loss": "0",
+          "count": 2,
+          "covered": 2,
+          "smallest": 1,
+          "imperfect": 0
+        },
+        "constant": {
+          "loss": "1/16",
+          "count": 2,
+          "covered": 2,
+          "smallest": 1,
+          "imperfect": 2
+        },
+        "gaps": [],
+        "better": -1,
+        "beaten": null,
+        "detail": [
+          {
+            "key": "0",
+            "n": 1,
+            "mean": "1/4",
+            "forecast": "1/4",
+            "ids": [
+              "S1"
+            ],
+            "conflict": null
+          },
+          {
+            "key": "1",
+            "n": 1,
+            "mean": "3/4",
+            "forecast": "3/4",
+            "ids": [
+              "S2"
+            ],
+            "conflict": null
+          }
+        ],
+        "first": null
+      },
+      {
+        "phase": "choose",
+        "sources": [
+          "Second"
+        ],
+        "before": {
+          "loss": "1/16",
+          "count": 2,
+          "covered": 2,
+          "smallest": 1,
+          "imperfect": 2
+        },
+        "after": {
+          "loss": "0",
+          "count": 2,
+          "covered": 2,
+          "smallest": 1,
+          "imperfect": 0
+        },
+        "constant": {
+          "loss": "1/16",
+          "count": 2,
+          "covered": 2,
+          "smallest": 1,
+          "imperfect": 2
+        },
+        "gaps": [],
+        "better": -1,
+        "beaten": null,
+        "detail": [
+          {
+            "key": "0",
+            "n": 1,
+            "mean": "1/4",
+            "forecast": "1/4",
+            "ids": [
+              "S3"
+            ],
+            "conflict": null
+          },
+          {
+            "key": "1",
+            "n": 1,
+            "mean": "3/4",
+            "forecast": "3/4",
+            "ids": [
+              "S4"
+            ],
+            "conflict": null
+          }
+        ],
+        "first": null
+      },
+      {
+        "phase": "check",
+        "sources": [
+          "Third"
+        ],
+        "before": {
+          "loss": "1/16",
+          "count": 2,
+          "covered": 2,
+          "smallest": 1,
+          "imperfect": 2
+        },
+        "after": {
+          "loss": "0",
+          "count": 2,
+          "covered": 2,
+          "smallest": 1,
+          "imperfect": 0
+        },
+        "constant": {
+          "loss": "1/16",
+          "count": 2,
+          "covered": 2,
+          "smallest": 1,
+          "imperfect": 2
+        },
+        "gaps": [],
+        "better": -1,
+        "beaten": null,
+        "detail": [
+          {
+            "key": "0",
+            "n": 1,
+            "mean": "1/4",
+            "forecast": "1/4",
+            "ids": [
+              "S5"
+            ],
+            "conflict": null
+          },
+          {
+            "key": "1",
+            "n": 1,
+            "mean": "3/4",
+            "forecast": "3/4",
+            "ids": [
+              "S6"
+            ],
+            "conflict": null
+          }
+        ],
+        "first": null
+      },
+      {
+        "phase": "repeat",
+        "sources": [
+          "Fourth"
+        ],
+        "before": {
+          "loss": "1/16",
+          "count": 2,
+          "covered": 2,
+          "smallest": 1,
+          "imperfect": 2
+        },
+        "after": {
+          "loss": "0",
+          "count": 2,
+          "covered": 2,
+          "smallest": 1,
+          "imperfect": 0
+        },
+        "constant": {
+          "loss": "1/16",
+          "count": 2,
+          "covered": 2,
+          "smallest": 1,
+          "imperfect": 2
+        },
+        "gaps": [],
+        "better": -1,
+        "beaten": null,
+        "detail": [
+          {
+            "key": "0",
+            "n": 1,
+            "mean": "1/4",
+            "forecast": "1/4",
+            "ids": [
+              "S7"
+            ],
+            "conflict": null
+          },
+          {
+            "key": "1",
+            "n": 1,
+            "mean": "3/4",
+            "forecast": "3/4",
+            "ids": [
+              "S8"
+            ],
+            "conflict": null
+          }
+        ],
+        "first": null
+      }
+    ],
+    "shared": [],
+    "mean": "1/2"
+  },
+  "forms": {
+    "text": "frame degree grade\nbase Lamp\nvalues 1/4 3/4",
+    "matrix": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"690\" height=\"399\" viewBox=\"0 0 690 399\"><rect width=\"690\" height=\"399\" fill=\"#f2f6ef\"/><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"690\" height=\"325\" viewBox=\"0 0 690 325\" role=\"img\" aria-label=\"Framework diagram\"><rect x=\"1\" y=\"1\" width=\"688\" height=\"323\" rx=\"15\" stroke=\"#bdcec4\" fill=\"#fbfaf5\"/><rect x=\"0\" y=\"0\" width=\"690\" height=\"62\" rx=\"15\" stroke=\"none\" fill=\"#113e36\"/><rect x=\"0\" y=\"34\" width=\"690\" height=\"28\" rx=\"0\" stroke=\"none\" fill=\"#113e36\"/><text x=\"24\" y=\"37\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#bceacb\" letter-spacing=\"1.35\">MATRIX</text><rect x=\"112\" y=\"15\" width=\"1\" height=\"32\" rx=\"0\" stroke=\"none\" fill=\"#75a599\"/><text x=\"132\" y=\"39\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"21\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#ffffff\" letter-spacing=\"0\">Measured degree</text><text x=\"668\" y=\"37\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"normal\" text-anchor=\"end\" fill=\"#bceacb\" letter-spacing=\"0\">Select the input row</text><rect x=\"20\" y=\"82\" width=\"186\" height=\"221\" rx=\"10\" stroke=\"none\" fill=\"#e7f2e9\"/><text x=\"38\" y=\"110\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#006751\" letter-spacing=\"1.35\">ROW BITS</text><g transform=\"translate(48 144)\"><polygon points=\"-8,-8 8,-8 8,8 -8,8\" fill=\"#006751\"/><text x=\"21\" y=\"-1\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">Lamp</text><text x=\"21\" y=\"19\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#006751\" letter-spacing=\"1.35\">BASE</text></g><rect x=\"285\" y=\"90.5\" width=\"378\" height=\"36\" rx=\"8\" stroke=\"none\" fill=\"#e7f2e9\"/><text x=\"474\" y=\"113.5\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#006751\" letter-spacing=\"1.35\">OUTPUT</text><rect x=\"216\" y=\"138.5\" width=\"56\" height=\"74\" rx=\"9\" stroke=\"none\" fill=\"#113e36\"/><text x=\"244\" y=\"181.5\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ffffff\" letter-spacing=\"0\">0</text><g transform=\"translate(474 175.5)\"><rect x=\"-189\" y=\"-37\" width=\"378\" height=\"74\" rx=\"9\" stroke=\"#d2dfd7\" fill=\"#ffffff\"/><rect x=\"-48\" y=\"-7\" width=\"52\" height=\"14\" rx=\"2\" stroke=\"none\" fill=\"#eadccd\"/><rect x=\"-48\" y=\"-7\" width=\"13.000000\" height=\"14\" rx=\"1\" stroke=\"none\" fill=\"#a04218\"/><path d=\"M -48 -10 v 20 M 4 -10 v 20\" fill=\"none\" stroke=\"#975b39\" stroke-width=\"1.6\"/><text x=\"22\" y=\"6\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">1/4</text></g><rect x=\"216\" y=\"220.5\" width=\"56\" height=\"74\" rx=\"9\" stroke=\"none\" fill=\"#113e36\"/><text x=\"244\" y=\"263.5\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ffffff\" letter-spacing=\"0\">1</text><g transform=\"translate(474 257.5)\"><rect x=\"-189\" y=\"-37\" width=\"378\" height=\"74\" rx=\"9\" stroke=\"#d2dfd7\" fill=\"#ffffff\"/><rect x=\"-48\" y=\"-7\" width=\"52\" height=\"14\" rx=\"2\" stroke=\"none\" fill=\"#eadccd\"/><rect x=\"-48\" y=\"-7\" width=\"39.000000\" height=\"14\" rx=\"1\" stroke=\"none\" fill=\"#a04218\"/><path d=\"M -48 -10 v 20 M 4 -10 v 20\" fill=\"none\" stroke=\"#975b39\" stroke-width=\"1.6\"/><text x=\"22\" y=\"6\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">3/4</text></g></svg><g><text x=\"22\" y=\"349\" fill=\"#506a63\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"bold\" letter-spacing=\"1.5\">MEASUREMENT KEY · SOURCE ORDER</text><text x=\"22\" y=\"374\" fill=\"#154b41\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\">base Lamp</text></g></svg>",
+      "order": [
+        "Lamp"
+      ],
+      "tried": 1,
+      "initial": 1,
+      "changes": 1,
+      "steps": 1,
+      "jump": 0.5,
+      "checks": 2
+    },
+    "tree": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"660\" height=\"410\" viewBox=\"0 0 660 410\"><rect width=\"660\" height=\"410\" fill=\"#f2f6ef\"/><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"660\" height=\"336\" viewBox=\"0 0 660 336\" role=\"img\" aria-label=\"Framework diagram\"><rect x=\"1\" y=\"1\" width=\"658\" height=\"334\" rx=\"15\" stroke=\"#bdcec4\" fill=\"#fbfaf5\"/><rect x=\"0\" y=\"0\" width=\"660\" height=\"62\" rx=\"15\" stroke=\"none\" fill=\"#113e36\"/><rect x=\"0\" y=\"34\" width=\"660\" height=\"28\" rx=\"0\" stroke=\"none\" fill=\"#113e36\"/><text x=\"24\" y=\"37\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#bceacb\" letter-spacing=\"1.35\">TREE</text><rect x=\"112\" y=\"15\" width=\"1\" height=\"32\" rx=\"0\" stroke=\"none\" fill=\"#75a599\"/><text x=\"132\" y=\"39\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"21\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#ffffff\" letter-spacing=\"0\">Measured degree</text><text x=\"638\" y=\"37\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"normal\" text-anchor=\"end\" fill=\"#bceacb\" letter-spacing=\"0\">Upper branch 0   /   Lower branch 1</text><rect x=\"28\" y=\"77\" width=\"462\" height=\"82\" rx=\"9\" stroke=\"none\" fill=\"#e7f2e9\"/><g transform=\"translate(259 94)\"><polygon points=\"-8,-8 8,-8 8,8 -8,8\" fill=\"#006751\"/><text x=\"0\" y=\"32\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#113e36\" letter-spacing=\"0\">Lamp</text><text x=\"0\" y=\"56\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#006751\" letter-spacing=\"1.35\">BASE</text></g><path d=\"M 259 165 V 316\" fill=\"none\" stroke=\"#ccdcd1\" stroke-width=\"1\" stroke-dasharray=\"3 6\"/><text x=\"565\" y=\"124\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#006751\" letter-spacing=\"1.35\">OUTPUT</text><path d=\"M 259 245 C 366 245 366 209 473 209 H 494\" fill=\"none\" stroke=\"#709a87\" stroke-width=\"2.4\"/><path d=\"M 259 245 C 366 245 366 281 473 281 H 494\" fill=\"none\" stroke=\"#006751\" stroke-width=\"2.4\"/><circle cx=\"259\" cy=\"245\" r=\"5\" fill=\"#113e36\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"473\" cy=\"209\" r=\"10\" fill=\"#ffffff\" stroke=\"#006751\" stroke-width=\"1.5\"/><text x=\"473\" y=\"214\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#006751\" letter-spacing=\"0\">0</text><circle cx=\"473\" cy=\"281\" r=\"10\" fill=\"#006751\" stroke=\"#006751\" stroke-width=\"1.5\"/><text x=\"473\" y=\"286\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ffffff\" letter-spacing=\"0\">1</text><g transform=\"translate(565 209)\"><rect x=\"-71\" y=\"-33\" width=\"142\" height=\"66\" rx=\"9\" stroke=\"#d2dfd7\" fill=\"#ffffff\"/><rect x=\"-48\" y=\"-7\" width=\"52\" height=\"14\" rx=\"2\" stroke=\"none\" fill=\"#eadccd\"/><rect x=\"-48\" y=\"-7\" width=\"13.000000\" height=\"14\" rx=\"1\" stroke=\"none\" fill=\"#a04218\"/><path d=\"M -48 -10 v 20 M 4 -10 v 20\" fill=\"none\" stroke=\"#975b39\" stroke-width=\"1.6\"/><text x=\"22\" y=\"6\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">1/4</text></g><g transform=\"translate(565 281)\"><rect x=\"-71\" y=\"-33\" width=\"142\" height=\"66\" rx=\"9\" stroke=\"#d2dfd7\" fill=\"#ffffff\"/><rect x=\"-48\" y=\"-7\" width=\"52\" height=\"14\" rx=\"2\" stroke=\"none\" fill=\"#eadccd\"/><rect x=\"-48\" y=\"-7\" width=\"39.000000\" height=\"14\" rx=\"1\" stroke=\"none\" fill=\"#a04218\"/><path d=\"M -48 -10 v 20 M 4 -10 v 20\" fill=\"none\" stroke=\"#975b39\" stroke-width=\"1.6\"/><text x=\"22\" y=\"6\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">3/4</text></g></svg><g><text x=\"22\" y=\"360\" fill=\"#506a63\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"bold\" letter-spacing=\"1.5\">MEASUREMENT KEY · SOURCE ORDER</text><text x=\"22\" y=\"385\" fill=\"#154b41\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\">base Lamp</text></g></svg>",
+      "order": [
+        "Lamp"
+      ],
+      "tried": 1,
+      "initial": 1,
+      "changes": 1,
+      "steps": 1,
+      "jump": 0.5,
+      "checks": 2
+    }
+  },
+  "translations": {
+    "validity": {
+      "axes": [
+        {
+          "name": "Lamp",
+          "role": "base"
+        }
+      ],
+      "rows": [
+        {
+          "key": "0",
+          "v": {
+            "Lamp": 0
+          },
+          "from": "0",
+          "to": "1/4",
+          "same": false,
+          "fromDecision": 0,
+          "toDecision": 0,
+          "decisionSame": true,
+          "error": "1/4"
+        },
+        {
+          "key": "1",
+          "v": {
+            "Lamp": 1
+          },
+          "from": "1",
+          "to": "3/4",
+          "same": false,
+          "fromDecision": 1,
+          "toDecision": 1,
+          "decisionSame": true,
+          "error": "1/4"
+        }
+      ],
+      "total": 2,
+      "same": 0,
+      "changed": 2,
+      "decisionSame": 2,
+      "decisionChanged": 0,
+      "exact": false,
+      "decisionExact": true,
+      "valid": {
+        "count": 0,
+        "formula": "never",
+        "cubes": []
+      },
+      "decisionValid": {
+        "count": 2,
+        "formula": "always",
+        "cubes": [
+          {
+            "pattern": "*",
+            "formula": "always",
+            "count": 2
+          }
+        ]
+      },
+      "lost": {
+        "count": 2,
+        "formula": "always",
+        "cubes": [
+          {
+            "pattern": "*",
+            "formula": "always",
+            "count": 2
+          }
+        ]
+      },
+      "decisionLost": {
+        "count": 0,
+        "formula": "never",
+        "cubes": []
+      },
+      "first": {
+        "key": "0",
+        "v": {
+          "Lamp": 0
+        },
+        "from": "0",
+        "to": "1/4",
+        "same": false,
+        "fromDecision": 0,
+        "toDecision": 0,
+        "decisionSame": true,
+        "error": "1/4"
+      },
+      "firstDecision": null,
+      "mae": "1/4",
+      "mse": "1/16",
+      "maxError": "1/4"
+    },
+    "projection": {
+      "model": {
+        "task": "degree",
+        "kind": "binary",
+        "axes": [
+          {
+            "name": "Lamp",
+            "role": "base"
+          }
+        ],
+        "values": [
+          "0",
+          "1"
+        ]
+      },
+      "report": {
+        "axes": [
+          {
+            "name": "Lamp",
+            "role": "base"
+          }
+        ],
+        "rows": [
+          {
+            "key": "0",
+            "v": {
+              "Lamp": 0
+            },
+            "from": "1/4",
+            "to": "0",
+            "same": false,
+            "fromDecision": 0,
+            "toDecision": 0,
+            "decisionSame": true,
+            "error": "1/4"
+          },
+          {
+            "key": "1",
+            "v": {
+              "Lamp": 1
+            },
+            "from": "3/4",
+            "to": "1",
+            "same": false,
+            "fromDecision": 1,
+            "toDecision": 1,
+            "decisionSame": true,
+            "error": "1/4"
+          }
+        ],
+        "total": 2,
+        "same": 0,
+        "changed": 2,
+        "decisionSame": 2,
+        "decisionChanged": 0,
+        "exact": false,
+        "decisionExact": true,
+        "valid": {
+          "count": 0,
+          "formula": "never",
+          "cubes": []
+        },
+        "decisionValid": {
+          "count": 2,
+          "formula": "always",
+          "cubes": [
+            {
+              "pattern": "*",
+              "formula": "always",
+              "count": 2
+            }
+          ]
+        },
+        "lost": {
+          "count": 2,
+          "formula": "always",
+          "cubes": [
+            {
+              "pattern": "*",
+              "formula": "always",
+              "count": 2
+            }
+          ]
+        },
+        "decisionLost": {
+          "count": 0,
+          "formula": "never",
+          "cubes": []
+        },
+        "first": {
+          "key": "0",
+          "v": {
+            "Lamp": 0
+          },
+          "from": "1/4",
+          "to": "0",
+          "same": false,
+          "fromDecision": 0,
+          "toDecision": 0,
+          "decisionSame": true,
+          "error": "1/4"
+        },
+        "firstDecision": null,
+        "mae": "1/4",
+        "mse": "1/16",
+        "maxError": "1/4"
+      },
+      "cells": [
+        {
+          "key": "0",
+          "source": [
+            "0"
+          ],
+          "mean": "1/4",
+          "value": "0",
+          "mixed": false,
+          "rounded": true
+        },
+        {
+          "key": "1",
+          "source": [
+            "1"
+          ],
+          "mean": "3/4",
+          "value": "1",
+          "mixed": false,
+          "rounded": true
+        }
+      ],
+      "removed": [],
+      "added": [],
+      "mixed": 0,
+      "rounded": 2,
+      "lossless": false,
+      "decisionLossless": true,
+      "averagingMse": "0",
+      "roundingMse": "1/16"
+    },
+    "lift": {
+      "model": {
+        "task": "degree",
+        "kind": "grade",
+        "axes": [
+          {
+            "name": "Lamp",
+            "role": "base"
+          }
+        ],
+        "values": [
+          "0",
+          "1"
+        ]
+      },
+      "report": {
+        "axes": [
+          {
+            "name": "Lamp",
+            "role": "base"
+          }
+        ],
+        "rows": [
+          {
+            "key": "0",
+            "v": {
+              "Lamp": 0
+            },
+            "from": "0",
+            "to": "0",
+            "same": true,
+            "fromDecision": 0,
+            "toDecision": 0,
+            "decisionSame": true,
+            "error": "0"
+          },
+          {
+            "key": "1",
+            "v": {
+              "Lamp": 1
+            },
+            "from": "1",
+            "to": "1",
+            "same": true,
+            "fromDecision": 1,
+            "toDecision": 1,
+            "decisionSame": true,
+            "error": "0"
+          }
+        ],
+        "total": 2,
+        "same": 2,
+        "changed": 0,
+        "decisionSame": 2,
+        "decisionChanged": 0,
+        "exact": true,
+        "decisionExact": true,
+        "valid": {
+          "count": 2,
+          "formula": "always",
+          "cubes": [
+            {
+              "pattern": "*",
+              "formula": "always",
+              "count": 2
+            }
+          ]
+        },
+        "decisionValid": {
+          "count": 2,
+          "formula": "always",
+          "cubes": [
+            {
+              "pattern": "*",
+              "formula": "always",
+              "count": 2
+            }
+          ]
+        },
+        "lost": {
+          "count": 0,
+          "formula": "never",
+          "cubes": []
+        },
+        "decisionLost": {
+          "count": 0,
+          "formula": "never",
+          "cubes": []
+        },
+        "first": null,
+        "firstDecision": null,
+        "mae": "0",
+        "mse": "0",
+        "maxError": "0"
+      },
+      "cells": [
+        {
+          "key": "0",
+          "source": [
+            "0"
+          ],
+          "mean": "0",
+          "value": "0",
+          "mixed": false,
+          "rounded": false
+        },
+        {
+          "key": "1",
+          "source": [
+            "1"
+          ],
+          "mean": "1",
+          "value": "1",
+          "mixed": false,
+          "rounded": false
+        }
+      ],
+      "removed": [],
+      "added": [],
+      "mixed": 0,
+      "rounded": 0,
+      "lossless": true,
+      "decisionLossless": true,
+      "averagingMse": "0",
+      "roundingMse": "0"
+    },
+    "roundtrip": {
+      "axes": [
+        {
+          "name": "Lamp",
+          "role": "base"
+        }
+      ],
+      "rows": [
+        {
+          "key": "0",
+          "v": {
+            "Lamp": 0
+          },
+          "from": "1/4",
+          "to": "0",
+          "same": false,
+          "fromDecision": 0,
+          "toDecision": 0,
+          "decisionSame": true,
+          "error": "1/4"
+        },
+        {
+          "key": "1",
+          "v": {
+            "Lamp": 1
+          },
+          "from": "3/4",
+          "to": "1",
+          "same": false,
+          "fromDecision": 1,
+          "toDecision": 1,
+          "decisionSame": true,
+          "error": "1/4"
+        }
+      ],
+      "total": 2,
+      "same": 0,
+      "changed": 2,
+      "decisionSame": 2,
+      "decisionChanged": 0,
+      "exact": false,
+      "decisionExact": true,
+      "valid": {
+        "count": 0,
+        "formula": "never",
+        "cubes": []
+      },
+      "decisionValid": {
+        "count": 2,
+        "formula": "always",
+        "cubes": [
+          {
+            "pattern": "*",
+            "formula": "always",
+            "count": 2
+          }
+        ]
+      },
+      "lost": {
+        "count": 2,
+        "formula": "always",
+        "cubes": [
+          {
+            "pattern": "*",
+            "formula": "always",
+            "count": 2
+          }
+        ]
+      },
+      "decisionLost": {
+        "count": 0,
+        "formula": "never",
+        "cubes": []
+      },
+      "first": {
+        "key": "0",
+        "v": {
+          "Lamp": 0
+        },
+        "from": "1/4",
+        "to": "0",
+        "same": false,
+        "fromDecision": 0,
+        "toDecision": 0,
+        "decisionSame": true,
+        "error": "1/4"
+      },
+      "firstDecision": null,
+      "mae": "1/4",
+      "mse": "1/16",
+      "maxError": "1/4"
+    },
+    "transition": null
+  },
+  "hints": []
+}

@@ -1,0 +1,6 @@
+roles A North B South M Link Y Beacon
+A B   M   Y if M=0   Y if M=1
+0 0   1       1          0
+0 1   1       1          0
+1 0   0       1          0
+1 1   1       1          0

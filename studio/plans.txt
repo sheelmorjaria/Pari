@@ -1,0 +1,21 @@
+lab TwoPlans
+agent Ada
+agent Bo
+prior Ada Rate 1 1
+prior Bo Rate 1 1
+sample Log Ada Rate 8 2
+send Ada Bo Log
+trust Bo Ada
+coin Working $Rate
+coin Staff 1/2
+for Ada cause Access Working & Staff
+for Bo cause Access Working | Staff
+ask Entry Access
+for Ada decide Visit Entry ge 1/2
+for Bo decide Visit Entry ge 4/5
+
+validate Plans
+for Ada expect Joint Entry eq 3/8
+for Bo expect Either Entry eq 7/8
+possible NoStaff Working & !Staff
+justify Trace Entry

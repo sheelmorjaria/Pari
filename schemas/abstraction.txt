@@ -1,0 +1,7 @@
+# pack abstraction@0.6
+type Item box
+type Category triangle
+relation instanceOf Item Category solid
+relation narrower Category Category double
+rule generalise: ?i instanceOf ?k & ?k narrower ?g -> ?i instanceOf ?g
+action withdrawDenial: ?i instanceOf ?k & ! ?i instanceOf ?k -> remove ! ?i instanceOf ?k

@@ -1,0 +1,338 @@
+Pari 0.17 • Offline software checks. No human responses are used.
+Running test-agents9.js
+Independent priors, multiple parameters, held and blocked messages, repeated sends, relays, retraction and unsupported cycles passed.
+All 729 three-agent route and trust networks agreed with independent reachability for 2,187 origin broadcasts.
+18 altered ledgers and 42 invalid programs rejected. Boundary counts, prototype-like identifiers and duplicate routes passed.
+Running test-alignment13.js
+448 signed correspondence problems checked independently. 1344 possible or forced columns, 97 discriminating assignments and all 46,080 six-input signed bijections verified.
+Partial and inverted agreements, split local labels, unobserved values, held-out failures, closest ties, direct formula translation, replay and 32 rejections passed.
+Running test-atlas.js
+52 structured SVG round trips passed, including 16 signed condition shifts. Stale metadata and changed graphics rejected.
+Running test-axes15.js
+Study-only axes from 2078 panels, 10227 executable declarations and 64184 independently evaluated pair comparisons. Checked 1445 separating alias witnesses and 93 rejected inputs.
+Running test-bias17.js
+Matched representations. 86 conditions, 3439 eligible recodings, 73500 pair comparisons, exact reachable winners under mixed spellings, later-panel blindness and 15 refusals passed.
+Running test-bound14.js
+1290 two-way integer boundaries passed, including negative endpoints and visible threshold changes. 70 malformed readings or edits rejected.
+Running test-bridge15.js
+Validated 256 exact agreement masks, 152 independent rational projections, 18272 disjoint region memberships and 53 malformed translations.
+Axis lifting and permutation, conditional preservation, exact averaging and decision losses, half-way ties, simultaneous axis changes, large rational values and distinct event/degree meanings passed.
+Running test-bundle10.js
+All eight saved Studio models, five decision replays, ten altered decisions, two hand fixture readings and all 62 vocabulary silhouettes checked.
+Running test-bundle11.js
+11 concept records replayed from disk. Checked 22 drawings, forecast comparisons, saved costs, transfer, negative controls, 11 changed audits and workbench engine identity.
+Running test-bundle12.js
+Seven ontology archives, 14 geometric documents, three forecast dictionaries, two-agent agreement, historical replay, efficiency trade-offs and embedded engine identity passed.
+Running test-bundle13.js
+All eight grounding examples, exported diagrams, dialogue scores, probe sequence, test isolation, novelty and independent sensor drift checks passed.
+Running test-bundle15.js
+All 15 saved reviews, 30 exported drawings, 15 declarations, history, exact loss, generation change, late failure and recomputed measurement keys passed.
+Running test-bundle16.js
+Bundle16 passed. 19 replayed investigations, both form pairs, operational word choice, frozen-panel append and 26 rejection checks.
+Running test-bundle17.js
+Knowledge bundle passed. 17 full audits, append and revision, loss, lineage controls, matched spellings and 25 rejected alterations or invalid requests.
+Running test-causal17.js
+Causal17 passed. 5193 causal reports, 2883 minimal assumption sets, 1818 inconsistencies, 49384 opposed world pairs, 2635 probe rankings, 256 adaptive trials with 160 interventions, 44 refusals.
+Running test-census17.js
+Replication of the frozen standard. 14 / 20 panel pairs passed, with independently recounted losses, coverage and distinct late roots.
+Evidence standards passed. 136 plans, 6528 rule evaluations, 203 pair graphs, 7656 grouped cases, 47760 decisions and 44 refusals.
+Running test-coin16.js
+Geometric coins passed 358 distinct reversible operators, 2392 independently read peaks, 6354 single-syllable substitutions and 52 invalid requests.
+Running test-comparisons.js
+Numeric comparisons, provenance, action effects and validation passed.
+Running test-contrast15.js
+Checked 208 feasible framework contrasts, 1366 raw witnesses and 22 malformed comparisons. Omitted impossible joint settings, exact region boundaries and separate decision equivalence passed.
+Running test-core.js
+Malformed input, symbol resolution, subtype safety, explicit contradiction, proof checks and limits passed.
+Exhaustive 512 directed graphs agree with independent transitive closure. All programme round trips passed.
+310 signed recursive programmes agree with independent exhaustive grounding.
+Actions validated, including exact matching, signs, edits, type checks, stale bindings, comments, provenance and budgets.
+512 directed graphs and 576 individual action transitions match the independent reference.
+Running test-ensembles.js
+Harbour and an independent uniform two-event model agree with their exact expected populations.
+256 independent pairs of Boolean filters and observations passed, including impossible and zero-mass conditions.
+Independent, joint and constrained populations agree, with multi-reading updates beyond floating-point precision.
+Priority ties, majority within tiers, categorical overrides, retractions, previews, revision and inactive descendants passed.
+Ranked direct conflict versus hard imported conflict, signed rules, guard activity and reference isolation passed.
+52 invalid ensemble programs rejected.
+All 1,024 assignments at ten choices generated, 768 satisfy the test constraint and eleven choices are rejected.
+Garden, Relay, operator precedence, evidence editing and malformed packets passed.
+Long exact prior and likelihood round trips and collision-free preview naming passed.
+Running test-environments13.js
+48 expressible synthetic cases, 768 exhaustive assignment checks and 265 reserved settings passed. Three-way parity produced false uniqueness in 12 different wirings. All 12 were quarantined.
+Running test-evidence12.js
+Eight generation prefixes, delayed updates, version history, archived meanings, ties, retirement, reinstatement and changed records passed.
+256 independent generation decisions and 4096 weighted truth-mask scores verified. 30 invalid tables or dictionaries rejected.
+Seven appended batches preserved prior terms and scores. Three archived forecasts recovered from text-free geometry after pruning.
+Running test-experiment13.js
+2036 channel histories checked against signed control hypotheses, 1785 isolated contrasts and 339 independent planner rankings. All relay regimes, confounds, outcome isolation and six-control coverage passed.
+30 malformed settings, probes or vocabularies rejected. Passive-only observations, inconsistent readings and non-literal responses cannot establish a grounding.
+Running test-fan.js
+50 query and display round trips, seven supplied diagram files, stale SVG rejection, revised snapshots and all six orders of Harbour evidence passed.
+Running test-features14.js
+Feature checks passed for 256 complete three-input tasks, 220 competing auxiliary pairs, 720 numerical splits, 98 matched invariances and 7688 reconstructed latent bits.
+Maximum 512 rows, 159 single changes, competing cut witnesses and 49 rejected inputs or predictions passed.
+Running test-files.js
+Kit models, schemas and scenario files agree with the engine.
+Running test-frame15.js
+Integrated framework review verified 178 candidates, 26382 direct predictions, 712 exact panel scores, 26 later reversals and 75 rejections.
+Replayed thirteen simulated tasks and a recovery. Semantic and geometric readings, Pareto ranking, ambiguity, loss, provenance, four-generation isolation and 512-observation boundary passed.
+Running test-geometric11.js
+30 learned definitions agree across text-free pictures and concept source. Transfer preserves the symbol and the expanded model.
+51 original and 51 reordered, translated, rescaled and repainted concept drawings decoded without model access.
+Zero to four arguments, eight simultaneous definitions, all four connective families and 28 rejected malformed or changed definitions, signs and uses.
+Running test-geometry10.js
+Blind reading of hand-placed directional arrows and two wordless terms succeeded before any drawing was generated.
+22 complete models, 62 operations and 132 independent geometric readings passed, including shuffled, rescaled, relabelled-key and moved drawings.
+All 2,048 distinct signs survived independent decoding twice, including changes of coordinates and polygon winding.
+63 malformed, ambiguous and out-of-profile drawings or keys rejected. Reshaping and reversal produced the expected new readings.
+Running test-glyph12.js
+81 recursive drawings and 81 repainted, translated, rescaled and reordered drawings reconstructed in isolation.
+Tested aliases, repeated arguments, shared dependencies, collision resolution, all 16 levels, text-free reconstruction, prior drawings and 118 rejected invalid drawings, references or definitions.
+Running test-glyph15.js
+Two framework grammars passed 1264 reversible SVG checks, 10464 independent spatial value checks and 80 malformed or inconsistent inputs.
+Running test-glyph16.js
+Distance signs passed 240 two-way model checks with and without labels, 6305 independent digit checks and 71 rejections.
+Running test-greenhouse.js
+Greenhouse migration passed 1014 contexts (900 conditioned, 208 undefined), 3042 policy checks and 1452 transitions across all six directions.
+Running test-ground13.js
+Three discovery rounds matched an independent 1,254-function grammar, 26 active probes, 116 isolated contrasts, 168 eliminated sensor hypotheses and 48 exhaustive control cases.
+Prefix isolation, held-out quarantine, contradictory observations, partial suspension, reinstatement, coordinated rewiring, role changes, archive proofs and 23 rejections passed.
+Eight message budgets, stale sign repair, withheld dialogue and maximum 512-row, 8-batch, 6-channel, 16-term archive passed.
+Running test-hand10.js
+Hand-authored text-free SVG passed with an external vocabulary. Arrow reflection or argument exchange changed 2/3 to 5/6. Combining the two restored the initial answer.
+Running test-hybrid9.js
+Hybrid observation and intervention, mechanism replacement, multiple settings, closed endpoints and JSON replay passed.
+121 probability/threshold pairs agree with independent area and first-moment integrals.
+Multiple continuous variables, all six boundary tests, point witnesses, zero mass, tiny fractions and formula checks passed.
+39 malformed models rejected. The 4,096-cell limit and overflow rejection passed.
+Running test-iconic.js
+All 64 subsets of the harbour claims checked. The causal premise activates the gate. Temporal order alone does not.
+Reference frames, fixed offsets, subtypes, local keys, explicit denials, exact fractions and all six confidence levels passed.
+Malformed context, statement, operator, reference and metadata probes rejected.
+18 context sheets round-tripped. Changed graphics, stale metadata and unknown packet keys rejected.
+Running test-independent11.js
+Checked all supplied 0.9 validation and earlier Ensemble examples including optional costly folds, failed verdicts and undefined probabilities.
+Agent-local bindings, observer pins, tied argument columns, lexical placeholders, transferred names, fresh definitions and protected contracts passed.
+56 independent whole-model comparisons and 18979 direct binding evaluations passed including all four verdicts.
+197 sufficient explanations verified on every completion and compared with every smaller candidate subset.
+50 unsafe rewrites, changed reports, ambiguous declarations, invalid calls or malformed lexical forms rejected.
+Running test-induction13.js
+351 truth-table checks against independent enumeration. 68 minimal separating witnesses, 72 best probes, 173 abstentions and 33 invalid inputs checked.
+Conflicts, repeats, majority diagnosis, exact XOR, changed mechanisms, immutable replay, 64 assignments and generated concept signs verified.
+Running test-logic14.js
+All 106 newly expressible three-input and 1,746 newly expressible four-input functions verified. 3704 independent graphical and textual declarations matched.
+Independent enumeration of 2025 truth functions and all eight candidate operators agreed. 57632 reductions, three-way ties, limits, replay and 41 rejection checks passed.
+Running test-meaning12.js
+All 16 two-input truth functions, 32 immediate implication edges and 376 pair classifications with minimal-weight witnesses agree with independent set enumeration.
+Two local readings of aligned inputs, agreement classes, conflicting and unmapped labels, swapped names, 4096 assignments and 39 rejected inputs or altered negotiations passed.
+Running test-metric16.js
+Metric16 passed. 48 generating models, 2304 fitted programs, 147456 independent distances and predictions, 720 partitions, 46 rejections.
+Running test-miner11.js
+Seven built-in training models, definitions with net costs, disjoint pair, single-use transfer and held-out vocabulary changes passed.
+108 generated template families, tied variables, named constants, lexical collisions, pre-check isolation, observation and scope boundaries passed.
+476 candidates, 617 reversible candidate/selection trials and 2776 independently checked uses across synthetic and supplied models.
+35 malformed definitions, cycles, overlaps, stale uses, invalid scope edits and collisions rejected. Bounded search disclosed truncation.
+Running test-numeric.js
+Exact decimals and fractions, typed arithmetic, all comparisons, UTC/leap boundaries, probabilities, dependency validation, bounds and JSON round trips passed.
+Running test-objective16.js
+Aim16 passed. 7 audits, 4410 independently ranked rules, 493920 decisions, 32 rejections.
+Running test-ontology12.js
+54 full ontology checks across imported, generated and supplied models. Twelve discovered hierarchies up to five levels, a sixteen-level authored chain, 1412 independent alias checks and 12 reopened texts and drawings passed.
+Ordered alias restoration, structural retirement, five appended evidence updates, archived versions, agent agreement and 54 input or tamper rejections passed.
+Running test-packs.js
+Pack identities, duplicate contributors, unknown imports, namespace isolation and legacy detection passed.
+Strict correspondence validation and explicit fresh targets passed.
+Action deduplication, consistent variable use, signed edits, value assignment, schema dependencies and test policy passed.
+Compatible type, object, relation, rule and action alignments passed, including signs, constants, filters, questions, goals and comments.
+Simultaneous swaps, same-spelling alignment, namespaces, variables and identifier-like keywords passed.
+Rejected malformed maps, missing sources, duplicate targets, hierarchy, endpoint, object, action and rule conflicts.
+Numeric pack alignment, shared literals and calculations, tests, conflicts, export modes and namespaces passed.
+Unary probability, duration, UTC leap-day input and date-time calculations survived both naming routes.
+Running test-pilot11.js
+Software simulation only. All 16 pilot schedules, 64 trials, drawing equivalence, scoring key, balanced allocations, timer and CSV controls passed. No volunteer results.
+Running test-pilot12.js
+Ontology pilot software simulation only. 16 schedules, 64 trials, 128 truth assignments, two-level and three-level recovery, interruption, consent, discard, CSV and balance checks passed. No volunteer results.
+Running test-pilot13.js
+Grounding pilot software simulation only. All 16 schedules, 64 trials, 36 assignments, translation and rule judgements, unresolved alignment, consent, discard, balance, interruption and CSV checks passed. No human results.
+Running test-pilot14.js
+Review pilot software simulation only. All 16 schedules, 64 trials, 36 record comparisons, candidate ambiguity, threshold, operator, source reuse, consent, discard, balance, interruption and CSV checks passed. No human results.
+Running test-pilot15.js
+Framework reading pilot, software only. All 36 schedules, 216 scripted trials, 24 setting comparisons, both drawing readers, text readings, scoring key, order balance, interruption, voluntary export and discard passed. No human data.
+Running test-pilot16.js
+Receipt pilot software only. 36 schedules, 432 scripted trials, 78 diagrams, sentence equivalence, both change questions, order balance, clock, interruption, voluntary export and discard passed. No human data.
+Running test-pilot17.js
+Evidence pilot software only. 36 schedules, 432 scripted trials, 26 signed diagrams, rule equivalence, 26 independent grouping decisions, order balance, clock, interruption, voluntary export and discard passed. No human data.
+Running test-predict11.js
+Training-only feature selection, calibration, exact scores, data shift, ties and forecast replay checks passed.
+All 16 two-input training targets agree with an exhaustive reference learner. Template bindings and expansion agree.
+Integrated reference, shifted, tie, transfer, unavailable and low-support cases passed. Rejected 22 invalid tables.
+Running test-proof17.js
+Evidence proofs. 271 audits, 23916 report subsets, 450478 partitions, 107 full 4,140-partition cases, 201 minimal merge witnesses and 19 separating tallies passed.
+Running test-recheck9.js
+Rechecked 8 lab perspectives plus interval, intervention, empty, zero-mass and 4,096-cell cases.
+Rechecked 7 supplied ensembles (1056 assignments), tied, empty and zero-mass revisions.
+Rejected all 52 deliberate changes to geometry, graph, evidence, rankings and results.
+Running test-reflect10.js
+Gate reversal, competing evidence contexts, unchanged evidence, stale reviews and nine altered reports passed.
+Tied proposals, a new discriminating check, review-only regressions, hidden premises and incompatible logical contracts passed.
+Contradictory and compatible scalar and logical constraints, duplicate rules, unknown and untested agents, deterministic search budgets passed.
+All 13 earlier validation files keep review outcomes after syntax conversion. 7 dedicated models, 23 single edits, 5 explicit adoptions and 18 blocked suggestions verified.
+Running test-review14.js
+Eleven language reviews, 253 independent predictions, 48 altered later outcomes, signed extensions, dictionary forms, prior audits and 55 refusal checks passed.
+All 64 guard sets checked. 16 missed faults fell to zero in 20 calibration histories, 32 to zero in 36 transfer histories. No good history blocked.
+Running test-roles16.js
+Receipt categories and negotiation. 2852 candidate audits, 184 held-out answers, 961 directed schema pairs, 36 malformed input refusals, controls, failure witnesses and replay passed.
+Running test-scale.js
+128 objects and 3906 signed links before suspension. 2016 positive stop paths and 1760 positive load routes match the corridor intervals. Stop01 reaches Stop64 is supported only. Load01 canReach Stop64 has both support and denial. Load64 canReach Stop64 remains supported only.
+128 objects and 2242 signed links after suspension. 1248 positive stop paths and 864 positive load routes match the corridor intervals. Stop01 reaches Stop64 is unresolved. Load01 canReach Stop64 has denial only. Load64 canReach Stop64 remains supported only.
+Passed 128/129 objects, 2048/2049 direct statements, 4096/4097 signed facts and rejection of an overflowing action.
+Running test-scopes.js
+Nested reference frames, time offsets, role subtypes, local IDs and observer changes passed.
+256 independent evidence combinations passed for local rules, signed guards, inactive descendants, take and sibling isolation.
+Conditional belief scope, belief in a conditional and nested attribution remained distinct.
+Live imports, signed derived premises, unsupported cycles and fresh evaluation passed.
+Temporal claims, probability, confidence, intention and causal evidence remained local and distinct from occurrence.
+41 malformed documents and 9 missing permissions rejected.
+Movement, local edits, changing guards, new frames, live transfer, cycle prevention and rejected edits passed.
+Depth 6, 32 frames, 48 local claims and 240 total claims passed at their limits. Excess sizes and malformed packets rejected.
+Running test-selection16.js
+Selection16 passed. 66 frozen plans rebuilt on independent panels, 3168 candidate cost and admission checks.
+Running test-sheet9.js
+13 validation triples, all Ensemble imports, local observations, local interventions and separate decision policies passed.
+96 diagram round trips and 480 rejected SVG changes across instructions, packet and visible geometry.
+Running test-sign14.js
+1280 geometric and text round trips across all 16 truth tables, 10240 signed rule evaluations and 74 malformed or altered inputs checked. Visible changes recovered without source metadata.
+Running test-sign17.js
+Evidence grammar passed. 48 reversible signs, 8112 independent support and opposition tallies, 623 invalid signs and rules rejected.
+Running test-state.js
+Passed 479 inventory changes over 126 stock and cost combinations, mixed edits, exact assignment, units, UTC offsets, signed tests, support-only tests and conflict warnings.
+Joint probability bounds agree with every feasible endpoint from 88 enumerated marginal pairs.
+Running test-studio10.js
+144 logical trees in labelled, geometric-only and semantic forms agreed on 1152 truth assignments and exact weighted answers.
+Geometry-first diagnosis, preview, explicit repair, re-reading, blocked regressions and preserved contracts passed.
+A held-out logical case distinguished two geometric revisions with equal probability and invalidated the earlier review.
+The rule lock preserves canonical check trees through a visual edit, including redundant parentheses.
+Running test-syntax10.js
+1728 ordered Boolean trees reproduced, with 27648 independent truth comparisons.
+31 source round trips covering all 62 operators, 13 validations and 7 earlier Ensembles.
+56 malformed, cyclic, overlong or ill-typed expressions and clauses rejected.
+Running test-templates.js
+Signs, constants, multiplicities, guard symmetry and 1,600 eight-clause comparisons passed in 64 ms.
+Rule equivalence and template checks passed.
+Running test-verify9.js
+All 16 two-input truth tables agree with direct joint and conditional counts.
+All versus retained cases, zero-mass witnesses, undefined means and nonvacuous checks passed.
+Causal settings, learned parameters, policy edits, withdrawals and agent-specific checks passed.
+Imported Ensembles, fixed imports, ranked evidence, likelihoods, observations and reversed implications passed.
+112 independent cross-checks of multidimensional models passed.
+53 altered reports, packets and calculation records rejected.
+27 packet and report round trips passed. Malformed checks, unsafe edits and aggregate bounds rejected.
+Running test-workbench.js
+Simulated controls only. No live browser, layout or user measurements.
+Proof derivation, one and multiple antecedents, multi-step replay, SVG export passed.
+All built-in vocabularies, cells, palettes, navigation and legacy source passed.
+Explicit denials, contradiction, proof export, retraction, query-only edits, goals, draft isolation, history and branching passed.
+Blank model, type hierarchy, vocabulary forms, preview, rule addition/removal, explicit negative rules, filters, escaping and clause limits passed.
+File load, save, malformed input, export, history replay and pagination passed.
+Fusion round trips and fault detection for all examples, story continuity, retraction, append, file export, import and recovery passed.
+Action previews, commitments, undo, story creation, copy, signed builder, multiple matches and chained changes passed.
+Pack staging, imports, three exports, stale preview, conflicts, prefixing, reuse, object exploration and recipe-to-rule round trips passed.
+Validated 17 bundled domains, duplicating each into separate namespaces and reloading their exports.
+Thirteen cross-pack proofs, combined board, interactive mapping and maps on disk passed.
+Numerical UI, UTC midnight, invalid probability rollback, story, proof, signed comparison and undo passed.
+128-object UI, 49 pages of claims, 63-step proof, 3906 to 2242 signs, verification and undo passed.
+Quantity editor, atomic assignments, two stock changes, checked action replay, bad scene recovery and input append passed.
+Custom three-premise builder, conflicting and silent tests, unit mismatch rollback, bounds, fractions and offsets passed.
+All three independent vocabulary merges, missing-target rejection, explicit new names, pack versions and equivalent actions passed.
+Migration, undefined conditioning, three pump modes, exact goal versus fold and undo passed.
+Context edits, conditionality, numeric ratings, export, re-import and projection passed.
+World selection, nested observers, isolated signed edits, undo, branching and explicit parent transfer passed.
+Both directions across the belief boundary, local proof reading and exact source restoration passed.
+Deferred file reads cannot overwrite a draft, example change, later import or sign edit.
+Report, time offset, inherited observer, permission, mixed 0.6 symbols and edited context migration passed.
+Observer, source, place and UTC window edits, invalid intervals, local timestamps and inheritance passed.
+Tree creation, guard toggles, ancestor suspension, reparenting, frame changes, invalid names and cycle prevention passed.
+Inside and outside conditions, guard suppression, draft isolation, checked diagrams, file import and recovery passed.
+Ensemble display modes, enumeration, independent evidence channels, changing rankings, undo, redo and branching passed.
+Draft rejection, source application, neighbouring document isolation and recovery passed.
+Ensemble text, checked graphic export/import, tampered graphics and stale asynchronous reads passed.
+Direct observations, sensors, reports, withdrawal by ID, rejected input and sample changes passed.
+Target and varied-event controls regenerate an independent ensemble and preserve its source tree.
+The 1024-assignment document survives export and import with all retained cases.
+Explicit Worlds import preserves neighbouring drafts and snapshots the accepted tree.
+Explicit candidate and revised-belief copies, active world isolation and record preservation passed.
+Validation tab, selector, separate agent readings and isolation from four source editors passed.
+Observation versus intervention, communication, policy changes, evidence withdrawal and branching history passed.
+New samples, per-agent observations and decisions, multi-route learning, schedules and local diagram import passed.
+Executable requirements, semantic reversal despite successful re-encoding and a zero-mass counterexample passed.
+Unknown results under impossible evidence and missing checks for one agent passed.
+Invalid source, draft preservation, direct text application and rollback passed.
+Validation text, normalized diagram, report replay, stale report or graphics and deferred file reads passed.
+Existing Ensemble snapshot, preservation of rejected drafts, and cross-tab history passed.
+Studio isolation, stable semantics, inversion of a drawn implication and preserved independent checks passed.
+Both independent editors, different valid diagrams, zero-mass witnesses and per-agent mechanisms passed.
+Analysis, preview, explicit rule adoption, rollback, conflicting requirements and stale proposal handling passed.
+Competing successful revisions, vacuous checks, private observations and exact boundary repairs passed.
+Invalid drafts, SVG and text imports, metadata-free exports and preservation against late file reads passed.
+Text-free diagrams, separate vocabulary imports and a standalone hand-authored geometric example passed.
+Shape palette construction, simulated operand drops, negation, new checks, causal equations and undo passed.
+The hand-placed drawing opens directly. A query-arrow turn changes 2/3 to 5/6. Undo, redo and the inverse turn restore their readings.
+Accepted validation snapshots, rejected drafts, isolated editor state and branch history passed.
+Concept isolation, lossless folding, history, training-only selection, improvement, deterioration and ties passed.
+Definition renaming, collisions, transfer to fresh arguments, two independent concepts, uneconomical patterns, empty discovery and preserved failures passed.
+Malformed source and CSV drafts preserved, successful direct edits and branching state passed.
+Compact editor, equivalent and inequivalent sources, forecast-only changes, transfer target editing and intentionally empty definitions passed.
+Definitions, expanded text, named and text-free SVG, CSV evidence, failed keys, replay, damaged inputs and deferred reads passed.
+Two-way Studio snapshots, adjacent rejected drafts and isolated histories passed.
+Recursive construction, step history, management of costly terms, failed requirements, alias restoration and counterexamples passed.
+Evidence playback, held-back batches, retirement and reinstatement, rejected out-of-order rows and preserved earlier scores passed.
+Ontology source editing, cleared evidence, independent text and drawing imports, audits, damaged data and stale reads passed.
+Agent alignment, ambiguous maps, incomplete agreements, independent revisions, local dictionary imports and protocol replay passed.
+Twenty simulated tabs, specialised Concepts imports, independent Studio snapshots and protected draft states passed.
+Passive records, chosen and automatic probes, history, reserved tests, a changed rule, sensor swap and reinstatement passed.
+Two-way dialogue costs, empirical rejections, CSV append, fresh histories, audits, altered records and late imports passed.
+All 21 simulated tabs passed. New dictionary, text and both drawings agreed. Protected Ontology drafts and cross-workspace history passed.
+All 22 simulated tabs passed. Tested review stages, probes, guard reports, chart and text comparisons, drafts, late reads, earlier audits, rollback, local installation and replay.
+All 23 simulated tabs passed, including comparison, queries, alternative forms, provenance, later panels, guard failures, tied readings, reversal, recovery and replay.
+Primitives tab, all seven views, complete and compact readers, SVG and text exports, frozen plan, append, receipt negotiation, refusals, edit guards, replay and undo passed.
+Knowledge tab passed. Eight views, rule recovery, matched spellings, causal challenges, withdrawals, fresh simulations, report revision, replay and undo checked on simulated controls.
+Running verify.js
+{
+  packs: 17,
+  pairs: 136,
+  directions: 272,
+  connections: 16,
+  standardConnections: 13,
+  mappedConnections: 3,
+  standardNewSignsByPair: 53,
+  standardDistinctNewSigns: 49,
+  standardNewPositiveByPair: 32,
+  standardNewNegativeByPair: 21,
+  mappedNewSignsByPair: 6,
+  individualRules: 32,
+  templateRules: 31,
+  customRules: 1,
+  activePacks: 17,
+  availableBindings: 30,
+  denyingPacks: 11,
+  disputedPacks: 3,
+  numericPacks: 3,
+  combinedObjects: 68,
+  combinedRules: 29,
+  combinedFacts: 178,
+  combinedActions: 21,
+  combinedValues: 13,
+  combinedTests: 3,
+  combinedNewSigns: 49,
+  freightBefore: 3906,
+  freightAfter: 2242
+}
+Synthetic software checks only. No volunteer data or human outcomes.
+All 18 scored items, 3 practice items and 6 optional checks agree with the independent evaluator.
+All 21 scored and practice keys agree with the supplied Pari engine.
+18 sessions fully balance item × format × block.
+18 simulated sessions, assigned practice, response, timer, visibility, export and discard passed.
+Loaded 76 CSVs from actual pilot record(), schedule() and csv() functions across 38 session codes.
+Pilot analysis passed all 18 schedules, perfect / wrong / unsure, matched 12.5% collision, grouped bootstrap, invalid inputs, duplicate quarantine, optional checks, timing flags and offline report controls.
+All software checks passed.

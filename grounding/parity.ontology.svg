@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1348" height="662" viewBox="0 0 1348 662">
+<rect x="12" y="12" width="920" height="96" rx="8" fill="#edf4fb" stroke="#734c92" stroke-width="1.8"/>
+<polygon points="24,49 32.8,49 35,52.3 37.2,49 46,49 46,67.7 38.3,67.7 35,71 31.7,67.7 24,67.7 24,54.5 27.3,54.5 27.3,64.4 31.7,64.4 31.7,53.4 24,53.4" fill="#734c92"/>
+<circle cx="81" cy="60" r="21" fill="#fffefa" stroke="#345e9b" stroke-width="1.6"/><polygon points="76.38,48.66 78.48,46.35 81,45.51 83.52,46.35 84.78,50.97 90.45,48.87 91.71,49.29 92.13,50.55 90.03,56.22 95.49,58.74 96.12,60 95.49,61.26 90.87,64.2 92.34,68.82 91.5,70.5 89.82,71.34 84.78,69.03 82.26,74.49 81,75.12 79.74,74.49 76.59,70.71 73.23,70.29 71.55,69.45 70.71,67.77 71.34,63.99 67.77,61.05 67.14,60 67.77,58.95 69.66,55.38 69.45,52.23 70.71,49.71 73.23,48.45" fill="#345e9b"/><polygon points="74.7,53.7 78.48,53.7 81,60 83.52,53.7 87.3,53.7 82.26,66.3 79.74,66.3" fill="#fffefa"/><circle cx="93.397" cy="72.397" r="1.35" fill="#345e9b" stroke="#345e9b" stroke-width="1.6"/>
+<text x="232" y="60" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">IsNoPusPulOrPusNoPul</text>
+<rect x="360" y="20" width="560" height="80" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="629,49 635.6,49 640,60 644.4,49 651,49 642.2,71 637.8,71" fill="#006b59"/>
+<rect x="372" y="28" width="246" height="64" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="513,71 521.8,49 526.2,49 535,71 528.4,71 524,60 519.6,71" fill="#006b59"/>
+<rect x="384" y="36" width="118" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="396,49 418,49 418,71 411.4,71 411.4,55.6 396,55.6" fill="#006b59"/>
+<text x="460" y="60" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Push</text>
+<text x="576" y="60" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Pull</text>
+<rect x="662" y="28" width="246" height="64" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="745,71 753.8,49 758.2,49 767,71 760.4,71 756,60 751.6,71" fill="#006b59"/>
+<text x="704" y="60" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Push</text>
+<rect x="778" y="36" width="118" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="790,49 812,49 812,71 805.4,71 805.4,55.6 790,55.6" fill="#006b59"/>
+<text x="854" y="60" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Pull</text>
+<rect x="12" y="120" width="173" height="48" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,138.5 29.5,133 40.5,133 46,138.5 46,155 24,155" fill="#25598c"/>
+<text x="115.5" y="144" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">PariSpace</text>
+<rect x="12" y="180" width="173" height="48" rx="8" fill="#f4effa" stroke="#714b93" stroke-width="1.8"/>
+<polygon points="24,215 26.2,208.4 31.7,205.1 28.4,200.7 28.4,196.3 32.8,193 37.2,193 41.6,196.3 41.6,200.7 38.3,205.1 43.8,208.4 46,215" fill="#714b93"/>
+<text x="115.5" y="204" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">PariAgent</text>
+<rect x="12" y="240" width="177" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,253 31.7,253 35,258.5 38.3,253 46,253 46,275 38.3,275 35,267.3 31.7,275 24,275" fill="#006b59"/>
+<text x="88" y="264" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Push</text>
+<text x="152.5" y="264" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/2</text>
+<rect x="12" y="300" width="177" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,313 31.7,313 35,318.5 38.3,313 46,313 46,335 38.3,335 35,327.3 31.7,335 24,335" fill="#006b59"/>
+<text x="88" y="324" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Pull</text>
+<text x="152.5" y="324" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/2</text>
+<rect x="12" y="360" width="188" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,373 31.7,373 35,378.5 38.3,373 46,373 46,395 38.3,395 35,387.3 31.7,395 24,395" fill="#006b59"/>
+<text x="93.5" y="384" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Upper</text>
+<text x="163.5" y="384" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/2</text>
+<rect x="12" y="420" width="229" height="62" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,444.4 29.5,440 40.5,440 46,444.4 46,449.9 38.3,454.3 38.3,462 31.7,462 31.7,451 39.4,447.7 39.4,445.5 30.6,445.5 30.6,448.8 24,448.8" fill="#25598c"/>
+<text x="115.5" y="451" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">PariRead1</text>
+<circle cx="206" cy="451" r="21" fill="#fffefa" stroke="#345e9b" stroke-width="1.6"/><polygon points="201.38,439.66 203.48,437.35 206,436.51 208.52,437.35 209.78,441.97 215.45,439.87 216.71,440.29 217.13,441.55 215.03,447.22 220.49,449.74 221.12,451 220.49,452.26 215.87,455.2 217.34,459.82 216.5,461.5 214.82,462.34 209.78,460.03 207.26,465.49 206,466.12 204.74,465.49 201.59,461.71 198.23,461.29 196.55,460.45 195.71,458.77 196.34,454.99 192.77,452.05 192.14,451 192.77,449.95 194.66,446.38 194.45,443.23 195.71,440.71 198.23,439.45" fill="#345e9b"/><polygon points="199.7,444.7 203.48,444.7 206,451 208.52,444.7 212.3,444.7 207.26,457.3 204.74,457.3" fill="#fffefa"/><circle cx="218.397" cy="463.397" r="1.35" fill="#345e9b" stroke="#345e9b" stroke-width="1.6"/>
+<rect x="12" y="494" width="173" height="48" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,518 28.4,513.6 32.8,519.1 41.6,507 46,511.4 32.8,529" fill="#a04423"/>
+<text x="115.5" y="518" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">PariTruth</text>
+<rect x="12" y="554" width="1324" height="96" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,591 46,591 46,595.4 27.3,595.4 27.3,599.8 46,599.8 46,604.2 27.3,604.2 27.3,608.6 46,608.6 46,613 24,613" fill="#a04423"/>
+<text x="121" y="602" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">PariCheck1</text>
+<rect x="194" y="562" width="560" height="80" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="463,591 469.6,591 474,602 478.4,591 485,591 476.2,613 471.8,613" fill="#006b59"/>
+<rect x="206" y="570" width="246" height="64" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="347,613 355.8,591 360.2,591 369,613 362.4,613 358,602 353.6,613" fill="#006b59"/>
+<rect x="218" y="578" width="118" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="230,591 252,591 252,613 245.4,613 245.4,597.6 230,597.6" fill="#006b59"/>
+<text x="294" y="602" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Push</text>
+<text x="410" y="602" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Pull</text>
+<rect x="496" y="570" width="246" height="64" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="579,613 587.8,591 592.2,591 601,613 594.4,613 590,602 585.6,613" fill="#006b59"/>
+<text x="538" y="602" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Push</text>
+<rect x="612" y="578" width="118" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="624,591 646,591 646,613 639.4,613 639.4,597.6 624,597.6" fill="#006b59"/>
+<text x="688" y="602" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Pull</text>
+<rect x="764" y="562" width="560" height="80" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="1033,591 1039.6,591 1044,602 1048.4,591 1055,591 1046.2,613 1041.8,613" fill="#006b59"/>
+<rect x="776" y="570" width="246" height="64" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="917,613 925.8,591 930.2,591 939,613 932.4,613 928,602 923.6,613" fill="#006b59"/>
+<rect x="788" y="578" width="118" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="800,591 822,591 822,613 815.4,613 815.4,597.6 800,597.6" fill="#006b59"/>
+<text x="864" y="602" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Push</text>
+<text x="980" y="602" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Pull</text>
+<rect x="1066" y="570" width="246" height="64" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="1149,613 1157.8,591 1162.2,591 1171,613 1164.4,613 1160,602 1155.6,613" fill="#006b59"/>
+<text x="1108" y="602" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Push</text>
+<rect x="1182" y="578" width="118" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="1194,591 1216,591 1216,613 1209.4,613 1209.4,597.6 1194,597.6" fill="#006b59"/>
+<text x="1258" y="602" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Pull</text>
+</svg>

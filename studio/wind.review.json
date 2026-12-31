@@ -1,0 +1,137 @@
+{
+  "source": "lab Wind\nagent Ada\nagent Bo\nuniform Wind 0 10 mps\nthreshold Halt Wind gt 6\nfor Bo do Wind 6\nask Stop Halt\n\nvalidate Trigger\nfor Ada expect Area Stop eq 2/5\nfor Bo expect Limit Stop eq 1\njustify Trace Stop",
+  "status": "fail",
+  "summary": "One tested revision passes every check without a vacuous implication. Review the changed cases.",
+  "warnings": [],
+  "diagnostics": [
+    "Bo / Limit · fail. Stop = 0."
+  ],
+  "conflicts": [],
+  "vacuous": [],
+  "redundant": [],
+  "examined": 5,
+  "limit": 32,
+  "skipped": 0,
+  "truncated": false,
+  "tied": [],
+  "distinguish": "",
+  "probe": null,
+  "candidates": [
+    {
+      "line": 5,
+      "before": "threshold Halt Wind gt 6",
+      "after": "threshold Halt Wind ge 6",
+      "note": "Compare the same measurement at the same cutoff with ge. All agents pass the protected tests.",
+      "id": "R1",
+      "status": "pass",
+      "score": 1,
+      "safe": true,
+      "gained": [
+        "Bo / Limit"
+      ],
+      "lost": [],
+      "remaining": [],
+      "vacuous": [],
+      "changes": [
+        "Bo / Stop 0 → 1"
+      ],
+      "witness": "Ada / Wind in {6}. Current gives Halt=no. Trial gives Halt=yes."
+    },
+    {
+      "line": 5,
+      "before": "threshold Halt Wind gt 6",
+      "after": "threshold Halt Wind le 6",
+      "note": "Compare the same measurement at the same cutoff with le. Earlier checks regress.",
+      "id": "R3",
+      "status": "fail",
+      "score": 0,
+      "safe": false,
+      "gained": [
+        "Bo / Limit"
+      ],
+      "lost": [
+        "Ada / Area"
+      ],
+      "remaining": [
+        "Ada / Area · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Ada / Stop 2/5 → 3/5",
+        "Bo / Stop 0 → 1"
+      ],
+      "witness": "Ada / Wind in {0}. Current gives Halt=no. Trial gives Halt=yes."
+    },
+    {
+      "line": 5,
+      "before": "threshold Halt Wind gt 6",
+      "after": "threshold Halt Wind eq 6",
+      "note": "Compare the same measurement at the same cutoff with eq. Earlier checks regress.",
+      "id": "R4",
+      "status": "fail",
+      "score": 0,
+      "safe": false,
+      "gained": [
+        "Bo / Limit"
+      ],
+      "lost": [
+        "Ada / Area"
+      ],
+      "remaining": [
+        "Ada / Area · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Ada / Stop 2/5 → 0",
+        "Bo / Stop 0 → 1"
+      ],
+      "witness": "Ada / Wind in {6}. Current gives Halt=no. Trial gives Halt=yes."
+    },
+    {
+      "line": 5,
+      "before": "threshold Halt Wind gt 6",
+      "after": "threshold Halt Wind lt 6",
+      "note": "Compare the same measurement at the same cutoff with lt. Earlier checks regress.",
+      "id": "R2",
+      "status": "fail",
+      "score": -1,
+      "safe": false,
+      "gained": [],
+      "lost": [
+        "Ada / Area"
+      ],
+      "remaining": [
+        "Ada / Area · fail",
+        "Bo / Limit · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Ada / Stop 2/5 → 3/5"
+      ],
+      "witness": "Ada / Wind in {0}. Current gives Halt=no. Trial gives Halt=yes."
+    },
+    {
+      "line": 5,
+      "before": "threshold Halt Wind gt 6",
+      "after": "threshold Halt Wind ne 6",
+      "note": "Compare the same measurement at the same cutoff with ne. Earlier checks regress.",
+      "id": "R5",
+      "status": "fail",
+      "score": -1,
+      "safe": false,
+      "gained": [],
+      "lost": [
+        "Ada / Area"
+      ],
+      "remaining": [
+        "Ada / Area · fail",
+        "Bo / Limit · fail"
+      ],
+      "vacuous": [],
+      "changes": [
+        "Ada / Stop 2/5 → 1"
+      ],
+      "witness": "Ada / Wind in {0}. Current gives Halt=no. Trial gives Halt=yes."
+    }
+  ]
+}

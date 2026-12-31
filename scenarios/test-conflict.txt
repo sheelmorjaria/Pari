@@ -1,0 +1,12 @@
+# pack test-conflict@0.6
+type Product box
+type Check diamond
+object Unit Product
+object Inspection Check
+relation passes Product Check solid
+value Score number 8 point
+value Minimum number 7 point
+value Preferred number 9 point
+test basic: Score ge Minimum -> Unit passes Inspection
+test strict: Score ge Preferred -> Unit passes Inspection
+ask Unit passes Inspection

@@ -1,0 +1,14 @@
+lab Access
+agent Maia
+coin Badge 1/2
+coin Code 1/2
+coin Escort 1/2
+coin Permit 1/2
+cause Enter Badge & Code | Escort & Permit
+ask Admission Enter
+
+validate Audit
+expect Rate Admission eq 13/16
+invariant Staff Escort & Permit -> Enter
+invariant Members Badge & Code -> Enter
+justify Explain Admission

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "C1",
+    "source": "South1",
+    "phase": "check",
+    "bits": "111",
+    "success": 0
+  },
+  {
+    "id": "C2",
+    "source": "South2",
+    "phase": "check",
+    "bits": "101",
+    "success": 1
+  },
+  {
+    "id": "C3",
+    "source": "South3",
+    "phase": "check",
+    "bits": "000",
+    "success": 0
+  },
+  {
+    "id": "C4",
+    "source": "South4",
+    "phase": "check",
+    "bits": "011",
+    "success": 1
+  }
+]

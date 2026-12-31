@@ -1,0 +1,27 @@
+lab Admissions
+agent Ada
+coin Badge 1/2
+coin Trained 1/2
+coin Suspended 1/4
+coin Morning 1/2
+coin Escort 1/2
+coin Briefed 1/2
+cause Gate Badge & Trained & !Suspended & Morning & Escort & Briefed
+cause Desk Badge & Trained & !Suspended & Morning & Escort & !Briefed
+cause Door Badge & Trained & !Suspended & Morning & !Escort & Briefed
+cause Hall Badge & Trained & !Suspended & Morning & !Escort & !Briefed
+ask Qualified Badge & Trained
+ask Cleared Badge & Trained & !Suspended
+ask DayPass Badge & Trained & !Suspended & Morning
+ask Guided Badge & Trained & !Suspended & Morning & Escort
+ask Solo Badge & Trained & !Suspended & Morning & !Escort
+ask Exit Gate | Door
+
+validate Admissions
+invariant NeedsTraining Gate -> Trained
+invariant Guarded Desk -> !Escort
+possible Alone Door & !Escort
+expect DayRate DayPass eq 3/32
+expect GuidedRate Guided eq 3/64
+expect ExitRate Exit eq 3/64
+justify Basis Guided

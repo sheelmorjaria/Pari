@@ -1,0 +1,1377 @@
+{
+  "format": "Pari 0.12 ontology",
+  "source": "concept Cleared = Badge & !Banned\nconcept Ready = !Banned & Badge\nconcept Unless = !(Banned | !Badge)\nconcept Qualified = Ready & Trained\nconcept Admitted = Trained & Cleared\nconcept Lenient = Badge | !Banned\nconcept Barred = Badge & Banned\n\nlab Distinctions\nagent Bea\ncoin Badge 1/2\ncoin Banned 1/4\ncoin Trained 1/2\nask First Cleared\nask Second Ready\nask Third Unless\nask A Qualified\nask B Admitted\nask Soft Lenient\nask Rejected Barred\n\nvalidate Compare\nexpect Same First eq 3/8\nexpect Both A eq 3/16\ninvariant Safe Badge & !Banned -> Badge",
+  "limit": 0,
+  "prune": false,
+  "csv": null,
+  "expanded": "lab Distinctions\nagent Bea\ncoin Badge 1/2\ncoin Banned 1/4\ncoin Trained 1/2\nask First Badge & !Banned\nask Second !Banned & Badge\nask Third !(Banned | !Badge)\nask A !Banned & Badge & Trained\nask B Trained & (Badge & !Banned)\nask Soft Badge | !Banned\nask Rejected Badge & Banned\n\nvalidate Compare\nexpect Same First eq 3/8\nexpect Both A eq 3/16\ninvariant Safe Badge & !Banned -> Badge",
+  "text": "concept Cleared = Badge & !Banned\nconcept Ready = !Banned & Badge\nconcept Unless = !(Banned | !Badge)\nconcept Qualified = Ready & Trained\nconcept Admitted = Trained & Cleared\nconcept Lenient = Badge | !Banned\nconcept Barred = Badge & Banned\n\nlab Distinctions\nagent Bea\ncoin Badge 1/2\ncoin Banned 1/4\ncoin Trained 1/2\nask First Cleared\nask Second Ready\nask Third Unless\nask A Qualified\nask B Admitted\nask Soft Lenient\nask Rejected Barred\n\nvalidate Compare\nexpect Same First eq 3/8\nexpect Both A eq 3/16\ninvariant Safe Badge & !Banned -> Badge",
+  "history": [
+    {
+      "index": 0,
+      "action": "source",
+      "changed": [
+        "Cleared",
+        "Ready",
+        "Unless",
+        "Qualified",
+        "Admitted",
+        "Lenient",
+        "Barred"
+      ],
+      "terms": 7,
+      "depth": 2,
+      "classes": 4,
+      "edges": 3,
+      "nodes": 94,
+      "saved": -15,
+      "bytes": 541,
+      "marks": 193,
+      "worlds": 8,
+      "comparisons": 56,
+      "status": "pass",
+      "errors": null,
+      "baseline": null
+    }
+  ],
+  "review": {
+    "measures": [
+      "nodes",
+      "bytes",
+      "marks"
+    ],
+    "frontier": [
+      0
+    ],
+    "minimum": {
+      "nodes": 94,
+      "bytes": 541,
+      "marks": 193
+    },
+    "earliestBest": null
+  },
+  "growth": {
+    "rounds": 0,
+    "limit": 0,
+    "prune": false,
+    "blocked": false,
+    "more": false,
+    "retired": 0
+  },
+  "archive": [],
+  "nodes": [
+    {
+      "name": "Cleared",
+      "body": [
+        "and",
+        "Badge",
+        [
+          "not",
+          "Banned"
+        ]
+      ],
+      "deps": [],
+      "level": 1,
+      "raw": [
+        "and",
+        "Badge",
+        [
+          "not",
+          "Banned"
+        ]
+      ],
+      "fields": [
+        "Badge",
+        "Banned"
+      ],
+      "references": 2,
+      "marginal": 0,
+      "steps": [
+        "Badge & !Banned"
+      ]
+    },
+    {
+      "name": "Ready",
+      "body": [
+        "and",
+        [
+          "not",
+          "Banned"
+        ],
+        "Badge"
+      ],
+      "deps": [],
+      "level": 1,
+      "raw": [
+        "and",
+        [
+          "not",
+          "Banned"
+        ],
+        "Badge"
+      ],
+      "fields": [
+        "Banned",
+        "Badge"
+      ],
+      "references": 2,
+      "marginal": 0,
+      "steps": [
+        "!Banned & Badge"
+      ]
+    },
+    {
+      "name": "Unless",
+      "body": [
+        "not",
+        [
+          "or",
+          "Banned",
+          [
+            "not",
+            "Badge"
+          ]
+        ]
+      ],
+      "deps": [],
+      "level": 1,
+      "raw": [
+        "not",
+        [
+          "or",
+          "Banned",
+          [
+            "not",
+            "Badge"
+          ]
+        ]
+      ],
+      "fields": [
+        "Banned",
+        "Badge"
+      ],
+      "references": 1,
+      "marginal": -3,
+      "steps": [
+        "!(Banned | !Badge)"
+      ]
+    },
+    {
+      "name": "Qualified",
+      "body": [
+        "and",
+        "Ready",
+        "Trained"
+      ],
+      "deps": [
+        "Ready"
+      ],
+      "level": 2,
+      "raw": [
+        "and",
+        [
+          "and",
+          [
+            "not",
+            "Banned"
+          ],
+          "Badge"
+        ],
+        "Trained"
+      ],
+      "fields": [
+        "Banned",
+        "Badge",
+        "Trained"
+      ],
+      "references": 1,
+      "marginal": -3,
+      "steps": [
+        "Ready & Trained",
+        "!Banned & Badge & Trained"
+      ]
+    },
+    {
+      "name": "Admitted",
+      "body": [
+        "and",
+        "Trained",
+        "Cleared"
+      ],
+      "deps": [
+        "Cleared"
+      ],
+      "level": 2,
+      "raw": [
+        "and",
+        "Trained",
+        [
+          "and",
+          "Badge",
+          [
+            "not",
+            "Banned"
+          ]
+        ]
+      ],
+      "fields": [
+        "Trained",
+        "Badge",
+        "Banned"
+      ],
+      "references": 1,
+      "marginal": -3,
+      "steps": [
+        "Trained & Cleared",
+        "Trained & (Badge & !Banned)"
+      ]
+    },
+    {
+      "name": "Lenient",
+      "body": [
+        "or",
+        "Badge",
+        [
+          "not",
+          "Banned"
+        ]
+      ],
+      "deps": [],
+      "level": 1,
+      "raw": [
+        "or",
+        "Badge",
+        [
+          "not",
+          "Banned"
+        ]
+      ],
+      "fields": [
+        "Badge",
+        "Banned"
+      ],
+      "references": 1,
+      "marginal": -3,
+      "steps": [
+        "Badge | !Banned"
+      ]
+    },
+    {
+      "name": "Barred",
+      "body": [
+        "and",
+        "Badge",
+        "Banned"
+      ],
+      "deps": [],
+      "level": 1,
+      "raw": [
+        "and",
+        "Badge",
+        "Banned"
+      ],
+      "fields": [
+        "Badge",
+        "Banned"
+      ],
+      "references": 1,
+      "marginal": -3,
+      "steps": [
+        "Badge & Banned"
+      ]
+    }
+  ],
+  "meaning": {
+    "inputs": [
+      "Badge",
+      "Banned",
+      "Trained"
+    ],
+    "worlds": 8,
+    "classes": [
+      {
+        "name": "Cleared",
+        "members": [
+          "Cleared",
+          "Ready",
+          "Unless"
+        ],
+        "kind": "ordinary",
+        "trueCount": 2
+      },
+      {
+        "name": "Qualified",
+        "members": [
+          "Qualified",
+          "Admitted"
+        ],
+        "kind": "ordinary",
+        "trueCount": 1
+      },
+      {
+        "name": "Lenient",
+        "members": [
+          "Lenient"
+        ],
+        "kind": "ordinary",
+        "trueCount": 6
+      },
+      {
+        "name": "Barred",
+        "members": [
+          "Barred"
+        ],
+        "kind": "ordinary",
+        "trueCount": 2
+      }
+    ],
+    "edges": [
+      {
+        "child": "Cleared",
+        "parent": "Lenient"
+      },
+      {
+        "child": "Qualified",
+        "parent": "Cleared"
+      },
+      {
+        "child": "Barred",
+        "parent": "Lenient"
+      }
+    ],
+    "pairs": [
+      {
+        "a": "Cleared",
+        "b": "Ready",
+        "relation": "equivalent",
+        "witnessAB": null,
+        "witnessBA": null,
+        "both": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": false
+        },
+        "neither": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 0,
+          "onlyB": 0,
+          "both": 2,
+          "neither": 6
+        }
+      },
+      {
+        "a": "Cleared",
+        "b": "Unless",
+        "relation": "equivalent",
+        "witnessAB": null,
+        "witnessBA": null,
+        "both": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": false
+        },
+        "neither": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 0,
+          "onlyB": 0,
+          "both": 2,
+          "neither": 6
+        }
+      },
+      {
+        "a": "Cleared",
+        "b": "Qualified",
+        "relation": "broader",
+        "witnessAB": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": false
+        },
+        "witnessBA": null,
+        "both": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": true
+        },
+        "neither": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 1,
+          "onlyB": 0,
+          "both": 1,
+          "neither": 6
+        }
+      },
+      {
+        "a": "Cleared",
+        "b": "Admitted",
+        "relation": "broader",
+        "witnessAB": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": false
+        },
+        "witnessBA": null,
+        "both": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": true
+        },
+        "neither": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 1,
+          "onlyB": 0,
+          "both": 1,
+          "neither": 6
+        }
+      },
+      {
+        "a": "Cleared",
+        "b": "Lenient",
+        "relation": "narrower",
+        "witnessAB": null,
+        "witnessBA": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "both": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": false
+        },
+        "neither": {
+          "Badge": false,
+          "Banned": true,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 0,
+          "onlyB": 4,
+          "both": 2,
+          "neither": 2
+        }
+      },
+      {
+        "a": "Cleared",
+        "b": "Barred",
+        "relation": "disjoint",
+        "witnessAB": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": false
+        },
+        "witnessBA": {
+          "Badge": true,
+          "Banned": true,
+          "Trained": false
+        },
+        "both": null,
+        "neither": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 2,
+          "onlyB": 2,
+          "both": 0,
+          "neither": 4
+        }
+      },
+      {
+        "a": "Ready",
+        "b": "Unless",
+        "relation": "equivalent",
+        "witnessAB": null,
+        "witnessBA": null,
+        "both": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": false
+        },
+        "neither": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 0,
+          "onlyB": 0,
+          "both": 2,
+          "neither": 6
+        }
+      },
+      {
+        "a": "Ready",
+        "b": "Qualified",
+        "relation": "broader",
+        "witnessAB": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": false
+        },
+        "witnessBA": null,
+        "both": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": true
+        },
+        "neither": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 1,
+          "onlyB": 0,
+          "both": 1,
+          "neither": 6
+        }
+      },
+      {
+        "a": "Ready",
+        "b": "Admitted",
+        "relation": "broader",
+        "witnessAB": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": false
+        },
+        "witnessBA": null,
+        "both": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": true
+        },
+        "neither": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 1,
+          "onlyB": 0,
+          "both": 1,
+          "neither": 6
+        }
+      },
+      {
+        "a": "Ready",
+        "b": "Lenient",
+        "relation": "narrower",
+        "witnessAB": null,
+        "witnessBA": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "both": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": false
+        },
+        "neither": {
+          "Badge": false,
+          "Banned": true,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 0,
+          "onlyB": 4,
+          "both": 2,
+          "neither": 2
+        }
+      },
+      {
+        "a": "Ready",
+        "b": "Barred",
+        "relation": "disjoint",
+        "witnessAB": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": false
+        },
+        "witnessBA": {
+          "Badge": true,
+          "Banned": true,
+          "Trained": false
+        },
+        "both": null,
+        "neither": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 2,
+          "onlyB": 2,
+          "both": 0,
+          "neither": 4
+        }
+      },
+      {
+        "a": "Unless",
+        "b": "Qualified",
+        "relation": "broader",
+        "witnessAB": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": false
+        },
+        "witnessBA": null,
+        "both": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": true
+        },
+        "neither": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 1,
+          "onlyB": 0,
+          "both": 1,
+          "neither": 6
+        }
+      },
+      {
+        "a": "Unless",
+        "b": "Admitted",
+        "relation": "broader",
+        "witnessAB": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": false
+        },
+        "witnessBA": null,
+        "both": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": true
+        },
+        "neither": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 1,
+          "onlyB": 0,
+          "both": 1,
+          "neither": 6
+        }
+      },
+      {
+        "a": "Unless",
+        "b": "Lenient",
+        "relation": "narrower",
+        "witnessAB": null,
+        "witnessBA": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "both": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": false
+        },
+        "neither": {
+          "Badge": false,
+          "Banned": true,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 0,
+          "onlyB": 4,
+          "both": 2,
+          "neither": 2
+        }
+      },
+      {
+        "a": "Unless",
+        "b": "Barred",
+        "relation": "disjoint",
+        "witnessAB": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": false
+        },
+        "witnessBA": {
+          "Badge": true,
+          "Banned": true,
+          "Trained": false
+        },
+        "both": null,
+        "neither": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 2,
+          "onlyB": 2,
+          "both": 0,
+          "neither": 4
+        }
+      },
+      {
+        "a": "Qualified",
+        "b": "Admitted",
+        "relation": "equivalent",
+        "witnessAB": null,
+        "witnessBA": null,
+        "both": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": true
+        },
+        "neither": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 0,
+          "onlyB": 0,
+          "both": 1,
+          "neither": 7
+        }
+      },
+      {
+        "a": "Qualified",
+        "b": "Lenient",
+        "relation": "narrower",
+        "witnessAB": null,
+        "witnessBA": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "both": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": true
+        },
+        "neither": {
+          "Badge": false,
+          "Banned": true,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 0,
+          "onlyB": 5,
+          "both": 1,
+          "neither": 2
+        }
+      },
+      {
+        "a": "Qualified",
+        "b": "Barred",
+        "relation": "disjoint",
+        "witnessAB": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": true
+        },
+        "witnessBA": {
+          "Badge": true,
+          "Banned": true,
+          "Trained": false
+        },
+        "both": null,
+        "neither": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 1,
+          "onlyB": 2,
+          "both": 0,
+          "neither": 5
+        }
+      },
+      {
+        "a": "Admitted",
+        "b": "Lenient",
+        "relation": "narrower",
+        "witnessAB": null,
+        "witnessBA": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "both": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": true
+        },
+        "neither": {
+          "Badge": false,
+          "Banned": true,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 0,
+          "onlyB": 5,
+          "both": 1,
+          "neither": 2
+        }
+      },
+      {
+        "a": "Admitted",
+        "b": "Barred",
+        "relation": "disjoint",
+        "witnessAB": {
+          "Badge": true,
+          "Banned": false,
+          "Trained": true
+        },
+        "witnessBA": {
+          "Badge": true,
+          "Banned": true,
+          "Trained": false
+        },
+        "both": null,
+        "neither": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 1,
+          "onlyB": 2,
+          "both": 0,
+          "neither": 5
+        }
+      },
+      {
+        "a": "Lenient",
+        "b": "Barred",
+        "relation": "broader",
+        "witnessAB": {
+          "Badge": false,
+          "Banned": false,
+          "Trained": false
+        },
+        "witnessBA": null,
+        "both": {
+          "Badge": true,
+          "Banned": true,
+          "Trained": false
+        },
+        "neither": {
+          "Badge": false,
+          "Banned": true,
+          "Trained": false
+        },
+        "counts": {
+          "onlyA": 4,
+          "onlyB": 0,
+          "both": 2,
+          "neither": 2
+        }
+      }
+    ]
+  },
+  "quotient": {
+    "tree": [
+      [
+        "lab",
+        "Distinctions"
+      ],
+      [
+        "agent",
+        "Bea"
+      ],
+      [
+        "coin",
+        "Badge",
+        "1/2"
+      ],
+      [
+        "coin",
+        "Banned",
+        "1/4"
+      ],
+      [
+        "coin",
+        "Trained",
+        "1/2"
+      ],
+      [
+        "ask",
+        "First",
+        "Cleared"
+      ],
+      [
+        "ask",
+        "Second",
+        "Cleared"
+      ],
+      [
+        "ask",
+        "Third",
+        "Cleared"
+      ],
+      [
+        "ask",
+        "A",
+        "Qualified"
+      ],
+      [
+        "ask",
+        "B",
+        "Qualified"
+      ],
+      [
+        "ask",
+        "Soft",
+        "Lenient"
+      ],
+      [
+        "ask",
+        "Rejected",
+        "Barred"
+      ],
+      [
+        "validate",
+        "Compare"
+      ],
+      [
+        "expect",
+        "Same",
+        [
+          "eq",
+          "First",
+          "3/8"
+        ]
+      ],
+      [
+        "expect",
+        "Both",
+        [
+          "eq",
+          "A",
+          "3/16"
+        ]
+      ],
+      [
+        "invariant",
+        "Safe",
+        [
+          "implies",
+          [
+            "and",
+            "Badge",
+            [
+              "not",
+              "Banned"
+            ]
+          ],
+          "Badge"
+        ]
+      ]
+    ],
+    "defs": [
+      {
+        "name": "Cleared",
+        "body": [
+          "and",
+          "Badge",
+          [
+            "not",
+            "Banned"
+          ]
+        ]
+      },
+      {
+        "name": "Qualified",
+        "body": [
+          "and",
+          "Cleared",
+          "Trained"
+        ]
+      },
+      {
+        "name": "Lenient",
+        "body": [
+          "or",
+          "Badge",
+          [
+            "not",
+            "Banned"
+          ]
+        ]
+      },
+      {
+        "name": "Barred",
+        "body": [
+          "and",
+          "Badge",
+          "Banned"
+        ]
+      }
+    ],
+    "removed": [
+      {
+        "i": 1,
+        "d": {
+          "name": "Ready",
+          "body": [
+            "and",
+            [
+              "not",
+              "Banned"
+            ],
+            "Badge"
+          ]
+        }
+      },
+      {
+        "i": 2,
+        "d": {
+          "name": "Unless",
+          "body": [
+            "not",
+            [
+              "or",
+              "Banned",
+              [
+                "not",
+                "Badge"
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "i": 4,
+        "d": {
+          "name": "Admitted",
+          "body": [
+            "and",
+            "Trained",
+            "Cleared"
+          ]
+        }
+      }
+    ],
+    "patches": [
+      {
+        "i": -1,
+        "path": [
+          6,
+          2
+        ],
+        "before": "Ready",
+        "after": "Cleared"
+      },
+      {
+        "i": -1,
+        "path": [
+          7,
+          2
+        ],
+        "before": "Unless",
+        "after": "Cleared"
+      },
+      {
+        "i": -1,
+        "path": [
+          9,
+          2
+        ],
+        "before": "Admitted",
+        "after": "Qualified"
+      },
+      {
+        "i": 3,
+        "path": [
+          1
+        ],
+        "before": "Ready",
+        "after": "Cleared"
+      }
+    ]
+  },
+  "proof": {
+    "grammar": true,
+    "geometry": true,
+    "symbols": true,
+    "expansion": true,
+    "report": true,
+    "ledger": true,
+    "comparisons": 56
+  },
+  "checks": {
+    "format": "Pari validation 0.9",
+    "name": "Distinctions",
+    "title": "Compare",
+    "mode": "lab",
+    "domain": "all",
+    "ok": true,
+    "status": "pass",
+    "text": "lab Distinctions\nagent Bea\ncoin Badge 1/2\ncoin Banned 1/4\ncoin Trained 1/2\nask First Badge & !Banned\nask Second !Banned & Badge\nask Third !(Banned | !Badge)\nask A !Banned & Badge & Trained\nask B Trained & (Badge & !Banned)\nask Soft Badge | !Banned\nask Rejected Badge & Banned\n\nvalidate Compare\nexpect Same First eq 3/8\nexpect Both A eq 3/16\ninvariant Safe Badge & !Banned -> Badge",
+    "runs": [
+      {
+        "agent": "Bea",
+        "status": "pass",
+        "verified": true,
+        "admissible": 8,
+        "retained": 8,
+        "mean": {},
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "Same",
+            "op": "expect",
+            "statement": "expect Same First eq 3/8",
+            "status": "pass",
+            "message": "First = 3/8.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Both",
+            "op": "expect",
+            "statement": "expect Both A eq 3/16",
+            "status": "pass",
+            "message": "A = 3/16.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Safe",
+            "op": "invariant",
+            "statement": "invariant Safe Badge & !Banned -> Badge",
+            "status": "pass",
+            "message": "All 8 cases agree.",
+            "witness": null,
+            "tests": 8
+          }
+        ],
+        "queries": [
+          {
+            "id": "First",
+            "formula": "Badge & !Banned",
+            "condition": null,
+            "p": "3/8",
+            "count": 8,
+            "yes": 2,
+            "numerator": "3/8",
+            "denominator": "1",
+            "examples": [
+              "C5",
+              "C6"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Second",
+            "formula": "!Banned & Badge",
+            "condition": null,
+            "p": "3/8",
+            "count": 8,
+            "yes": 2,
+            "numerator": "3/8",
+            "denominator": "1",
+            "examples": [
+              "C5",
+              "C6"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Third",
+            "formula": "!(Banned | !Badge)",
+            "condition": null,
+            "p": "3/8",
+            "count": 8,
+            "yes": 2,
+            "numerator": "3/8",
+            "denominator": "1",
+            "examples": [
+              "C5",
+              "C6"
+            ],
+            "verified": true
+          },
+          {
+            "id": "A",
+            "formula": "!Banned & Badge & Trained",
+            "condition": null,
+            "p": "3/16",
+            "count": 8,
+            "yes": 1,
+            "numerator": "3/16",
+            "denominator": "1",
+            "examples": [
+              "C6"
+            ],
+            "verified": true
+          },
+          {
+            "id": "B",
+            "formula": "Trained & (Badge & !Banned)",
+            "condition": null,
+            "p": "3/16",
+            "count": 8,
+            "yes": 1,
+            "numerator": "3/16",
+            "denominator": "1",
+            "examples": [
+              "C6"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Soft",
+            "formula": "Badge | !Banned",
+            "condition": null,
+            "p": "7/8",
+            "count": 8,
+            "yes": 6,
+            "numerator": "7/8",
+            "denominator": "1",
+            "examples": [
+              "C1",
+              "C2",
+              "C5"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Rejected",
+            "formula": "Badge & Banned",
+            "condition": null,
+            "p": "1/8",
+            "count": 8,
+            "yes": 2,
+            "numerator": "1/8",
+            "denominator": "1",
+            "examples": [
+              "C7",
+              "C8"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      }
+    ],
+    "exchange": {
+      "ledger": [],
+      "deliveries": []
+    }
+  },
+  "forecastVocabulary": [
+    {
+      "name": "Cleared",
+      "body": [
+        "and",
+        "Badge",
+        [
+          "not",
+          "Banned"
+        ]
+      ]
+    },
+    {
+      "name": "Ready",
+      "body": [
+        "and",
+        [
+          "not",
+          "Banned"
+        ],
+        "Badge"
+      ]
+    },
+    {
+      "name": "Unless",
+      "body": [
+        "not",
+        [
+          "or",
+          "Banned",
+          [
+            "not",
+            "Badge"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Qualified",
+      "body": [
+        "and",
+        [
+          "and",
+          [
+            "not",
+            "Banned"
+          ],
+          "Badge"
+        ],
+        "Trained"
+      ]
+    },
+    {
+      "name": "Admitted",
+      "body": [
+        "and",
+        "Trained",
+        [
+          "and",
+          "Badge",
+          [
+            "not",
+            "Banned"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Lenient",
+      "body": [
+        "or",
+        "Badge",
+        [
+          "not",
+          "Banned"
+        ]
+      ]
+    },
+    {
+      "name": "Barred",
+      "body": [
+        "and",
+        "Badge",
+        "Banned"
+      ]
+    }
+  ],
+  "evidence": null,
+  "versions": []
+}

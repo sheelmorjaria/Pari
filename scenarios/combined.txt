@@ -1,0 +1,450 @@
+# pack gallery@0.6
+# pack rail-network@0.6
+# pack workshop@0.6
+# pack festival@0.6
+# pack greenhouse@0.6
+# pack parcel-delivery@0.6
+# pack tool-lending@0.6
+# pack editorial-review@0.6
+# pack containment@0.6
+# pack hierarchy@0.6
+# pack time@0.6
+# pack causality@0.6
+# pack probability-bands@0.6
+# pack intention@0.6
+# pack abstraction@0.6
+# pack event-roles@0.6
+# pack couriers@0.6
+type Artist circle
+type Work box
+type Thing circle
+type Region hexagon extends Thing
+type Place hexagon extends Region
+type Room box extends Place
+type Site diamond extends Place
+type Station box
+
+object Mira Artist
+object Sol Artist
+object Tide Work
+object Echo Work
+object East Room
+object West Room
+object Dune Station
+object Vale Station
+object Mill Site
+
+relation made Artist Work solid
+relation hangsIn Work Room dashed
+relation exhibitsIn Artist Room double
+relation createdBy Work Artist solid
+relation nearStation Room Station solid
+relation reaches Station Station dashed
+relation onward Room Station double
+relation inside Thing Region solid
+
+tell Mira made Tide
+tell Sol made Echo
+tell Tide hangsIn East
+tell Echo hangsIn West
+deny Mira exhibitsIn West
+tell East nearStation Dune
+tell East inside Mill
+
+rule exhibit: ?a made ?w & ?w hangsIn ?r -> ?a exhibitsIn ?r
+rule artworkCredit: ?a made ?w -> ?w createdBy ?a
+rule routeFromRoom: ?r nearStation ?s & ?s reaches ?d -> ?r onward ?d
+action takeDown: ?w hangsIn ?r -> remove ?w hangsIn ?r & add ! ?w hangsIn ?r
+
+ask Mira exhibitsIn East
+ask Sol exhibitsIn East
+ask Tide createdBy Mira
+want Mira exhibitsIn West
+ask East onward Vale
+
+object Hill Station
+object Port Station
+
+relation direct Station Station solid
+
+tell Dune direct Hill
+tell Hill direct Port
+tell Port direct Vale
+deny Vale reaches Dune
+
+rule start: ?a direct ?b -> ?a reaches ?b
+rule railPath: ?a reaches ?b & ?b direct ?c & ?a != ?c -> ?a reaches ?c
+action closeLink: ?a direct ?b -> remove ?a direct ?b & add ! ?a direct ?b
+
+ask Dune reaches Vale
+ask Vale reaches Dune
+type Person circle
+type Fellow diamond extends Person
+type Tool diamond
+
+object Ari Fellow
+object Lin Person
+object Lathe Tool
+object Saw Tool
+
+relation trained Person Tool solid
+relation suspended Person Tool dashed
+relation mayUse Person Tool double
+
+tell Ari trained Lathe
+tell Ari suspended Lathe
+tell Lin trained Saw
+deny Lin trained Lathe
+
+rule qualify: ?p trained ?t -> ?p mayUse ?t
+rule stop: ?p suspended ?t -> ! ?p mayUse ?t
+action reinstate: ?p suspended ?t -> remove ?p suspended ?t
+
+ask Ari mayUse Lathe
+ask Lin mayUse Lathe
+want Lin mayUse Saw
+
+type Stockroom hexagon
+type Component box
+type Batch capsule
+object Store Stockroom
+object Bolts Component
+object Repair Batch
+relation needsPart Batch Component dashed
+relation approvedAt Batch Stockroom solid
+relation canSupply Stockroom Component double
+relation readyAt Batch Stockroom double
+tell Repair needsPart Bolts
+tell Repair approvedAt Store
+value Stock number 12 bolt
+value BatchSize number 5 bolt
+calc NextStock subtract Stock BatchSize
+test enough: Stock ge BatchSize -> Store canSupply Bolts
+rule releaseBatch: ?j needsPart ?i & ?j approvedAt ?s & ?s canSupply ?i -> ?j readyAt ?s
+action issueBatch: ?j readyAt ?s -> set Stock NextStock
+want Repair readyAt Store
+ask Store canSupply Bolts
+type Event capsule
+
+object Doors Event
+object Reading Event
+object Music Event
+object Close Event
+
+relation before Event Event solid
+relation usesTool Event Tool solid
+relation canAssist Person Event double
+
+tell Doors before Reading
+tell Reading before Music
+tell Music before Close
+tell Reading usesTool Saw
+
+rule order: ?a before ?b & ?b before ?c -> ?a before ?c
+rule reverse: ?a before ?b -> ! ?b before ?a
+rule staffEvent: ?p mayUse ?t & ?e usesTool ?t -> ?p canAssist ?e
+action releaseTool: ?e usesTool ?t -> remove ?e usesTool ?t
+
+ask Doors before Close
+ask Music before Reading
+ask Lin canAssist Reading
+type Container box extends Thing
+type SeedTray capsule extends Container
+type House diamond extends Region
+
+object Tray SeedTray
+object Bay Region
+object Glass House
+
+relation locatedIn Thing House double
+relation monitored Container House dashed
+relation needsMonitor Container House dashed
+
+tell Tray inside Bay
+tell Bay inside Glass
+tell Bay locatedIn Glass
+tell Tray needsMonitor Glass
+
+rule nest: ?a inside ?b & ?b inside ?c & ?a != ?c -> ?a inside ?c
+rule houseLocation: ?a inside ?b & ?b locatedIn ?h -> ?a locatedIn ?h
+action monitor: ?t needsMonitor ?h & ?t locatedIn ?h -> remove ?t needsMonitor ?h & add ?t monitored ?h
+
+ask Tray inside Glass
+ask Tray locatedIn Glass
+want Tray monitored Glass
+type Parcel box
+type Depot hexagon
+type Zone circle
+
+object Fern Parcel
+object Pier Depot
+object Park Depot
+object North Zone
+object South Zone
+
+relation at Parcel Depot solid
+relation boundFor Parcel Depot dashed
+relation inZone Depot Zone solid
+relation within Parcel Zone double
+
+tell Fern at Pier
+tell Fern boundFor Park
+tell Pier inZone North
+tell Park inZone South
+
+rule locate: ?p at ?d & ?d inZone ?z -> ?p within ?z
+action deliver: ?p at ?a & ?p boundFor ?b & ?a != ?b -> remove ?p at ?a & remove ?p boundFor ?b & add ?p at ?b
+
+ask Fern within North
+want Fern within South
+type Reader circle
+type Branch hexagon
+
+object Ava Reader
+object Leo Reader
+object Drill Tool
+object River Branch
+object Press Tool
+
+relation holds Reader Tool solid
+relation requests Reader Tool dashed
+relation storedAt Tool Branch solid
+relation belongsTo Tool Branch double
+relation responsible Reader Tool double
+relation hasOptionAt Person Branch double
+
+tell Drill belongsTo River
+tell Saw belongsTo River
+tell Saw storedAt River
+tell Drill storedAt River
+tell Ava requests Drill
+tell Leo requests Saw
+tell Press belongsTo River
+tell Press storedAt River
+deny Ava requests Saw
+
+rule custody: ?r holds ?t -> ?r responsible ?t
+action lend: ?r requests ?t & ?t storedAt ?b -> remove ?t storedAt ?b & remove ?r requests ?t & add ?r holds ?t
+action returnTool: ?r holds ?t & ?t belongsTo ?b -> remove ?r holds ?t & add ?t storedAt ?b
+rule optionAt: ?p mayUse ?t & ?t storedAt ?b -> ?p hasOptionAt ?b
+
+ask Ava responsible Drill
+ask Leo responsible Saw
+type Editor diamond extends Person
+type Article box
+
+object Inez Editor
+object Luca Person
+object Opal Article
+
+relation wrote Person Article solid
+relation reviewing Editor Article dashed
+relation cleared Editor Article solid
+relation canRelease Editor Article double
+relation released Editor Article double
+relation published Person Article solid
+relation needs Article Tool solid
+relation printableAt Article Branch double
+
+tell Luca wrote Opal
+tell Inez reviewing Opal
+tell Opal needs Press
+
+rule permit: ?e cleared ?w -> ?e canRelease ?w
+rule publishCredit: ?a wrote ?w & ?e released ?w -> ?a published ?w
+action accept: ?e reviewing ?w -> remove ?e reviewing ?w & add ?e cleared ?w
+action publish: ?e canRelease ?w -> add ?e released ?w
+rule printingSite: ?a needs ?t & ?t storedAt ?b -> ?a printableAt ?b
+
+want Luca published Opal
+ask Opal printableAt River
+
+object Loft Room
+object Valley Place
+
+
+tell Loft inside Mill
+tell Mill inside Valley
+tell Glass inside Mill
+deny Valley inside Mill
+
+action detach: ?x inside ?y -> remove ?x inside ?y
+
+ask Loft inside Valley
+type Item box
+type Staff circle extends Item
+type Lead diamond extends Staff
+type Category triangle
+
+object Jia Staff
+object Ash Lead
+object Nia Lead
+object Supervisor Category
+
+relation reportsTo Staff Lead solid
+relation overseenBy Staff Lead double
+relation instanceOf Item Category solid
+
+tell Jia reportsTo Ash
+tell Ash reportsTo Nia
+tell Ash instanceOf Supervisor
+deny Nia reportsTo Ash
+
+rule directLead: ?s reportsTo ?l -> ?s overseenBy ?l
+rule leadChain: ?s overseenBy ?l & ?l reportsTo ?h & ?s != ?h -> ?s overseenBy ?h
+action vacatePost: ?s reportsTo ?l -> remove ?s reportsTo ?l
+
+ask Jia overseenBy Nia
+
+object Dawn Event
+object Departure Event
+object Arrival Event
+object Switch Event
+
+
+tell Dawn before Departure
+tell Departure before Arrival
+tell Arrival before Switch
+tell Arrival before Doors
+
+action withdrawOrder: ?a before ?b -> remove ?a before ?b
+
+ask Dawn before Arrival
+ask Arrival before Dawn
+
+relation withinWindow Event Event dashed
+value DepartureAt instant 2026-12-31T23:50+00:00
+value ArrivalAt instant 2027-01-01T01:25+01:00
+value TimeLimit duration 40
+value DelayBy duration 10
+calc TravelTime elapsed DepartureAt ArrivalAt
+calc LateArrival shift ArrivalAt DelayBy
+test punctual: TravelTime le TimeLimit -> Departure withinWindow Arrival
+action delay: ?d withinWindow ?a -> set ArrivalAt LateArrival
+ask Departure withinWindow Arrival
+
+object Light Event
+object Bell Event
+
+relation causes Event Event double
+
+tell Switch causes Light
+tell Light before Bell
+deny Switch causes Bell
+
+rule precedence: ?a causes ?b -> ?a before ?b
+action retractCause: ?a causes ?b -> remove ?a causes ?b
+
+ask Switch before Light
+ask Light causes Bell
+type Band triangle
+type Review box
+
+object Rain Event
+object Likely Band
+object Routine Review
+object Extra Review
+object Unlikely Band
+
+relation assessedAs Event Band dashed
+relation callsFor Band Review solid
+relation reviewLevel Event Review double
+relation revisedTo Event Band dashed
+
+tell Rain assessedAs Likely
+tell Likely callsFor Extra
+tell Rain revisedTo Unlikely
+tell Unlikely callsFor Routine
+deny Rain reviewLevel Extra
+
+rule handling: ?e assessedAs ?b & ?b callsFor ?r -> ?e reviewLevel ?r
+action revise: ?e assessedAs ?a & ?e revisedTo ?b & ?a != ?b -> remove ?e assessedAs ?a & remove ?e revisedTo ?b & add ?e assessedAs ?b & set RainChance UpdatedChance
+
+ask Rain reviewLevel Extra
+
+relation meetsCutoff Event Band double
+value RainChance probability 0.80
+value UpdatedChance probability 0.35
+value LikelyCutoff probability 0.70
+calc DryChance complement RainChance
+test rainCutoff: RainChance ge LikelyCutoff -> Rain meetsCutoff Likely
+want Rain meetsCutoff Likely
+type Task box extends Event
+
+object Mei Person
+object Plant Task
+
+relation intends Person Task dashed
+relation finished Person Task solid
+relation plans Person Task double
+
+tell Mei intends Plant
+tell Plant assessedAs Likely
+deny Mei finished Plant
+
+rule plan: ?a intends ?t -> ?a plans ?t
+action complete: ?a intends ?t -> remove ?a intends ?t & add ?a finished ?t
+
+ask Mei plans Plant
+want Mei finished Plant
+
+object Kite Item
+object Toy Category
+object Object Category
+object Worker Category
+object Keepsake Category
+object Fan Item
+
+relation narrower Category Category double
+
+tell Kite instanceOf Toy
+tell Toy narrower Object
+tell Supervisor narrower Worker
+tell Fan instanceOf Keepsake
+deny Kite instanceOf Object
+
+rule generalise: ?i instanceOf ?k & ?k narrower ?g -> ?i instanceOf ?g
+action withdrawDenial: ?i instanceOf ?k & ! ?i instanceOf ?k -> remove ! ?i instanceOf ?k
+
+ask Kite instanceOf Object
+type Transfer hexagon
+
+object Alex Person
+object Mara Person
+object Swap Transfer
+
+relation giver Transfer Person solid
+relation recipient Transfer Person solid
+relation item Transfer Item solid
+relation received Person Item double
+relation gaveTo Person Person double
+relation receivedKind Person Category double
+
+tell Swap giver Alex
+tell Swap recipient Mara
+tell Swap item Fan
+
+rule receive: ?e recipient ?who & ?e item ?what -> ?who received ?what
+rule handover: ?e giver ?a & ?e recipient ?b & ?a != ?b -> ?a gaveTo ?b
+rule receivedCategory: ?p received ?i & ?i instanceOf ?k -> ?p receivedKind ?k
+action returnToGiver: ?t recipient ?b & ?t giver ?a & ?a != ?b -> remove ?t recipient ?b & add ?t recipient ?a
+
+ask Mara received Fan
+ask Alex gaveTo Mara
+type Courier diamond
+
+object Lian Courier
+object Kai Courier
+
+relation covers Courier Zone solid
+relation handles Courier Parcel double
+
+tell Lian covers North
+tell Kai covers South
+deny Lian covers South
+
+rule assign: ?p within ?z & ?c covers ?z -> ?c handles ?p
+action endShift: ?c covers ?z -> remove ?c covers ?z
+
+ask Lian handles Fern
+want Kai handles Fern

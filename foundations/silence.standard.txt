@@ -1,0 +1,4 @@
+missing = split
+conflict = stop
+alternatives = intersect support
+output = record

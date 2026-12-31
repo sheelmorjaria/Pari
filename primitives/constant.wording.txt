@@ -1,0 +1,2 @@
+distance = 0
+strength = clip(0.5 + 0 * distance,0,1)

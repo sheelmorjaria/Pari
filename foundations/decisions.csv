@@ -1,0 +1,24 @@
+id,task,leaders,answer,panelPass,inputViolations,proof,necessary,graph,boundary
+archive,record,L03,N,true,0,grounded,FaithfulFormula ReferenceTrusted TransferAccepted,grounded,barrier
+conflict,record,L03 L09 L15,B,true,0,grounded,FaithfulFormula ReferenceTrusted TransferAccepted,grounded,barrier
+register,fact,L17 L18,F,true,0,grounded,FaithfulFormula ReferenceTrusted TransferAccepted Bivalence AbsenceMeansFalse,grounded,barrier
+reverse,fact,L17 L18,?,true,82,blocked,,grounded,barrier
+clean,fact,L01 L02 L03 L04 L05 L06 L07 L08 L09 L10 L11 L12 L13 L14 L15 L16 L17 L18,?,false,52,blocked,,grounded,barrier
+silence,fact,L07 L08 L09 L10 L11 L12,?,false,0,grounded,FaithfulFormula Bivalence,grounded,barrier
+truth,fact,L11 L12,T,true,0,grounded,FaithfulFormula Bivalence,grounded,barrier
+conflict-truth,fact,L05 L06 L11 L12 L17 L18,?,true,0,blocked,,grounded,barrier
+alternative,record,L03,N,true,0,grounded,FaithfulFormula ReferenceTrusted TransferAccepted,grounded,barrier
+cycle,record,L03,N,true,0,grounded,FaithfulFormula ReferenceTrusted TransferAccepted,circular,barrier
+self,record,L03,N,true,0,grounded,FaithfulFormula ReferenceTrusted TransferAccepted,circular,barrier
+anchored,record,L03,N,true,0,grounded,FaithfulFormula ReferenceTrusted TransferAccepted,grounded,barrier
+open,record,L03,N,true,0,grounded,FaithfulFormula ReferenceTrusted TransferAccepted,open,barrier
+regress,record,L03,N,true,0,grounded,FaithfulFormula ReferenceTrusted TransferAccepted,regress,barrier
+finite,record,L03,N,true,0,grounded,FaithfulFormula ReferenceTrusted TransferAccepted,grounded,barrier
+blocked,record,L03,N,true,0,grounded,FaithfulFormula ReferenceTrusted TransferAccepted,blocked,barrier
+adaptive,fact,L11 L12,T,true,0,grounded,FaithfulFormula Bivalence,grounded,discoverable
+budget,fact,L11 L12,T,true,0,grounded,FaithfulFormula Bivalence,grounded,budget
+irreducible,fact,L11 L12,T,true,0,grounded,FaithfulFormula Bivalence,grounded,barrier
+settled,fact,L11 L12,T,true,0,grounded,FaithfulFormula Bivalence,grounded,settled
+switch,fact,L11 L12,T,true,0,grounded,FaithfulFormula Bivalence,grounded,barrier
+observed,record,L03,N,true,0,grounded,FaithfulFormula ReferenceTrusted TransferAccepted,grounded,settled
+conditional,fact,L11 L12,?,true,1,grounded,FaithfulFormula Bivalence QueryReportsTrusted,grounded,barrier

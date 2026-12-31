@@ -1,0 +1,20 @@
+# pack editorial-review@0.6
+type Person circle
+type Editor diamond extends Person
+type Article box
+type Tool diamond
+type Branch hexagon
+relation wrote Person Article solid
+relation reviewing Editor Article dashed
+relation cleared Editor Article solid
+relation canRelease Editor Article double
+relation released Editor Article double
+relation published Person Article solid
+relation needs Article Tool solid
+relation storedAt Tool Branch solid
+relation printableAt Article Branch double
+rule permit: ?e cleared ?w -> ?e canRelease ?w
+rule publishCredit: ?a wrote ?w & ?e released ?w -> ?a published ?w
+rule printingSite: ?a needs ?t & ?t storedAt ?b -> ?a printableAt ?b
+action accept: ?e reviewing ?w -> remove ?e reviewing ?w & add ?e cleared ?w
+action publish: ?e canRelease ?w -> add ?e released ?w

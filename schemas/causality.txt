@@ -1,0 +1,6 @@
+# pack causality@0.6
+type Event capsule
+relation causes Event Event double
+relation before Event Event solid
+rule precedence: ?a causes ?b -> ?a before ?b
+action retractCause: ?a causes ?b -> remove ?a causes ?b

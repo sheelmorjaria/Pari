@@ -1,0 +1,54 @@
+pack_a,pack_b,shared_declarations,new_signed_link
+gallery,rail-network,4,East onward Hill
+gallery,rail-network,4,East onward Port
+gallery,rail-network,4,East onward Vale
+gallery,containment,7,East inside Valley
+workshop,festival,5,Lin canAssist Reading
+workshop,tool-lending,4,Lin hasOptionAt River
+festival,time,3,! Close before Arrival
+festival,time,3,! Close before Dawn
+festival,time,3,! Close before Departure
+festival,time,3,! Music before Arrival
+festival,time,3,! Music before Dawn
+festival,time,3,! Music before Departure
+festival,time,3,! Reading before Arrival
+festival,time,3,! Reading before Dawn
+festival,time,3,! Reading before Departure
+festival,time,3,Arrival before Close
+festival,time,3,Arrival before Music
+festival,time,3,Arrival before Reading
+festival,time,3,Dawn before Close
+festival,time,3,Dawn before Music
+festival,time,3,Dawn before Reading
+festival,time,3,Departure before Close
+festival,time,3,Departure before Music
+festival,time,3,Departure before Reading
+festival,causality,2,! Bell before Light
+festival,causality,2,! Bell before Switch
+festival,causality,2,! Light before Switch
+festival,causality,2,Switch before Bell
+greenhouse,containment,5,Bay inside Mill
+greenhouse,containment,5,Bay inside Valley
+greenhouse,containment,5,Tray inside Mill
+greenhouse,containment,5,Tray inside Valley
+parcel-delivery,couriers,6,Lian handles Fern
+tool-lending,editorial-review,6,Opal printableAt River
+hierarchy,abstraction,4,Ash instanceOf Worker
+time,causality,3,! Bell before Arrival
+time,causality,3,! Bell before Dawn
+time,causality,3,! Bell before Departure
+time,causality,3,! Bell before Light
+time,causality,3,! Bell before Switch
+time,causality,3,! Light before Arrival
+time,causality,3,! Light before Dawn
+time,causality,3,! Light before Departure
+time,causality,3,! Light before Switch
+time,causality,3,Arrival before Bell
+time,causality,3,Arrival before Light
+time,causality,3,Dawn before Bell
+time,causality,3,Dawn before Light
+time,causality,3,Departure before Bell
+time,causality,3,Departure before Light
+time,causality,3,Switch before Bell
+probability-bands,intention,4,Plant reviewLevel Extra
+abstraction,event-roles,4,Mara receivedKind Keepsake

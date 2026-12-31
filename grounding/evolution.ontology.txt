@@ -1,0 +1,17 @@
+concept BaseLamOpe = Lamp & Open
+concept IsLamOpeNoScr = BaseLamOpe & !Screen
+concept IsLamOpeNoScrOrByp = BaseLamOpe & (!Screen | Bypass)
+concept Delta1To2 = IsLamOpeNoScrOrByp & !IsLamOpeNoScr
+
+lab PariSpace
+agent PariAgent
+coin Lamp 1/2
+coin Open 1/2
+coin Screen 1/2
+coin Bypass 1/2
+ask PariRead1 IsLamOpeNoScr
+ask PariRead2 IsLamOpeNoScrOrByp
+
+validate PariTruth
+equivalent PariCheck1 Lamp & Open & !Screen == Lamp & Open & !Screen
+equivalent PariCheck2 Lamp & Open & (!Screen | Bypass) == Lamp & Open & (!Screen | Bypass)

@@ -1,0 +1,129 @@
+{
+  "proof": {
+    "atoms": [
+      "A",
+      "B"
+    ],
+    "actual": "11",
+    "facts": [],
+    "rules": [
+      {
+        "id": "R1",
+        "if": [
+          "A"
+        ],
+        "then": "B"
+      },
+      {
+        "id": "R2",
+        "if": [
+          "!A"
+        ],
+        "then": "B"
+      }
+    ],
+    "query": "B"
+  },
+  "contract": {
+    "self": true,
+    "total": true,
+    "loop": true
+  },
+  "audit": {
+    "validators": [
+      {
+        "id": "Shape",
+        "uses": [
+          "Draft"
+        ]
+      },
+      {
+        "id": "Meaning",
+        "uses": [
+          "Lexicon"
+        ]
+      }
+    ],
+    "worlds": [
+      {
+        "id": "Good",
+        "valid": 1,
+        "bits": "11",
+        "faults": []
+      },
+      {
+        "id": "BadShape",
+        "valid": 0,
+        "bits": "01",
+        "faults": []
+      },
+      {
+        "id": "BadMeaning",
+        "valid": 0,
+        "bits": "10",
+        "faults": []
+      },
+      {
+        "id": "GoodVariant",
+        "valid": 1,
+        "bits": "01",
+        "faults": []
+      }
+    ],
+    "selected": [
+      "Shape",
+      "Meaning"
+    ],
+    "trust": []
+  },
+  "reflection": {
+    "nodes": [
+      {
+        "id": "Verdict",
+        "op": "is",
+        "args": [
+          "Verdict"
+        ]
+      }
+    ],
+    "goal": "Verdict"
+  },
+  "language": {
+    "kind": "table",
+    "value": {
+      "question": "Was the key turned?",
+      "operators": [
+        "Light",
+        "Key",
+        "Signal"
+      ],
+      "worlds": [
+        {
+          "id": "W00",
+          "bits": "000",
+          "target": 0
+        },
+        {
+          "id": "W01",
+          "bits": "011",
+          "target": 1
+        },
+        {
+          "id": "W10",
+          "bits": "101",
+          "target": 0
+        },
+        {
+          "id": "W11",
+          "bits": "110",
+          "target": 1
+        }
+      ],
+      "allowed": [
+        "Light"
+      ],
+      "weights": null
+    }
+  },
+  "steps": []
+}

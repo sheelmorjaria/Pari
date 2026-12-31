@@ -1,0 +1,6 @@
+# pack coastal-line@0.6
+type Stop circle
+object Terminus Stop
+object Beach Stop
+relation runsTo Stop Stop dashed
+tell Terminus runsTo Beach

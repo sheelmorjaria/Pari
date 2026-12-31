@@ -1,0 +1,4774 @@
+{
+  "format": "Pari 0.15 framework review",
+  "csv": "id,phase,source,base.Lamp,space.East.a,space.East.b,event\nS97,study,Fourth,0,49,43,0\nS98,study,Fourth,0,49,45,0\nS99,study,Fourth,0,49,53,0\nS100,study,Fourth,0,49,55,0\nS101,study,Fourth,0,49,43,0\nS102,study,Fourth,0,49,45,0\nS103,study,Fourth,0,49,53,0\nS104,study,Fourth,0,49,55,0\nS105,study,Fourth,0,49,48,0\nS106,study,Fourth,0,49,49,0\nS107,study,Fourth,0,49,50,0\nS108,study,Fourth,0,49,49,0\nS109,study,Fourth,0,49,48,0\nS110,study,Fourth,0,49,49,0\nS111,study,Fourth,0,49,50,0\nS112,study,Fourth,0,49,49,0\nS113,study,Fourth,1,49,43,1\nS114,study,Fourth,1,49,45,1\nS115,study,Fourth,1,49,53,1\nS116,study,Fourth,1,49,55,1\nS117,study,Fourth,1,49,43,1\nS118,study,Fourth,1,49,45,1\nS119,study,Fourth,1,49,53,1\nS120,study,Fourth,1,49,55,1\nS121,study,Fourth,1,49,48,1\nS122,study,Fourth,1,49,49,1\nS123,study,Fourth,1,49,50,1\nS124,study,Fourth,1,49,49,1\nS125,study,Fourth,1,49,48,1\nS126,study,Fourth,1,49,49,1\nS127,study,Fourth,1,49,50,1\nS128,study,Fourth,1,49,49,1\nFuture32,choose,Later1,0,101,97,0\nFuture33,choose,Later1,0,101,100,0\nFuture34,choose,Later1,0,101,101,0\nFuture35,choose,Later1,0,101,102,0\nFuture36,choose,Later1,0,101,105,0\nFuture37,choose,Later1,1,101,97,1\nFuture38,choose,Later1,1,101,100,1\nFuture39,choose,Later1,1,101,101,1\nFuture40,choose,Later1,1,101,102,1\nFuture41,choose,Later1,1,101,105,1\nFuture42,check,Later2,0,102,98,0\nFuture43,check,Later2,0,102,101,0\nFuture44,check,Later2,0,102,102,0\nFuture45,check,Later2,0,102,103,0\nFuture46,check,Later2,0,102,106,0\nFuture47,check,Later2,1,102,98,1\nFuture48,check,Later2,1,102,101,1\nFuture49,check,Later2,1,102,102,1\nFuture50,check,Later2,1,102,103,1\nFuture51,check,Later2,1,102,106,1\nFuture52,repeat,Later3,0,103,99,0\nFuture53,repeat,Later3,0,103,102,0\nFuture54,repeat,Later3,0,103,103,0\nFuture55,repeat,Later3,0,103,104,0\nFuture56,repeat,Later3,0,103,107,0\nFuture57,repeat,Later3,1,103,99,1\nFuture58,repeat,Later3,1,103,102,1\nFuture59,repeat,Later3,1,103,103,1\nFuture60,repeat,Later3,1,103,104,1\nFuture61,repeat,Later3,1,103,107,1",
+  "origin": {
+    "format": "Pari 0.15 framework review",
+    "csv": "id,phase,source,base.Lamp,space.East.a,space.East.b,event\nS1,study,First,0,10,4,0\nS2,study,First,0,10,6,0\nS3,study,First,0,10,14,0\nS4,study,First,0,10,16,0\nS5,study,First,0,10,4,0\nS6,study,First,0,10,6,0\nS7,study,First,0,10,14,0\nS8,study,First,0,10,16,0\nS9,study,First,0,10,9,1\nS10,study,First,0,10,10,1\nS11,study,First,0,10,11,0\nS12,study,First,0,10,10,0\nS13,study,First,0,10,9,0\nS14,study,First,0,10,10,0\nS15,study,First,0,10,11,0\nS16,study,First,0,10,10,0\nS17,study,First,1,10,4,1\nS18,study,First,1,10,6,1\nS19,study,First,1,10,14,0\nS20,study,First,1,10,16,0\nS21,study,First,1,10,4,0\nS22,study,First,1,10,6,0\nS23,study,First,1,10,14,0\nS24,study,First,1,10,16,0\nS25,study,First,1,10,9,1\nS26,study,First,1,10,10,1\nS27,study,First,1,10,11,1\nS28,study,First,1,10,10,1\nS29,study,First,1,10,9,1\nS30,study,First,1,10,10,1\nS31,study,First,1,10,11,1\nS32,study,First,1,10,10,1\nS33,choose,Second,0,23,17,0\nS34,choose,Second,0,23,19,0\nS35,choose,Second,0,23,27,0\nS36,choose,Second,0,23,29,0\nS37,choose,Second,0,23,17,0\nS38,choose,Second,0,23,19,0\nS39,choose,Second,0,23,27,0\nS40,choose,Second,0,23,29,0\nS41,choose,Second,0,23,22,0\nS42,choose,Second,0,23,23,0\nS43,choose,Second,0,23,24,0\nS44,choose,Second,0,23,23,0\nS45,choose,Second,0,23,22,0\nS46,choose,Second,0,23,23,0\nS47,choose,Second,0,23,24,1\nS48,choose,Second,0,23,23,1\nS49,choose,Second,1,23,17,0\nS50,choose,Second,1,23,19,0\nS51,choose,Second,1,23,27,0\nS52,choose,Second,1,23,29,0\nS53,choose,Second,1,23,17,0\nS54,choose,Second,1,23,19,0\nS55,choose,Second,1,23,27,1\nS56,choose,Second,1,23,29,1\nS57,choose,Second,1,23,22,1\nS58,choose,Second,1,23,23,1\nS59,choose,Second,1,23,24,1\nS60,choose,Second,1,23,23,1\nS61,choose,Second,1,23,22,1\nS62,choose,Second,1,23,23,1\nS63,choose,Second,1,23,24,1\nS64,choose,Second,1,23,23,1\nS65,check,Third,0,36,30,0\nS66,check,Third,0,36,32,0\nS67,check,Third,0,36,40,0\nS68,check,Third,0,36,42,0\nS69,check,Third,0,36,30,0\nS70,check,Third,0,36,32,0\nS71,check,Third,0,36,40,0\nS72,check,Third,0,36,42,0\nS73,check,Third,0,36,35,0\nS74,check,Third,0,36,36,0\nS75,check,Third,0,36,37,0\nS76,check,Third,0,36,36,0\nS77,check,Third,0,36,35,1\nS78,check,Third,0,36,36,1\nS79,check,Third,0,36,37,0\nS80,check,Third,0,36,36,0\nS81,check,Third,1,36,30,0\nS82,check,Third,1,36,32,0\nS83,check,Third,1,36,40,0\nS84,check,Third,1,36,42,0\nS85,check,Third,1,36,30,1\nS86,check,Third,1,36,32,1\nS87,check,Third,1,36,40,0\nS88,check,Third,1,36,42,0\nS89,check,Third,1,36,35,1\nS90,check,Third,1,36,36,1\nS91,check,Third,1,36,37,1\nS92,check,Third,1,36,36,1\nS93,check,Third,1,36,35,1\nS94,check,Third,1,36,36,1\nS95,check,Third,1,36,37,1\nS96,check,Third,1,36,36,1\nS97,repeat,Fourth,0,49,43,0\nS98,repeat,Fourth,0,49,45,0\nS99,repeat,Fourth,0,49,53,0\nS100,repeat,Fourth,0,49,55,0\nS101,repeat,Fourth,0,49,43,0\nS102,repeat,Fourth,0,49,45,0\nS103,repeat,Fourth,0,49,53,0\nS104,repeat,Fourth,0,49,55,0\nS105,repeat,Fourth,0,49,48,0\nS106,repeat,Fourth,0,49,49,0\nS107,repeat,Fourth,0,49,50,0\nS108,repeat,Fourth,0,49,49,0\nS109,repeat,Fourth,0,49,48,0\nS110,repeat,Fourth,0,49,49,0\nS111,repeat,Fourth,0,49,50,0\nS112,repeat,Fourth,0,49,49,0\nS113,repeat,Fourth,1,49,43,1\nS114,repeat,Fourth,1,49,45,1\nS115,repeat,Fourth,1,49,53,1\nS116,repeat,Fourth,1,49,55,1\nS117,repeat,Fourth,1,49,43,1\nS118,repeat,Fourth,1,49,45,1\nS119,repeat,Fourth,1,49,53,1\nS120,repeat,Fourth,1,49,55,1\nS121,repeat,Fourth,1,49,48,1\nS122,repeat,Fourth,1,49,49,1\nS123,repeat,Fourth,1,49,50,1\nS124,repeat,Fourth,1,49,49,1\nS125,repeat,Fourth,1,49,48,1\nS126,repeat,Fourth,1,49,49,1\nS127,repeat,Fourth,1,49,50,1\nS128,repeat,Fourth,1,49,49,1",
+    "origin": null,
+    "manifest": {
+      "generation": 1,
+      "probe": null,
+      "selected": "F10",
+      "baseline": "F1",
+      "ids": {
+        "study": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S8",
+          "S9",
+          "S10",
+          "S11",
+          "S12",
+          "S13",
+          "S14",
+          "S15",
+          "S16",
+          "S17",
+          "S18",
+          "S19",
+          "S20",
+          "S21",
+          "S22",
+          "S23",
+          "S24",
+          "S25",
+          "S26",
+          "S27",
+          "S28",
+          "S29",
+          "S30",
+          "S31",
+          "S32"
+        ],
+        "choose": [
+          "S33",
+          "S34",
+          "S35",
+          "S36",
+          "S37",
+          "S38",
+          "S39",
+          "S40",
+          "S41",
+          "S42",
+          "S43",
+          "S44",
+          "S45",
+          "S46",
+          "S47",
+          "S48",
+          "S49",
+          "S50",
+          "S51",
+          "S52",
+          "S53",
+          "S54",
+          "S55",
+          "S56",
+          "S57",
+          "S58",
+          "S59",
+          "S60",
+          "S61",
+          "S62",
+          "S63",
+          "S64"
+        ],
+        "check": [
+          "S65",
+          "S66",
+          "S67",
+          "S68",
+          "S69",
+          "S70",
+          "S71",
+          "S72",
+          "S73",
+          "S74",
+          "S75",
+          "S76",
+          "S77",
+          "S78",
+          "S79",
+          "S80",
+          "S81",
+          "S82",
+          "S83",
+          "S84",
+          "S85",
+          "S86",
+          "S87",
+          "S88",
+          "S89",
+          "S90",
+          "S91",
+          "S92",
+          "S93",
+          "S94",
+          "S95",
+          "S96"
+        ],
+        "repeat": [
+          "S97",
+          "S98",
+          "S99",
+          "S100",
+          "S101",
+          "S102",
+          "S103",
+          "S104",
+          "S105",
+          "S106",
+          "S107",
+          "S108",
+          "S109",
+          "S110",
+          "S111",
+          "S112",
+          "S113",
+          "S114",
+          "S115",
+          "S116",
+          "S117",
+          "S118",
+          "S119",
+          "S120",
+          "S121",
+          "S122",
+          "S123",
+          "S124",
+          "S125",
+          "S126",
+          "S127",
+          "S128"
+        ]
+      },
+      "prior": null
+    },
+    "discovery": {
+      "axes": {
+        "defs": [
+          {
+            "name": "EastLt",
+            "role": "space",
+            "channel": "East",
+            "op": "lt",
+            "cut": null
+          },
+          {
+            "name": "EastEq",
+            "role": "space",
+            "channel": "East",
+            "op": "eq",
+            "cut": null
+          },
+          {
+            "name": "EastGt",
+            "role": "space",
+            "channel": "East",
+            "op": "gt",
+            "cut": null
+          },
+          {
+            "name": "EastNear1",
+            "role": "space",
+            "channel": "East",
+            "op": "near",
+            "cut": 1
+          },
+          {
+            "name": "EastNear4",
+            "role": "space",
+            "channel": "East",
+            "op": "near",
+            "cut": 4
+          }
+        ],
+        "trials": [
+          {
+            "def": {
+              "name": "EastLt",
+              "role": "space",
+              "channel": "East",
+              "op": "lt",
+              "cut": null
+            },
+            "constant": null,
+            "firstZero": "S1",
+            "firstOne": "S3",
+            "column": "00110011001000100011001100100010"
+          },
+          {
+            "def": {
+              "name": "EastEq",
+              "role": "space",
+              "channel": "East",
+              "op": "eq",
+              "cut": null
+            },
+            "constant": null,
+            "firstZero": "S1",
+            "firstOne": "S10",
+            "column": "00000000010101010000000001010101"
+          },
+          {
+            "def": {
+              "name": "EastGt",
+              "role": "space",
+              "channel": "East",
+              "op": "gt",
+              "cut": null
+            },
+            "constant": null,
+            "firstZero": "S3",
+            "firstOne": "S1",
+            "column": "11001100100010001100110010001000"
+          },
+          {
+            "def": {
+              "name": "EastNear1",
+              "role": "space",
+              "channel": "East",
+              "op": "near",
+              "cut": 1
+            },
+            "constant": null,
+            "firstZero": "S1",
+            "firstOne": "S9",
+            "column": "00000000111111110000000011111111"
+          },
+          {
+            "def": {
+              "name": "EastNear4",
+              "role": "space",
+              "channel": "East",
+              "op": "near",
+              "cut": 4
+            },
+            "constant": null,
+            "firstZero": "S1",
+            "firstOne": "S2",
+            "column": "01100110111111110110011011111111"
+          }
+        ],
+        "aliases": [],
+        "separations": [
+          {
+            "a": "EastLt",
+            "b": "EastEq",
+            "different": "S3",
+            "matching": "S1"
+          },
+          {
+            "a": "EastLt",
+            "b": "EastGt",
+            "different": "S1",
+            "matching": "S10"
+          },
+          {
+            "a": "EastLt",
+            "b": "EastNear1",
+            "different": "S3",
+            "matching": "S1"
+          },
+          {
+            "a": "EastLt",
+            "b": "EastNear4",
+            "different": "S2",
+            "matching": "S1"
+          },
+          {
+            "a": "EastEq",
+            "b": "EastGt",
+            "different": "S1",
+            "matching": "S3"
+          },
+          {
+            "a": "EastEq",
+            "b": "EastNear1",
+            "different": "S9",
+            "matching": "S1"
+          },
+          {
+            "a": "EastEq",
+            "b": "EastNear4",
+            "different": "S2",
+            "matching": "S1"
+          },
+          {
+            "a": "EastGt",
+            "b": "EastNear1",
+            "different": "S1",
+            "matching": "S3"
+          },
+          {
+            "a": "EastGt",
+            "b": "EastNear4",
+            "different": "S1",
+            "matching": "S2"
+          },
+          {
+            "a": "EastNear1",
+            "b": "EastNear4",
+            "different": "S2",
+            "matching": "S1"
+          }
+        ],
+        "againstBase": [],
+        "cuts": [
+          {
+            "channel": "East",
+            "levels": [
+              0,
+              1,
+              4,
+              6
+            ],
+            "selected": [
+              1,
+              4
+            ],
+            "skipped": [],
+            "bounds": [
+              {
+                "cut": 1,
+                "next": 4,
+                "at": "S9",
+                "above": "S2"
+              },
+              {
+                "cut": 4,
+                "next": 6,
+                "at": "S2",
+                "above": "S1"
+              }
+            ]
+          }
+        ],
+        "limits": {
+          "rows": 512,
+          "fields": 5,
+          "channels": 3,
+          "perNumeric": 5,
+          "max": 99999
+        }
+      },
+      "candidates": [
+        {
+          "id": "F1",
+          "frame": {
+            "model": {
+              "task": "event",
+              "kind": "binary",
+              "axes": [
+                {
+                  "name": "Lamp",
+                  "role": "base"
+                }
+              ],
+              "values": [
+                "0",
+                "1"
+              ]
+            },
+            "defs": []
+          },
+          "cells": 2,
+          "bytes": 39,
+          "study": {
+            "loss": "1/4",
+            "count": 32,
+            "covered": 2,
+            "smallest": 16,
+            "imperfect": 2
+          }
+        },
+        {
+          "id": "F2",
+          "frame": {
+            "model": {
+              "task": "event",
+              "kind": "chance",
+              "axes": [
+                {
+                  "name": "Lamp",
+                  "role": "base"
+                }
+              ],
+              "values": [
+                "1/8",
+                "5/8"
+              ]
+            },
+            "defs": []
+          },
+          "cells": 2,
+          "bytes": 43,
+          "study": {
+            "loss": "11/64",
+            "count": 32,
+            "covered": 2,
+            "smallest": 16,
+            "imperfect": 2
+          }
+        },
+        {
+          "id": "F3",
+          "frame": {
+            "model": {
+              "task": "event",
+              "kind": "binary",
+              "axes": [
+                {
+                  "name": "Lamp",
+                  "role": "base"
+                },
+                {
+                  "name": "EastLt",
+                  "role": "space"
+                }
+              ],
+              "values": [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            },
+            "defs": [
+              {
+                "name": "EastLt",
+                "role": "space",
+                "channel": "East",
+                "op": "lt",
+                "cut": null
+              }
+            ]
+          },
+          "cells": 4,
+          "bytes": 69,
+          "study": {
+            "loss": "3/16",
+            "count": 32,
+            "covered": 4,
+            "smallest": 6,
+            "imperfect": 3
+          }
+        },
+        {
+          "id": "F4",
+          "frame": {
+            "model": {
+              "task": "event",
+              "kind": "chance",
+              "axes": [
+                {
+                  "name": "Lamp",
+                  "role": "base"
+                },
+                {
+                  "name": "EastLt",
+                  "role": "space"
+                }
+              ],
+              "values": [
+                "1/5",
+                "0",
+                "4/5",
+                "1/3"
+              ]
+            },
+            "defs": [
+              {
+                "name": "EastLt",
+                "role": "space",
+                "channel": "East",
+                "op": "lt",
+                "cut": null
+              }
+            ]
+          },
+          "cells": 4,
+          "bytes": 75,
+          "study": {
+            "loss": "17/120",
+            "count": 32,
+            "covered": 4,
+            "smallest": 6,
+            "imperfect": 3
+          }
+        },
+        {
+          "id": "F5",
+          "frame": {
+            "model": {
+              "task": "event",
+              "kind": "binary",
+              "axes": [
+                {
+                  "name": "Lamp",
+                  "role": "base"
+                },
+                {
+                  "name": "EastEq",
+                  "role": "space"
+                }
+              ],
+              "values": [
+                "0",
+                "0",
+                "1",
+                "1"
+              ]
+            },
+            "defs": [
+              {
+                "name": "EastEq",
+                "role": "space",
+                "channel": "East",
+                "op": "eq",
+                "cut": null
+              }
+            ]
+          },
+          "cells": 4,
+          "bytes": 69,
+          "study": {
+            "loss": "1/4",
+            "count": 32,
+            "covered": 4,
+            "smallest": 4,
+            "imperfect": 3
+          }
+        },
+        {
+          "id": "F6",
+          "frame": {
+            "model": {
+              "task": "event",
+              "kind": "chance",
+              "axes": [
+                {
+                  "name": "Lamp",
+                  "role": "base"
+                },
+                {
+                  "name": "EastEq",
+                  "role": "space"
+                }
+              ],
+              "values": [
+                "1/12",
+                "1/4",
+                "1/2",
+                "1"
+              ]
+            },
+            "defs": [
+              {
+                "name": "EastEq",
+                "role": "space",
+                "channel": "East",
+                "op": "eq",
+                "cut": null
+              }
+            ]
+          },
+          "cells": 4,
+          "bytes": 76,
+          "study": {
+            "loss": "7/48",
+            "count": 32,
+            "covered": 4,
+            "smallest": 4,
+            "imperfect": 3
+          }
+        },
+        {
+          "id": "F7",
+          "frame": {
+            "model": {
+              "task": "event",
+              "kind": "binary",
+              "axes": [
+                {
+                  "name": "Lamp",
+                  "role": "base"
+                },
+                {
+                  "name": "EastGt",
+                  "role": "space"
+                }
+              ],
+              "values": [
+                "0",
+                "0",
+                "1",
+                "1"
+              ]
+            },
+            "defs": [
+              {
+                "name": "EastGt",
+                "role": "space",
+                "channel": "East",
+                "op": "gt",
+                "cut": null
+              }
+            ]
+          },
+          "cells": 4,
+          "bytes": 69,
+          "study": {
+            "loss": "1/4",
+            "count": 32,
+            "covered": 4,
+            "smallest": 6,
+            "imperfect": 4
+          }
+        },
+        {
+          "id": "F8",
+          "frame": {
+            "model": {
+              "task": "event",
+              "kind": "chance",
+              "axes": [
+                {
+                  "name": "Lamp",
+                  "role": "base"
+                },
+                {
+                  "name": "EastGt",
+                  "role": "space"
+                }
+              ],
+              "values": [
+                "1/10",
+                "1/6",
+                "3/5",
+                "2/3"
+              ]
+            },
+            "defs": [
+              {
+                "name": "EastGt",
+                "role": "space",
+                "channel": "East",
+                "op": "gt",
+                "cut": null
+              }
+            ]
+          },
+          "cells": 4,
+          "bytes": 78,
+          "study": {
+            "loss": "41/240",
+            "count": 32,
+            "covered": 4,
+            "smallest": 6,
+            "imperfect": 4
+          }
+        },
+        {
+          "id": "F9",
+          "frame": {
+            "model": {
+              "task": "event",
+              "kind": "binary",
+              "axes": [
+                {
+                  "name": "Lamp",
+                  "role": "base"
+                },
+                {
+                  "name": "EastNear1",
+                  "role": "space"
+                }
+              ],
+              "values": [
+                "0",
+                "0",
+                "0",
+                "1"
+              ]
+            },
+            "defs": [
+              {
+                "name": "EastNear1",
+                "role": "space",
+                "channel": "East",
+                "op": "near",
+                "cut": 1
+              }
+            ]
+          },
+          "cells": 4,
+          "bytes": 76,
+          "study": {
+            "loss": "1/8",
+            "count": 32,
+            "covered": 4,
+            "smallest": 8,
+            "imperfect": 2
+          }
+        },
+        {
+          "id": "F10",
+          "frame": {
+            "model": {
+              "task": "event",
+              "kind": "chance",
+              "axes": [
+                {
+                  "name": "Lamp",
+                  "role": "base"
+                },
+                {
+                  "name": "EastNear1",
+                  "role": "space"
+                }
+              ],
+              "values": [
+                "0",
+                "1/4",
+                "1/4",
+                "1"
+              ]
+            },
+            "defs": [
+              {
+                "name": "EastNear1",
+                "role": "space",
+                "channel": "East",
+                "op": "near",
+                "cut": 1
+              }
+            ]
+          },
+          "cells": 4,
+          "bytes": 80,
+          "study": {
+            "loss": "3/32",
+            "count": 32,
+            "covered": 4,
+            "smallest": 8,
+            "imperfect": 2
+          }
+        },
+        {
+          "id": "F11",
+          "frame": {
+            "model": {
+              "task": "event",
+              "kind": "binary",
+              "axes": [
+                {
+                  "name": "Lamp",
+                  "role": "base"
+                },
+                {
+                  "name": "EastNear4",
+                  "role": "space"
+                }
+              ],
+              "values": [
+                "0",
+                "0",
+                "0",
+                "1"
+              ]
+            },
+            "defs": [
+              {
+                "name": "EastNear4",
+                "role": "space",
+                "channel": "East",
+                "op": "near",
+                "cut": 4
+              }
+            ]
+          },
+          "cells": 4,
+          "bytes": 76,
+          "study": {
+            "loss": "3/16",
+            "count": 32,
+            "covered": 4,
+            "smallest": 4,
+            "imperfect": 3
+          }
+        },
+        {
+          "id": "F12",
+          "frame": {
+            "model": {
+              "task": "event",
+              "kind": "chance",
+              "axes": [
+                {
+                  "name": "Lamp",
+                  "role": "base"
+                },
+                {
+                  "name": "EastNear4",
+                  "role": "space"
+                }
+              ],
+              "values": [
+                "0",
+                "1/6",
+                "1/4",
+                "3/4"
+              ]
+            },
+            "defs": [
+              {
+                "name": "EastNear4",
+                "role": "space",
+                "channel": "East",
+                "op": "near",
+                "cut": 4
+              }
+            ]
+          },
+          "cells": 4,
+          "bytes": 82,
+          "study": {
+            "loss": "7/48",
+            "count": 32,
+            "covered": 4,
+            "smallest": 4,
+            "imperfect": 3
+          }
+        }
+      ],
+      "skipped": []
+    },
+    "choice": {
+      "phase": "choose",
+      "winner": "F10",
+      "ranking": [
+        "F10",
+        "F9",
+        "F6",
+        "F12",
+        "F2",
+        "F8",
+        "F11",
+        "F4",
+        "F1",
+        "F5",
+        "F7",
+        "F3"
+      ],
+      "ties": [
+        "F10"
+      ],
+      "ambiguity": null,
+      "frontier": [
+        "F10",
+        "F9",
+        "F2",
+        "F4",
+        "F1",
+        "F3"
+      ],
+      "scores": [
+        {
+          "loss": "1/4",
+          "count": 32,
+          "covered": 2,
+          "smallest": 16,
+          "imperfect": 2
+        },
+        {
+          "loss": "11/64",
+          "count": 32,
+          "covered": 2,
+          "smallest": 16,
+          "imperfect": 2
+        },
+        {
+          "loss": "5/16",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 4
+        },
+        {
+          "loss": "17/80",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 4
+        },
+        {
+          "loss": "1/4",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        },
+        {
+          "loss": "7/48",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        },
+        {
+          "loss": "1/4",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 3
+        },
+        {
+          "loss": "11/60",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 4
+        },
+        {
+          "loss": "1/8",
+          "count": 32,
+          "covered": 4,
+          "smallest": 8,
+          "imperfect": 2
+        },
+        {
+          "loss": "3/32",
+          "count": 32,
+          "covered": 4,
+          "smallest": 8,
+          "imperfect": 2
+        },
+        {
+          "loss": "3/16",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        },
+        {
+          "loss": "7/48",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        }
+      ]
+    },
+    "scores": [
+      {
+        "id": "F1",
+        "study": {
+          "loss": "1/4",
+          "count": 32,
+          "covered": 2,
+          "smallest": 16,
+          "imperfect": 2
+        },
+        "choose": {
+          "loss": "1/4",
+          "count": 32,
+          "covered": 2,
+          "smallest": 16,
+          "imperfect": 2
+        },
+        "check": {
+          "loss": "1/4",
+          "count": 32,
+          "covered": 2,
+          "smallest": 16,
+          "imperfect": 2
+        },
+        "repeat": {
+          "loss": "0",
+          "count": 32,
+          "covered": 2,
+          "smallest": 16,
+          "imperfect": 0
+        }
+      },
+      {
+        "id": "F2",
+        "study": {
+          "loss": "11/64",
+          "count": 32,
+          "covered": 2,
+          "smallest": 16,
+          "imperfect": 2
+        },
+        "choose": {
+          "loss": "11/64",
+          "count": 32,
+          "covered": 2,
+          "smallest": 16,
+          "imperfect": 2
+        },
+        "check": {
+          "loss": "11/64",
+          "count": 32,
+          "covered": 2,
+          "smallest": 16,
+          "imperfect": 2
+        },
+        "repeat": {
+          "loss": "5/64",
+          "count": 32,
+          "covered": 2,
+          "smallest": 16,
+          "imperfect": 2
+        }
+      },
+      {
+        "id": "F3",
+        "study": {
+          "loss": "3/16",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 3
+        },
+        "choose": {
+          "loss": "5/16",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 4
+        },
+        "check": {
+          "loss": "3/16",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 3
+        },
+        "repeat": {
+          "loss": "3/16",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 1
+        }
+      },
+      {
+        "id": "F4",
+        "study": {
+          "loss": "17/120",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 3
+        },
+        "choose": {
+          "loss": "17/80",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 4
+        },
+        "check": {
+          "loss": "17/120",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 3
+        },
+        "repeat": {
+          "loss": "13/120",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 3
+        }
+      },
+      {
+        "id": "F5",
+        "study": {
+          "loss": "1/4",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        },
+        "choose": {
+          "loss": "1/4",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        },
+        "check": {
+          "loss": "1/4",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        },
+        "repeat": {
+          "loss": "0",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 0
+        }
+      },
+      {
+        "id": "F6",
+        "study": {
+          "loss": "7/48",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        },
+        "choose": {
+          "loss": "7/48",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        },
+        "check": {
+          "loss": "7/48",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        },
+        "repeat": {
+          "loss": "5/48",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        }
+      },
+      {
+        "id": "F7",
+        "study": {
+          "loss": "1/4",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 4
+        },
+        "choose": {
+          "loss": "1/4",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 3
+        },
+        "check": {
+          "loss": "1/4",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 4
+        },
+        "repeat": {
+          "loss": "0",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 0
+        }
+      },
+      {
+        "id": "F8",
+        "study": {
+          "loss": "41/240",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 4
+        },
+        "choose": {
+          "loss": "11/60",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 4
+        },
+        "check": {
+          "loss": "41/240",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 4
+        },
+        "repeat": {
+          "loss": "19/240",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 4
+        }
+      },
+      {
+        "id": "F9",
+        "study": {
+          "loss": "1/8",
+          "count": 32,
+          "covered": 4,
+          "smallest": 8,
+          "imperfect": 2
+        },
+        "choose": {
+          "loss": "1/8",
+          "count": 32,
+          "covered": 4,
+          "smallest": 8,
+          "imperfect": 2
+        },
+        "check": {
+          "loss": "1/8",
+          "count": 32,
+          "covered": 4,
+          "smallest": 8,
+          "imperfect": 2
+        },
+        "repeat": {
+          "loss": "1/4",
+          "count": 32,
+          "covered": 4,
+          "smallest": 8,
+          "imperfect": 1
+        }
+      },
+      {
+        "id": "F10",
+        "study": {
+          "loss": "3/32",
+          "count": 32,
+          "covered": 4,
+          "smallest": 8,
+          "imperfect": 2
+        },
+        "choose": {
+          "loss": "3/32",
+          "count": 32,
+          "covered": 4,
+          "smallest": 8,
+          "imperfect": 2
+        },
+        "check": {
+          "loss": "3/32",
+          "count": 32,
+          "covered": 4,
+          "smallest": 8,
+          "imperfect": 2
+        },
+        "repeat": {
+          "loss": "5/32",
+          "count": 32,
+          "covered": 4,
+          "smallest": 8,
+          "imperfect": 2
+        }
+      },
+      {
+        "id": "F11",
+        "study": {
+          "loss": "3/16",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        },
+        "choose": {
+          "loss": "3/16",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        },
+        "check": {
+          "loss": "3/16",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        },
+        "repeat": {
+          "loss": "1/8",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 1
+        }
+      },
+      {
+        "id": "F12",
+        "study": {
+          "loss": "7/48",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        },
+        "choose": {
+          "loss": "7/48",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        },
+        "check": {
+          "loss": "7/48",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        },
+        "repeat": {
+          "loss": "5/48",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 3
+        }
+      }
+    ],
+    "verdict": {
+      "state": "quarantine",
+      "accepted": false,
+      "reason": "The repeat panel challenges the frozen choice. F1 has lower loss. No replacement has been selected.",
+      "panels": [
+        {
+          "phase": "study",
+          "sources": [
+            "First"
+          ],
+          "before": {
+            "loss": "1/4",
+            "count": 32,
+            "covered": 2,
+            "smallest": 16,
+            "imperfect": 2
+          },
+          "after": {
+            "loss": "3/32",
+            "count": 32,
+            "covered": 4,
+            "smallest": 8,
+            "imperfect": 2
+          },
+          "constant": {
+            "loss": "15/64",
+            "count": 32,
+            "covered": 2,
+            "smallest": 16,
+            "imperfect": 2
+          },
+          "gaps": [],
+          "better": -1,
+          "beaten": null,
+          "detail": [
+            {
+              "key": "00",
+              "n": 8,
+              "mean": "0",
+              "forecast": "0",
+              "ids": [
+                "S1",
+                "S2",
+                "S3",
+                "S4",
+                "S5",
+                "S6",
+                "S7",
+                "S8"
+              ],
+              "conflict": null
+            },
+            {
+              "key": "01",
+              "n": 8,
+              "mean": "1/4",
+              "forecast": "1/4",
+              "ids": [
+                "S9",
+                "S10",
+                "S11",
+                "S12",
+                "S13",
+                "S14",
+                "S15",
+                "S16"
+              ],
+              "conflict": [
+                "S9",
+                "S11"
+              ]
+            },
+            {
+              "key": "10",
+              "n": 8,
+              "mean": "1/4",
+              "forecast": "1/4",
+              "ids": [
+                "S17",
+                "S18",
+                "S19",
+                "S20",
+                "S21",
+                "S22",
+                "S23",
+                "S24"
+              ],
+              "conflict": [
+                "S17",
+                "S19"
+              ]
+            },
+            {
+              "key": "11",
+              "n": 8,
+              "mean": "1",
+              "forecast": "1",
+              "ids": [
+                "S25",
+                "S26",
+                "S27",
+                "S28",
+                "S29",
+                "S30",
+                "S31",
+                "S32"
+              ],
+              "conflict": null
+            }
+          ],
+          "first": {
+            "id": "S9",
+            "prediction": "1/4",
+            "actual": "1"
+          }
+        },
+        {
+          "phase": "choose",
+          "sources": [
+            "Second"
+          ],
+          "before": {
+            "loss": "1/4",
+            "count": 32,
+            "covered": 2,
+            "smallest": 16,
+            "imperfect": 2
+          },
+          "after": {
+            "loss": "3/32",
+            "count": 32,
+            "covered": 4,
+            "smallest": 8,
+            "imperfect": 2
+          },
+          "constant": {
+            "loss": "15/64",
+            "count": 32,
+            "covered": 2,
+            "smallest": 16,
+            "imperfect": 2
+          },
+          "gaps": [],
+          "better": -1,
+          "beaten": null,
+          "detail": [
+            {
+              "key": "00",
+              "n": 8,
+              "mean": "0",
+              "forecast": "0",
+              "ids": [
+                "S33",
+                "S34",
+                "S35",
+                "S36",
+                "S37",
+                "S38",
+                "S39",
+                "S40"
+              ],
+              "conflict": null
+            },
+            {
+              "key": "01",
+              "n": 8,
+              "mean": "1/4",
+              "forecast": "1/4",
+              "ids": [
+                "S41",
+                "S42",
+                "S43",
+                "S44",
+                "S45",
+                "S46",
+                "S47",
+                "S48"
+              ],
+              "conflict": [
+                "S41",
+                "S47"
+              ]
+            },
+            {
+              "key": "10",
+              "n": 8,
+              "mean": "1/4",
+              "forecast": "1/4",
+              "ids": [
+                "S49",
+                "S50",
+                "S51",
+                "S52",
+                "S53",
+                "S54",
+                "S55",
+                "S56"
+              ],
+              "conflict": [
+                "S49",
+                "S55"
+              ]
+            },
+            {
+              "key": "11",
+              "n": 8,
+              "mean": "1",
+              "forecast": "1",
+              "ids": [
+                "S57",
+                "S58",
+                "S59",
+                "S60",
+                "S61",
+                "S62",
+                "S63",
+                "S64"
+              ],
+              "conflict": null
+            }
+          ],
+          "first": {
+            "id": "S41",
+            "prediction": "1/4",
+            "actual": "0"
+          }
+        },
+        {
+          "phase": "check",
+          "sources": [
+            "Third"
+          ],
+          "before": {
+            "loss": "1/4",
+            "count": 32,
+            "covered": 2,
+            "smallest": 16,
+            "imperfect": 2
+          },
+          "after": {
+            "loss": "3/32",
+            "count": 32,
+            "covered": 4,
+            "smallest": 8,
+            "imperfect": 2
+          },
+          "constant": {
+            "loss": "15/64",
+            "count": 32,
+            "covered": 2,
+            "smallest": 16,
+            "imperfect": 2
+          },
+          "gaps": [],
+          "better": -1,
+          "beaten": null,
+          "detail": [
+            {
+              "key": "00",
+              "n": 8,
+              "mean": "0",
+              "forecast": "0",
+              "ids": [
+                "S65",
+                "S66",
+                "S67",
+                "S68",
+                "S69",
+                "S70",
+                "S71",
+                "S72"
+              ],
+              "conflict": null
+            },
+            {
+              "key": "01",
+              "n": 8,
+              "mean": "1/4",
+              "forecast": "1/4",
+              "ids": [
+                "S73",
+                "S74",
+                "S75",
+                "S76",
+                "S77",
+                "S78",
+                "S79",
+                "S80"
+              ],
+              "conflict": [
+                "S73",
+                "S77"
+              ]
+            },
+            {
+              "key": "10",
+              "n": 8,
+              "mean": "1/4",
+              "forecast": "1/4",
+              "ids": [
+                "S81",
+                "S82",
+                "S83",
+                "S84",
+                "S85",
+                "S86",
+                "S87",
+                "S88"
+              ],
+              "conflict": [
+                "S81",
+                "S85"
+              ]
+            },
+            {
+              "key": "11",
+              "n": 8,
+              "mean": "1",
+              "forecast": "1",
+              "ids": [
+                "S89",
+                "S90",
+                "S91",
+                "S92",
+                "S93",
+                "S94",
+                "S95",
+                "S96"
+              ],
+              "conflict": null
+            }
+          ],
+          "first": {
+            "id": "S73",
+            "prediction": "1/4",
+            "actual": "0"
+          }
+        },
+        {
+          "phase": "repeat",
+          "sources": [
+            "Fourth"
+          ],
+          "before": {
+            "loss": "0",
+            "count": 32,
+            "covered": 2,
+            "smallest": 16,
+            "imperfect": 0
+          },
+          "after": {
+            "loss": "5/32",
+            "count": 32,
+            "covered": 4,
+            "smallest": 8,
+            "imperfect": 2
+          },
+          "constant": {
+            "loss": "17/64",
+            "count": 32,
+            "covered": 2,
+            "smallest": 16,
+            "imperfect": 2
+          },
+          "gaps": [],
+          "better": 1,
+          "beaten": "F1",
+          "detail": [
+            {
+              "key": "00",
+              "n": 8,
+              "mean": "0",
+              "forecast": "0",
+              "ids": [
+                "S97",
+                "S98",
+                "S99",
+                "S100",
+                "S101",
+                "S102",
+                "S103",
+                "S104"
+              ],
+              "conflict": null
+            },
+            {
+              "key": "01",
+              "n": 8,
+              "mean": "0",
+              "forecast": "1/4",
+              "ids": [
+                "S105",
+                "S106",
+                "S107",
+                "S108",
+                "S109",
+                "S110",
+                "S111",
+                "S112"
+              ],
+              "conflict": null
+            },
+            {
+              "key": "10",
+              "n": 8,
+              "mean": "1",
+              "forecast": "1/4",
+              "ids": [
+                "S113",
+                "S114",
+                "S115",
+                "S116",
+                "S117",
+                "S118",
+                "S119",
+                "S120"
+              ],
+              "conflict": null
+            },
+            {
+              "key": "11",
+              "n": 8,
+              "mean": "1",
+              "forecast": "1",
+              "ids": [
+                "S121",
+                "S122",
+                "S123",
+                "S124",
+                "S125",
+                "S126",
+                "S127",
+                "S128"
+              ],
+              "conflict": null
+            }
+          ],
+          "first": {
+            "id": "S105",
+            "prediction": "1/4",
+            "actual": "0"
+          }
+        }
+      ],
+      "shared": [],
+      "mean": "3/8"
+    },
+    "forms": {
+      "text": "frame event chance\nbase Lamp\naxis EastNear1 space East near 1\nvalues 0 1/4 1/4 1",
+      "matrix": {
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"718\" height=\"423\" viewBox=\"0 0 718 423\"><rect width=\"718\" height=\"423\" fill=\"#f2f6ef\"/><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"718\" height=\"325\" viewBox=\"0 0 718 325\" role=\"img\" aria-label=\"Framework diagram\"><rect x=\"1\" y=\"1\" width=\"716\" height=\"323\" rx=\"15\" stroke=\"#bdcec4\" fill=\"#fbfaf5\"/><rect x=\"0\" y=\"0\" width=\"718\" height=\"62\" rx=\"15\" stroke=\"none\" fill=\"#113e36\"/><rect x=\"0\" y=\"34\" width=\"718\" height=\"28\" rx=\"0\" stroke=\"none\" fill=\"#113e36\"/><text x=\"24\" y=\"37\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#bceacb\" letter-spacing=\"1.35\">MATRIX</text><rect x=\"112\" y=\"15\" width=\"1\" height=\"32\" rx=\"0\" stroke=\"none\" fill=\"#75a599\"/><text x=\"132\" y=\"39\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"21\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#ffffff\" letter-spacing=\"0\">Event probability</text><text x=\"696\" y=\"37\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"normal\" text-anchor=\"end\" fill=\"#bceacb\" letter-spacing=\"0\">Read the row, then the column</text><rect x=\"20\" y=\"82\" width=\"186\" height=\"221\" rx=\"10\" stroke=\"none\" fill=\"#e7f2e9\"/><text x=\"38\" y=\"110\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#006751\" letter-spacing=\"1.35\">ROW BITS</text><g transform=\"translate(48 144)\"><polygon points=\"-8,-8 8,-8 8,8 -8,8\" fill=\"#006751\"/><text x=\"21\" y=\"-1\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">Lamp</text><text x=\"21\" y=\"19\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#006751\" letter-spacing=\"1.35\">BASE</text></g><rect x=\"36\" y=\"182\" width=\"154\" height=\"1\" rx=\"0\" stroke=\"none\" fill=\"#bdcec4\"/><text x=\"38\" y=\"210\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#006751\" letter-spacing=\"1.35\">COLUMN BITS</text><g transform=\"translate(48 244)\"><polygon points=\"0,-11 11,0 0,11 -11,0\" fill=\"#026b73\"/><text x=\"21\" y=\"-1\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">EastNear1</text><text x=\"21\" y=\"19\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#026b73\" letter-spacing=\"1.35\">SPACE</text></g><rect x=\"285\" y=\"90.5\" width=\"200\" height=\"36\" rx=\"8\" stroke=\"none\" fill=\"#e7f2e9\"/><text x=\"385\" y=\"114.5\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#006751\" letter-spacing=\"0\">0</text><rect x=\"493\" y=\"90.5\" width=\"200\" height=\"36\" rx=\"8\" stroke=\"none\" fill=\"#e7f2e9\"/><text x=\"593\" y=\"114.5\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#006751\" letter-spacing=\"0\">1</text><rect x=\"216\" y=\"138.5\" width=\"56\" height=\"74\" rx=\"9\" stroke=\"none\" fill=\"#113e36\"/><text x=\"244\" y=\"181.5\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ffffff\" letter-spacing=\"0\">0</text><g transform=\"translate(385 175.5)\"><rect x=\"-100\" y=\"-37\" width=\"200\" height=\"74\" rx=\"9\" stroke=\"#d2dfd7\" fill=\"#ffffff\"/><circle cx=\"-11\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"#d0e0d7\" stroke-width=\"6\"/><circle cx=\"-11\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"#006751\" stroke-width=\"6\" stroke-dasharray=\"0.000000 82\" transform=\"rotate(-90 -11 0)\"/><text x=\"23\" y=\"6\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">0</text></g><g transform=\"translate(593 175.5)\"><rect x=\"-100\" y=\"-37\" width=\"200\" height=\"74\" rx=\"9\" stroke=\"#d2dfd7\" fill=\"#ffffff\"/><circle cx=\"-22\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"#d0e0d7\" stroke-width=\"6\"/><circle cx=\"-22\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"#006751\" stroke-width=\"6\" stroke-dasharray=\"20.420352 82\" transform=\"rotate(-90 -22 0)\"/><text x=\"12\" y=\"6\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">1/4</text></g><rect x=\"216\" y=\"220.5\" width=\"56\" height=\"74\" rx=\"9\" stroke=\"none\" fill=\"#113e36\"/><text x=\"244\" y=\"263.5\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ffffff\" letter-spacing=\"0\">1</text><g transform=\"translate(385 257.5)\"><rect x=\"-100\" y=\"-37\" width=\"200\" height=\"74\" rx=\"9\" stroke=\"#d2dfd7\" fill=\"#ffffff\"/><circle cx=\"-22\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"#d0e0d7\" stroke-width=\"6\"/><circle cx=\"-22\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"#006751\" stroke-width=\"6\" stroke-dasharray=\"20.420352 82\" transform=\"rotate(-90 -22 0)\"/><text x=\"12\" y=\"6\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">1/4</text></g><g transform=\"translate(593 257.5)\"><rect x=\"-100\" y=\"-37\" width=\"200\" height=\"74\" rx=\"9\" stroke=\"#d2dfd7\" fill=\"#ffffff\"/><circle cx=\"-11\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"#d0e0d7\" stroke-width=\"6\"/><circle cx=\"-11\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"#006751\" stroke-width=\"6\" stroke-dasharray=\"81.681409 82\" transform=\"rotate(-90 -11 0)\"/><text x=\"23\" y=\"6\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">1</text></g></svg><g><text x=\"22\" y=\"349\" fill=\"#506a63\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"bold\" letter-spacing=\"1.5\">MEASUREMENT KEY · SOURCE ORDER</text><text x=\"22\" y=\"374\" fill=\"#154b41\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\">base Lamp</text><text x=\"22\" y=\"398\" fill=\"#154b41\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\">axis EastNear1 space East near 1</text></g></svg>",
+        "order": [
+          "Lamp",
+          "EastNear1"
+        ],
+        "tried": 2,
+        "initial": 4,
+        "changes": 4,
+        "steps": 4,
+        "jump": 2,
+        "checks": 4
+      },
+      "tree": {
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"660\" height=\"578\" viewBox=\"0 0 660 578\"><rect width=\"660\" height=\"578\" fill=\"#f2f6ef\"/><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"660\" height=\"480\" viewBox=\"0 0 660 480\" role=\"img\" aria-label=\"Framework diagram\"><rect x=\"1\" y=\"1\" width=\"658\" height=\"478\" rx=\"15\" stroke=\"#bdcec4\" fill=\"#fbfaf5\"/><rect x=\"0\" y=\"0\" width=\"660\" height=\"62\" rx=\"15\" stroke=\"none\" fill=\"#113e36\"/><rect x=\"0\" y=\"34\" width=\"660\" height=\"28\" rx=\"0\" stroke=\"none\" fill=\"#113e36\"/><text x=\"24\" y=\"37\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#bceacb\" letter-spacing=\"1.35\">TREE</text><rect x=\"112\" y=\"15\" width=\"1\" height=\"32\" rx=\"0\" stroke=\"none\" fill=\"#75a599\"/><text x=\"132\" y=\"39\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"21\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#ffffff\" letter-spacing=\"0\">Event probability</text><text x=\"638\" y=\"37\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"normal\" text-anchor=\"end\" fill=\"#bceacb\" letter-spacing=\"0\">Upper branch 0   /   Lower branch 1</text><rect x=\"28\" y=\"77\" width=\"232\" height=\"82\" rx=\"9\" stroke=\"none\" fill=\"#e7f2e9\"/><g transform=\"translate(144 94)\"><polygon points=\"-8,-8 8,-8 8,8 -8,8\" fill=\"#006751\"/><text x=\"0\" y=\"32\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#113e36\" letter-spacing=\"0\">Lamp</text><text x=\"0\" y=\"56\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#006751\" letter-spacing=\"1.35\">BASE</text></g><path d=\"M 144 165 V 460\" fill=\"none\" stroke=\"#ccdcd1\" stroke-width=\"1\" stroke-dasharray=\"3 6\"/><rect x=\"268\" y=\"77\" width=\"232\" height=\"82\" rx=\"9\" stroke=\"none\" fill=\"#e7f2e9\"/><g transform=\"translate(384 94)\"><polygon points=\"0,-11 11,0 0,11 -11,0\" fill=\"#026b73\"/><text x=\"0\" y=\"32\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#113e36\" letter-spacing=\"0\">EastNear1</text><text x=\"0\" y=\"56\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#026b73\" letter-spacing=\"1.35\">SPACE</text></g><path d=\"M 384 165 V 460\" fill=\"none\" stroke=\"#ccdcd1\" stroke-width=\"1\" stroke-dasharray=\"3 6\"/><text x=\"570\" y=\"124\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#006751\" letter-spacing=\"1.35\">OUTPUT</text><path d=\"M 144 317 C 254 317 254 245 363 245 H 384\" fill=\"none\" stroke=\"#709a87\" stroke-width=\"2.4\"/><path d=\"M 144 317 C 254 317 254 389 363 389 H 384\" fill=\"none\" stroke=\"#006751\" stroke-width=\"2.4\"/><path d=\"M 384 245 C 434 245 434 209 483 209 H 504\" fill=\"none\" stroke=\"#709a87\" stroke-width=\"2.4\"/><path d=\"M 384 245 C 434 245 434 281 483 281 H 504\" fill=\"none\" stroke=\"#006751\" stroke-width=\"2.4\"/><path d=\"M 384 389 C 434 389 434 353 483 353 H 504\" fill=\"none\" stroke=\"#709a87\" stroke-width=\"2.4\"/><path d=\"M 384 389 C 434 389 434 425 483 425 H 504\" fill=\"none\" stroke=\"#006751\" stroke-width=\"2.4\"/><circle cx=\"144\" cy=\"317\" r=\"5\" fill=\"#113e36\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"363\" cy=\"245\" r=\"10\" fill=\"#ffffff\" stroke=\"#006751\" stroke-width=\"1.5\"/><text x=\"363\" y=\"250\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#006751\" letter-spacing=\"0\">0</text><circle cx=\"363\" cy=\"389\" r=\"10\" fill=\"#006751\" stroke=\"#006751\" stroke-width=\"1.5\"/><text x=\"363\" y=\"394\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ffffff\" letter-spacing=\"0\">1</text><circle cx=\"384\" cy=\"245\" r=\"5\" fill=\"#113e36\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"483\" cy=\"209\" r=\"10\" fill=\"#ffffff\" stroke=\"#006751\" stroke-width=\"1.5\"/><text x=\"483\" y=\"214\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#006751\" letter-spacing=\"0\">0</text><circle cx=\"483\" cy=\"281\" r=\"10\" fill=\"#006751\" stroke=\"#006751\" stroke-width=\"1.5\"/><text x=\"483\" y=\"286\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ffffff\" letter-spacing=\"0\">1</text><circle cx=\"384\" cy=\"389\" r=\"5\" fill=\"#113e36\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"483\" cy=\"353\" r=\"10\" fill=\"#ffffff\" stroke=\"#006751\" stroke-width=\"1.5\"/><text x=\"483\" y=\"358\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#006751\" letter-spacing=\"0\">0</text><circle cx=\"483\" cy=\"425\" r=\"10\" fill=\"#006751\" stroke=\"#006751\" stroke-width=\"1.5\"/><text x=\"483\" y=\"430\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ffffff\" letter-spacing=\"0\">1</text><g transform=\"translate(570 209)\"><rect x=\"-66\" y=\"-33\" width=\"132\" height=\"66\" rx=\"9\" stroke=\"#d2dfd7\" fill=\"#ffffff\"/><circle cx=\"-11\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"#d0e0d7\" stroke-width=\"6\"/><circle cx=\"-11\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"#006751\" stroke-width=\"6\" stroke-dasharray=\"0.000000 82\" transform=\"rotate(-90 -11 0)\"/><text x=\"23\" y=\"6\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">0</text></g><g transform=\"translate(570 281)\"><rect x=\"-66\" y=\"-33\" width=\"132\" height=\"66\" rx=\"9\" stroke=\"#d2dfd7\" fill=\"#ffffff\"/><circle cx=\"-22\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"#d0e0d7\" stroke-width=\"6\"/><circle cx=\"-22\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"#006751\" stroke-width=\"6\" stroke-dasharray=\"20.420352 82\" transform=\"rotate(-90 -22 0)\"/><text x=\"12\" y=\"6\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">1/4</text></g><g transform=\"translate(570 353)\"><rect x=\"-66\" y=\"-33\" width=\"132\" height=\"66\" rx=\"9\" stroke=\"#d2dfd7\" fill=\"#ffffff\"/><circle cx=\"-22\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"#d0e0d7\" stroke-width=\"6\"/><circle cx=\"-22\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"#006751\" stroke-width=\"6\" stroke-dasharray=\"20.420352 82\" transform=\"rotate(-90 -22 0)\"/><text x=\"12\" y=\"6\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">1/4</text></g><g transform=\"translate(570 425)\"><rect x=\"-66\" y=\"-33\" width=\"132\" height=\"66\" rx=\"9\" stroke=\"#d2dfd7\" fill=\"#ffffff\"/><circle cx=\"-11\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"#d0e0d7\" stroke-width=\"6\"/><circle cx=\"-11\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"#006751\" stroke-width=\"6\" stroke-dasharray=\"81.681409 82\" transform=\"rotate(-90 -11 0)\"/><text x=\"23\" y=\"6\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">1</text></g></svg><g><text x=\"22\" y=\"504\" fill=\"#506a63\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"bold\" letter-spacing=\"1.5\">MEASUREMENT KEY · SOURCE ORDER</text><text x=\"22\" y=\"529\" fill=\"#154b41\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\">base Lamp</text><text x=\"22\" y=\"553\" fill=\"#154b41\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\">axis EastNear1 space East near 1</text></g></svg>",
+        "order": [
+          "Lamp",
+          "EastNear1"
+        ],
+        "tried": 2,
+        "initial": 2,
+        "changes": 2,
+        "steps": 3,
+        "jump": 1,
+        "checks": 4
+      }
+    },
+    "translations": {
+      "validity": {
+        "axes": [
+          {
+            "name": "Lamp",
+            "role": "base"
+          },
+          {
+            "name": "EastNear1",
+            "role": "space"
+          }
+        ],
+        "rows": [
+          {
+            "key": "00",
+            "v": {
+              "Lamp": 0,
+              "EastNear1": 0
+            },
+            "from": "0",
+            "to": "0",
+            "same": true,
+            "fromDecision": 0,
+            "toDecision": 0,
+            "decisionSame": true,
+            "error": "0"
+          },
+          {
+            "key": "01",
+            "v": {
+              "Lamp": 0,
+              "EastNear1": 1
+            },
+            "from": "0",
+            "to": "1/4",
+            "same": false,
+            "fromDecision": 0,
+            "toDecision": 0,
+            "decisionSame": true,
+            "error": "1/4"
+          },
+          {
+            "key": "10",
+            "v": {
+              "Lamp": 1,
+              "EastNear1": 0
+            },
+            "from": "1",
+            "to": "1/4",
+            "same": false,
+            "fromDecision": 1,
+            "toDecision": 0,
+            "decisionSame": false,
+            "error": "3/4"
+          },
+          {
+            "key": "11",
+            "v": {
+              "Lamp": 1,
+              "EastNear1": 1
+            },
+            "from": "1",
+            "to": "1",
+            "same": true,
+            "fromDecision": 1,
+            "toDecision": 1,
+            "decisionSame": true,
+            "error": "0"
+          }
+        ],
+        "total": 4,
+        "same": 2,
+        "changed": 2,
+        "decisionSame": 3,
+        "decisionChanged": 1,
+        "exact": false,
+        "decisionExact": false,
+        "valid": {
+          "count": 2,
+          "formula": "!Lamp & !EastNear1 | Lamp & EastNear1",
+          "cubes": [
+            {
+              "pattern": "00",
+              "formula": "!Lamp & !EastNear1",
+              "count": 1
+            },
+            {
+              "pattern": "11",
+              "formula": "Lamp & EastNear1",
+              "count": 1
+            }
+          ]
+        },
+        "decisionValid": {
+          "count": 3,
+          "formula": "!Lamp | Lamp & EastNear1",
+          "cubes": [
+            {
+              "pattern": "0*",
+              "formula": "!Lamp",
+              "count": 2
+            },
+            {
+              "pattern": "11",
+              "formula": "Lamp & EastNear1",
+              "count": 1
+            }
+          ]
+        },
+        "lost": {
+          "count": 2,
+          "formula": "!Lamp & EastNear1 | Lamp & !EastNear1",
+          "cubes": [
+            {
+              "pattern": "01",
+              "formula": "!Lamp & EastNear1",
+              "count": 1
+            },
+            {
+              "pattern": "10",
+              "formula": "Lamp & !EastNear1",
+              "count": 1
+            }
+          ]
+        },
+        "decisionLost": {
+          "count": 1,
+          "formula": "Lamp & !EastNear1",
+          "cubes": [
+            {
+              "pattern": "10",
+              "formula": "Lamp & !EastNear1",
+              "count": 1
+            }
+          ]
+        },
+        "first": {
+          "key": "01",
+          "v": {
+            "Lamp": 0,
+            "EastNear1": 1
+          },
+          "from": "0",
+          "to": "1/4",
+          "same": false,
+          "fromDecision": 0,
+          "toDecision": 0,
+          "decisionSame": true,
+          "error": "1/4"
+        },
+        "firstDecision": {
+          "key": "10",
+          "v": {
+            "Lamp": 1,
+            "EastNear1": 0
+          },
+          "from": "1",
+          "to": "1/4",
+          "same": false,
+          "fromDecision": 1,
+          "toDecision": 0,
+          "decisionSame": false,
+          "error": "3/4"
+        },
+        "mae": "1/4",
+        "mse": "5/32",
+        "maxError": "3/4"
+      },
+      "projection": {
+        "model": {
+          "task": "event",
+          "kind": "binary",
+          "axes": [
+            {
+              "name": "Lamp",
+              "role": "base"
+            }
+          ],
+          "values": [
+            "0",
+            "1"
+          ]
+        },
+        "report": {
+          "axes": [
+            {
+              "name": "Lamp",
+              "role": "base"
+            },
+            {
+              "name": "EastNear1",
+              "role": "space"
+            }
+          ],
+          "rows": [
+            {
+              "key": "00",
+              "v": {
+                "Lamp": 0,
+                "EastNear1": 0
+              },
+              "from": "0",
+              "to": "0",
+              "same": true,
+              "fromDecision": 0,
+              "toDecision": 0,
+              "decisionSame": true,
+              "error": "0"
+            },
+            {
+              "key": "01",
+              "v": {
+                "Lamp": 0,
+                "EastNear1": 1
+              },
+              "from": "1/4",
+              "to": "0",
+              "same": false,
+              "fromDecision": 0,
+              "toDecision": 0,
+              "decisionSame": true,
+              "error": "1/4"
+            },
+            {
+              "key": "10",
+              "v": {
+                "Lamp": 1,
+                "EastNear1": 0
+              },
+              "from": "1/4",
+              "to": "1",
+              "same": false,
+              "fromDecision": 0,
+              "toDecision": 1,
+              "decisionSame": false,
+              "error": "3/4"
+            },
+            {
+              "key": "11",
+              "v": {
+                "Lamp": 1,
+                "EastNear1": 1
+              },
+              "from": "1",
+              "to": "1",
+              "same": true,
+              "fromDecision": 1,
+              "toDecision": 1,
+              "decisionSame": true,
+              "error": "0"
+            }
+          ],
+          "total": 4,
+          "same": 2,
+          "changed": 2,
+          "decisionSame": 3,
+          "decisionChanged": 1,
+          "exact": false,
+          "decisionExact": false,
+          "valid": {
+            "count": 2,
+            "formula": "!Lamp & !EastNear1 | Lamp & EastNear1",
+            "cubes": [
+              {
+                "pattern": "00",
+                "formula": "!Lamp & !EastNear1",
+                "count": 1
+              },
+              {
+                "pattern": "11",
+                "formula": "Lamp & EastNear1",
+                "count": 1
+              }
+            ]
+          },
+          "decisionValid": {
+            "count": 3,
+            "formula": "!Lamp | Lamp & EastNear1",
+            "cubes": [
+              {
+                "pattern": "0*",
+                "formula": "!Lamp",
+                "count": 2
+              },
+              {
+                "pattern": "11",
+                "formula": "Lamp & EastNear1",
+                "count": 1
+              }
+            ]
+          },
+          "lost": {
+            "count": 2,
+            "formula": "!Lamp & EastNear1 | Lamp & !EastNear1",
+            "cubes": [
+              {
+                "pattern": "01",
+                "formula": "!Lamp & EastNear1",
+                "count": 1
+              },
+              {
+                "pattern": "10",
+                "formula": "Lamp & !EastNear1",
+                "count": 1
+              }
+            ]
+          },
+          "decisionLost": {
+            "count": 1,
+            "formula": "Lamp & !EastNear1",
+            "cubes": [
+              {
+                "pattern": "10",
+                "formula": "Lamp & !EastNear1",
+                "count": 1
+              }
+            ]
+          },
+          "first": {
+            "key": "01",
+            "v": {
+              "Lamp": 0,
+              "EastNear1": 1
+            },
+            "from": "1/4",
+            "to": "0",
+            "same": false,
+            "fromDecision": 0,
+            "toDecision": 0,
+            "decisionSame": true,
+            "error": "1/4"
+          },
+          "firstDecision": {
+            "key": "10",
+            "v": {
+              "Lamp": 1,
+              "EastNear1": 0
+            },
+            "from": "1/4",
+            "to": "1",
+            "same": false,
+            "fromDecision": 0,
+            "toDecision": 1,
+            "decisionSame": false,
+            "error": "3/4"
+          },
+          "mae": "1/4",
+          "mse": "5/32",
+          "maxError": "3/4"
+        },
+        "cells": [
+          {
+            "key": "0",
+            "source": [
+              "00",
+              "01"
+            ],
+            "mean": "1/8",
+            "value": "0",
+            "mixed": true,
+            "rounded": true
+          },
+          {
+            "key": "1",
+            "source": [
+              "10",
+              "11"
+            ],
+            "mean": "5/8",
+            "value": "1",
+            "mixed": true,
+            "rounded": true
+          }
+        ],
+        "removed": [
+          "EastNear1"
+        ],
+        "added": [],
+        "mixed": 2,
+        "rounded": 2,
+        "lossless": false,
+        "decisionLossless": false,
+        "averagingMse": "5/64",
+        "roundingMse": "5/64"
+      },
+      "lift": {
+        "model": {
+          "task": "event",
+          "kind": "chance",
+          "axes": [
+            {
+              "name": "Lamp",
+              "role": "base"
+            },
+            {
+              "name": "EastNear1",
+              "role": "space"
+            }
+          ],
+          "values": [
+            "0",
+            "0",
+            "1",
+            "1"
+          ]
+        },
+        "report": {
+          "axes": [
+            {
+              "name": "Lamp",
+              "role": "base"
+            },
+            {
+              "name": "EastNear1",
+              "role": "space"
+            }
+          ],
+          "rows": [
+            {
+              "key": "00",
+              "v": {
+                "Lamp": 0,
+                "EastNear1": 0
+              },
+              "from": "0",
+              "to": "0",
+              "same": true,
+              "fromDecision": 0,
+              "toDecision": 0,
+              "decisionSame": true,
+              "error": "0"
+            },
+            {
+              "key": "01",
+              "v": {
+                "Lamp": 0,
+                "EastNear1": 1
+              },
+              "from": "0",
+              "to": "0",
+              "same": true,
+              "fromDecision": 0,
+              "toDecision": 0,
+              "decisionSame": true,
+              "error": "0"
+            },
+            {
+              "key": "10",
+              "v": {
+                "Lamp": 1,
+                "EastNear1": 0
+              },
+              "from": "1",
+              "to": "1",
+              "same": true,
+              "fromDecision": 1,
+              "toDecision": 1,
+              "decisionSame": true,
+              "error": "0"
+            },
+            {
+              "key": "11",
+              "v": {
+                "Lamp": 1,
+                "EastNear1": 1
+              },
+              "from": "1",
+              "to": "1",
+              "same": true,
+              "fromDecision": 1,
+              "toDecision": 1,
+              "decisionSame": true,
+              "error": "0"
+            }
+          ],
+          "total": 4,
+          "same": 4,
+          "changed": 0,
+          "decisionSame": 4,
+          "decisionChanged": 0,
+          "exact": true,
+          "decisionExact": true,
+          "valid": {
+            "count": 4,
+            "formula": "always",
+            "cubes": [
+              {
+                "pattern": "**",
+                "formula": "always",
+                "count": 4
+              }
+            ]
+          },
+          "decisionValid": {
+            "count": 4,
+            "formula": "always",
+            "cubes": [
+              {
+                "pattern": "**",
+                "formula": "always",
+                "count": 4
+              }
+            ]
+          },
+          "lost": {
+            "count": 0,
+            "formula": "never",
+            "cubes": []
+          },
+          "decisionLost": {
+            "count": 0,
+            "formula": "never",
+            "cubes": []
+          },
+          "first": null,
+          "firstDecision": null,
+          "mae": "0",
+          "mse": "0",
+          "maxError": "0"
+        },
+        "cells": [
+          {
+            "key": "00",
+            "source": [
+              "0"
+            ],
+            "mean": "0",
+            "value": "0",
+            "mixed": false,
+            "rounded": false
+          },
+          {
+            "key": "01",
+            "source": [
+              "0"
+            ],
+            "mean": "0",
+            "value": "0",
+            "mixed": false,
+            "rounded": false
+          },
+          {
+            "key": "10",
+            "source": [
+              "1"
+            ],
+            "mean": "1",
+            "value": "1",
+            "mixed": false,
+            "rounded": false
+          },
+          {
+            "key": "11",
+            "source": [
+              "1"
+            ],
+            "mean": "1",
+            "value": "1",
+            "mixed": false,
+            "rounded": false
+          }
+        ],
+        "removed": [],
+        "added": [
+          "EastNear1"
+        ],
+        "mixed": 0,
+        "rounded": 0,
+        "lossless": true,
+        "decisionLossless": true,
+        "averagingMse": "0",
+        "roundingMse": "0"
+      },
+      "roundtrip": {
+        "axes": [
+          {
+            "name": "Lamp",
+            "role": "base"
+          },
+          {
+            "name": "EastNear1",
+            "role": "space"
+          }
+        ],
+        "rows": [
+          {
+            "key": "00",
+            "v": {
+              "Lamp": 0,
+              "EastNear1": 0
+            },
+            "from": "0",
+            "to": "0",
+            "same": true,
+            "fromDecision": 0,
+            "toDecision": 0,
+            "decisionSame": true,
+            "error": "0"
+          },
+          {
+            "key": "01",
+            "v": {
+              "Lamp": 0,
+              "EastNear1": 1
+            },
+            "from": "1/4",
+            "to": "0",
+            "same": false,
+            "fromDecision": 0,
+            "toDecision": 0,
+            "decisionSame": true,
+            "error": "1/4"
+          },
+          {
+            "key": "10",
+            "v": {
+              "Lamp": 1,
+              "EastNear1": 0
+            },
+            "from": "1/4",
+            "to": "1",
+            "same": false,
+            "fromDecision": 0,
+            "toDecision": 1,
+            "decisionSame": false,
+            "error": "3/4"
+          },
+          {
+            "key": "11",
+            "v": {
+              "Lamp": 1,
+              "EastNear1": 1
+            },
+            "from": "1",
+            "to": "1",
+            "same": true,
+            "fromDecision": 1,
+            "toDecision": 1,
+            "decisionSame": true,
+            "error": "0"
+          }
+        ],
+        "total": 4,
+        "same": 2,
+        "changed": 2,
+        "decisionSame": 3,
+        "decisionChanged": 1,
+        "exact": false,
+        "decisionExact": false,
+        "valid": {
+          "count": 2,
+          "formula": "!Lamp & !EastNear1 | Lamp & EastNear1",
+          "cubes": [
+            {
+              "pattern": "00",
+              "formula": "!Lamp & !EastNear1",
+              "count": 1
+            },
+            {
+              "pattern": "11",
+              "formula": "Lamp & EastNear1",
+              "count": 1
+            }
+          ]
+        },
+        "decisionValid": {
+          "count": 3,
+          "formula": "!Lamp | Lamp & EastNear1",
+          "cubes": [
+            {
+              "pattern": "0*",
+              "formula": "!Lamp",
+              "count": 2
+            },
+            {
+              "pattern": "11",
+              "formula": "Lamp & EastNear1",
+              "count": 1
+            }
+          ]
+        },
+        "lost": {
+          "count": 2,
+          "formula": "!Lamp & EastNear1 | Lamp & !EastNear1",
+          "cubes": [
+            {
+              "pattern": "01",
+              "formula": "!Lamp & EastNear1",
+              "count": 1
+            },
+            {
+              "pattern": "10",
+              "formula": "Lamp & !EastNear1",
+              "count": 1
+            }
+          ]
+        },
+        "decisionLost": {
+          "count": 1,
+          "formula": "Lamp & !EastNear1",
+          "cubes": [
+            {
+              "pattern": "10",
+              "formula": "Lamp & !EastNear1",
+              "count": 1
+            }
+          ]
+        },
+        "first": {
+          "key": "01",
+          "v": {
+            "Lamp": 0,
+            "EastNear1": 1
+          },
+          "from": "1/4",
+          "to": "0",
+          "same": false,
+          "fromDecision": 0,
+          "toDecision": 0,
+          "decisionSame": true,
+          "error": "1/4"
+        },
+        "firstDecision": {
+          "key": "10",
+          "v": {
+            "Lamp": 1,
+            "EastNear1": 0
+          },
+          "from": "1/4",
+          "to": "1",
+          "same": false,
+          "fromDecision": 0,
+          "toDecision": 1,
+          "decisionSame": false,
+          "error": "3/4"
+        },
+        "mae": "1/4",
+        "mse": "5/32",
+        "maxError": "3/4"
+      },
+      "transition": null
+    },
+    "hints": [
+      {
+        "name": "EastNear1",
+        "without": "F2",
+        "witness": [
+          {
+            "key": "00",
+            "mean": "0",
+            "n": 8,
+            "ids": [
+              "S1",
+              "S2",
+              "S3",
+              "S4",
+              "S5",
+              "S6",
+              "S7",
+              "S8"
+            ]
+          },
+          {
+            "key": "01",
+            "mean": "1/4",
+            "n": 8,
+            "ids": [
+              "S9",
+              "S10",
+              "S11",
+              "S12",
+              "S13",
+              "S14",
+              "S15",
+              "S16"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "manifest": {
+    "generation": 2,
+    "probe": null,
+    "selected": "F1",
+    "baseline": "F1",
+    "ids": {
+      "study": [
+        "S97",
+        "S98",
+        "S99",
+        "S100",
+        "S101",
+        "S102",
+        "S103",
+        "S104",
+        "S105",
+        "S106",
+        "S107",
+        "S108",
+        "S109",
+        "S110",
+        "S111",
+        "S112",
+        "S113",
+        "S114",
+        "S115",
+        "S116",
+        "S117",
+        "S118",
+        "S119",
+        "S120",
+        "S121",
+        "S122",
+        "S123",
+        "S124",
+        "S125",
+        "S126",
+        "S127",
+        "S128"
+      ],
+      "choose": [
+        "Future32",
+        "Future33",
+        "Future34",
+        "Future35",
+        "Future36",
+        "Future37",
+        "Future38",
+        "Future39",
+        "Future40",
+        "Future41"
+      ],
+      "check": [
+        "Future42",
+        "Future43",
+        "Future44",
+        "Future45",
+        "Future46",
+        "Future47",
+        "Future48",
+        "Future49",
+        "Future50",
+        "Future51"
+      ],
+      "repeat": [
+        "Future52",
+        "Future53",
+        "Future54",
+        "Future55",
+        "Future56",
+        "Future57",
+        "Future58",
+        "Future59",
+        "Future60",
+        "Future61"
+      ]
+    },
+    "prior": {
+      "decision": "quarantine",
+      "formula": "frame event chance\nbase Lamp\naxis EastNear1 space East near 1\nvalues 0 1/4 1/4 1",
+      "ids": [
+        "S97",
+        "S98",
+        "S99",
+        "S100",
+        "S101",
+        "S102",
+        "S103",
+        "S104",
+        "S105",
+        "S106",
+        "S107",
+        "S108",
+        "S109",
+        "S110",
+        "S111",
+        "S112",
+        "S113",
+        "S114",
+        "S115",
+        "S116",
+        "S117",
+        "S118",
+        "S119",
+        "S120",
+        "S121",
+        "S122",
+        "S123",
+        "S124",
+        "S125",
+        "S126",
+        "S127",
+        "S128"
+      ]
+    }
+  },
+  "discovery": {
+    "axes": {
+      "defs": [
+        {
+          "name": "EastLt",
+          "role": "space",
+          "channel": "East",
+          "op": "lt",
+          "cut": null
+        },
+        {
+          "name": "EastEq",
+          "role": "space",
+          "channel": "East",
+          "op": "eq",
+          "cut": null
+        },
+        {
+          "name": "EastGt",
+          "role": "space",
+          "channel": "East",
+          "op": "gt",
+          "cut": null
+        },
+        {
+          "name": "EastNear1",
+          "role": "space",
+          "channel": "East",
+          "op": "near",
+          "cut": 1
+        },
+        {
+          "name": "EastNear4",
+          "role": "space",
+          "channel": "East",
+          "op": "near",
+          "cut": 4
+        }
+      ],
+      "trials": [
+        {
+          "def": {
+            "name": "EastLt",
+            "role": "space",
+            "channel": "East",
+            "op": "lt",
+            "cut": null
+          },
+          "constant": null,
+          "firstZero": "S97",
+          "firstOne": "S99",
+          "column": "00110011001000100011001100100010"
+        },
+        {
+          "def": {
+            "name": "EastEq",
+            "role": "space",
+            "channel": "East",
+            "op": "eq",
+            "cut": null
+          },
+          "constant": null,
+          "firstZero": "S97",
+          "firstOne": "S106",
+          "column": "00000000010101010000000001010101"
+        },
+        {
+          "def": {
+            "name": "EastGt",
+            "role": "space",
+            "channel": "East",
+            "op": "gt",
+            "cut": null
+          },
+          "constant": null,
+          "firstZero": "S99",
+          "firstOne": "S97",
+          "column": "11001100100010001100110010001000"
+        },
+        {
+          "def": {
+            "name": "EastNear1",
+            "role": "space",
+            "channel": "East",
+            "op": "near",
+            "cut": 1
+          },
+          "constant": null,
+          "firstZero": "S97",
+          "firstOne": "S105",
+          "column": "00000000111111110000000011111111"
+        },
+        {
+          "def": {
+            "name": "EastNear4",
+            "role": "space",
+            "channel": "East",
+            "op": "near",
+            "cut": 4
+          },
+          "constant": null,
+          "firstZero": "S97",
+          "firstOne": "S98",
+          "column": "01100110111111110110011011111111"
+        }
+      ],
+      "aliases": [],
+      "separations": [
+        {
+          "a": "EastLt",
+          "b": "EastEq",
+          "different": "S99",
+          "matching": "S97"
+        },
+        {
+          "a": "EastLt",
+          "b": "EastGt",
+          "different": "S97",
+          "matching": "S106"
+        },
+        {
+          "a": "EastLt",
+          "b": "EastNear1",
+          "different": "S99",
+          "matching": "S97"
+        },
+        {
+          "a": "EastLt",
+          "b": "EastNear4",
+          "different": "S98",
+          "matching": "S97"
+        },
+        {
+          "a": "EastEq",
+          "b": "EastGt",
+          "different": "S97",
+          "matching": "S99"
+        },
+        {
+          "a": "EastEq",
+          "b": "EastNear1",
+          "different": "S105",
+          "matching": "S97"
+        },
+        {
+          "a": "EastEq",
+          "b": "EastNear4",
+          "different": "S98",
+          "matching": "S97"
+        },
+        {
+          "a": "EastGt",
+          "b": "EastNear1",
+          "different": "S97",
+          "matching": "S99"
+        },
+        {
+          "a": "EastGt",
+          "b": "EastNear4",
+          "different": "S97",
+          "matching": "S98"
+        },
+        {
+          "a": "EastNear1",
+          "b": "EastNear4",
+          "different": "S98",
+          "matching": "S97"
+        }
+      ],
+      "againstBase": [],
+      "cuts": [
+        {
+          "channel": "East",
+          "levels": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "selected": [
+            1,
+            4
+          ],
+          "skipped": [],
+          "bounds": [
+            {
+              "cut": 1,
+              "next": 4,
+              "at": "S105",
+              "above": "S98"
+            },
+            {
+              "cut": 4,
+              "next": 6,
+              "at": "S98",
+              "above": "S97"
+            }
+          ]
+        }
+      ],
+      "limits": {
+        "rows": 512,
+        "fields": 5,
+        "channels": 3,
+        "perNumeric": 5,
+        "max": 99999
+      }
+    },
+    "candidates": [
+      {
+        "id": "F1",
+        "frame": {
+          "model": {
+            "task": "event",
+            "kind": "binary",
+            "axes": [
+              {
+                "name": "Lamp",
+                "role": "base"
+              }
+            ],
+            "values": [
+              "0",
+              "1"
+            ]
+          },
+          "defs": []
+        },
+        "cells": 2,
+        "bytes": 39,
+        "study": {
+          "loss": "0",
+          "count": 32,
+          "covered": 2,
+          "smallest": 16,
+          "imperfect": 0
+        }
+      },
+      {
+        "id": "F2",
+        "frame": {
+          "model": {
+            "task": "event",
+            "kind": "chance",
+            "axes": [
+              {
+                "name": "Lamp",
+                "role": "base"
+              }
+            ],
+            "values": [
+              "0",
+              "1"
+            ]
+          },
+          "defs": []
+        },
+        "cells": 2,
+        "bytes": 39,
+        "study": {
+          "loss": "0",
+          "count": 32,
+          "covered": 2,
+          "smallest": 16,
+          "imperfect": 0
+        }
+      },
+      {
+        "id": "F3",
+        "frame": {
+          "model": {
+            "task": "event",
+            "kind": "binary",
+            "axes": [
+              {
+                "name": "Lamp",
+                "role": "base"
+              },
+              {
+                "name": "EastLt",
+                "role": "space"
+              }
+            ],
+            "values": [
+              "0",
+              "0",
+              "1",
+              "1"
+            ]
+          },
+          "defs": [
+            {
+              "name": "EastLt",
+              "role": "space",
+              "channel": "East",
+              "op": "lt",
+              "cut": null
+            }
+          ]
+        },
+        "cells": 4,
+        "bytes": 69,
+        "study": {
+          "loss": "0",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 0
+        }
+      },
+      {
+        "id": "F4",
+        "frame": {
+          "model": {
+            "task": "event",
+            "kind": "chance",
+            "axes": [
+              {
+                "name": "Lamp",
+                "role": "base"
+              },
+              {
+                "name": "EastLt",
+                "role": "space"
+              }
+            ],
+            "values": [
+              "0",
+              "0",
+              "1",
+              "1"
+            ]
+          },
+          "defs": [
+            {
+              "name": "EastLt",
+              "role": "space",
+              "channel": "East",
+              "op": "lt",
+              "cut": null
+            }
+          ]
+        },
+        "cells": 4,
+        "bytes": 69,
+        "study": {
+          "loss": "0",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 0
+        }
+      },
+      {
+        "id": "F5",
+        "frame": {
+          "model": {
+            "task": "event",
+            "kind": "binary",
+            "axes": [
+              {
+                "name": "Lamp",
+                "role": "base"
+              },
+              {
+                "name": "EastEq",
+                "role": "space"
+              }
+            ],
+            "values": [
+              "0",
+              "0",
+              "1",
+              "1"
+            ]
+          },
+          "defs": [
+            {
+              "name": "EastEq",
+              "role": "space",
+              "channel": "East",
+              "op": "eq",
+              "cut": null
+            }
+          ]
+        },
+        "cells": 4,
+        "bytes": 69,
+        "study": {
+          "loss": "0",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 0
+        }
+      },
+      {
+        "id": "F6",
+        "frame": {
+          "model": {
+            "task": "event",
+            "kind": "chance",
+            "axes": [
+              {
+                "name": "Lamp",
+                "role": "base"
+              },
+              {
+                "name": "EastEq",
+                "role": "space"
+              }
+            ],
+            "values": [
+              "0",
+              "0",
+              "1",
+              "1"
+            ]
+          },
+          "defs": [
+            {
+              "name": "EastEq",
+              "role": "space",
+              "channel": "East",
+              "op": "eq",
+              "cut": null
+            }
+          ]
+        },
+        "cells": 4,
+        "bytes": 69,
+        "study": {
+          "loss": "0",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 0
+        }
+      },
+      {
+        "id": "F7",
+        "frame": {
+          "model": {
+            "task": "event",
+            "kind": "binary",
+            "axes": [
+              {
+                "name": "Lamp",
+                "role": "base"
+              },
+              {
+                "name": "EastGt",
+                "role": "space"
+              }
+            ],
+            "values": [
+              "0",
+              "0",
+              "1",
+              "1"
+            ]
+          },
+          "defs": [
+            {
+              "name": "EastGt",
+              "role": "space",
+              "channel": "East",
+              "op": "gt",
+              "cut": null
+            }
+          ]
+        },
+        "cells": 4,
+        "bytes": 69,
+        "study": {
+          "loss": "0",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 0
+        }
+      },
+      {
+        "id": "F8",
+        "frame": {
+          "model": {
+            "task": "event",
+            "kind": "chance",
+            "axes": [
+              {
+                "name": "Lamp",
+                "role": "base"
+              },
+              {
+                "name": "EastGt",
+                "role": "space"
+              }
+            ],
+            "values": [
+              "0",
+              "0",
+              "1",
+              "1"
+            ]
+          },
+          "defs": [
+            {
+              "name": "EastGt",
+              "role": "space",
+              "channel": "East",
+              "op": "gt",
+              "cut": null
+            }
+          ]
+        },
+        "cells": 4,
+        "bytes": 69,
+        "study": {
+          "loss": "0",
+          "count": 32,
+          "covered": 4,
+          "smallest": 6,
+          "imperfect": 0
+        }
+      },
+      {
+        "id": "F9",
+        "frame": {
+          "model": {
+            "task": "event",
+            "kind": "binary",
+            "axes": [
+              {
+                "name": "Lamp",
+                "role": "base"
+              },
+              {
+                "name": "EastNear1",
+                "role": "space"
+              }
+            ],
+            "values": [
+              "0",
+              "0",
+              "1",
+              "1"
+            ]
+          },
+          "defs": [
+            {
+              "name": "EastNear1",
+              "role": "space",
+              "channel": "East",
+              "op": "near",
+              "cut": 1
+            }
+          ]
+        },
+        "cells": 4,
+        "bytes": 76,
+        "study": {
+          "loss": "0",
+          "count": 32,
+          "covered": 4,
+          "smallest": 8,
+          "imperfect": 0
+        }
+      },
+      {
+        "id": "F10",
+        "frame": {
+          "model": {
+            "task": "event",
+            "kind": "chance",
+            "axes": [
+              {
+                "name": "Lamp",
+                "role": "base"
+              },
+              {
+                "name": "EastNear1",
+                "role": "space"
+              }
+            ],
+            "values": [
+              "0",
+              "0",
+              "1",
+              "1"
+            ]
+          },
+          "defs": [
+            {
+              "name": "EastNear1",
+              "role": "space",
+              "channel": "East",
+              "op": "near",
+              "cut": 1
+            }
+          ]
+        },
+        "cells": 4,
+        "bytes": 76,
+        "study": {
+          "loss": "0",
+          "count": 32,
+          "covered": 4,
+          "smallest": 8,
+          "imperfect": 0
+        }
+      },
+      {
+        "id": "F11",
+        "frame": {
+          "model": {
+            "task": "event",
+            "kind": "binary",
+            "axes": [
+              {
+                "name": "Lamp",
+                "role": "base"
+              },
+              {
+                "name": "EastNear4",
+                "role": "space"
+              }
+            ],
+            "values": [
+              "0",
+              "0",
+              "1",
+              "1"
+            ]
+          },
+          "defs": [
+            {
+              "name": "EastNear4",
+              "role": "space",
+              "channel": "East",
+              "op": "near",
+              "cut": 4
+            }
+          ]
+        },
+        "cells": 4,
+        "bytes": 76,
+        "study": {
+          "loss": "0",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 0
+        }
+      },
+      {
+        "id": "F12",
+        "frame": {
+          "model": {
+            "task": "event",
+            "kind": "chance",
+            "axes": [
+              {
+                "name": "Lamp",
+                "role": "base"
+              },
+              {
+                "name": "EastNear4",
+                "role": "space"
+              }
+            ],
+            "values": [
+              "0",
+              "0",
+              "1",
+              "1"
+            ]
+          },
+          "defs": [
+            {
+              "name": "EastNear4",
+              "role": "space",
+              "channel": "East",
+              "op": "near",
+              "cut": 4
+            }
+          ]
+        },
+        "cells": 4,
+        "bytes": 76,
+        "study": {
+          "loss": "0",
+          "count": 32,
+          "covered": 4,
+          "smallest": 4,
+          "imperfect": 0
+        }
+      }
+    ],
+    "skipped": []
+  },
+  "choice": {
+    "phase": "choose",
+    "winner": "F1",
+    "ranking": [
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F7",
+      "F9",
+      "F11",
+      "F4",
+      "F6",
+      "F8",
+      "F10",
+      "F12"
+    ],
+    "ties": [
+      "F1"
+    ],
+    "ambiguity": null,
+    "frontier": [
+      "F1"
+    ],
+    "scores": [
+      {
+        "loss": "0",
+        "count": 10,
+        "covered": 2,
+        "smallest": 5,
+        "imperfect": 0
+      },
+      {
+        "loss": "0",
+        "count": 10,
+        "covered": 2,
+        "smallest": 5,
+        "imperfect": 0
+      },
+      {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 1,
+        "imperfect": 0
+      },
+      {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 1,
+        "imperfect": 0
+      },
+      {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      {
+        "loss": "0",
+        "count": 10,
+        "covered": 2,
+        "smallest": 0,
+        "imperfect": 0
+      },
+      {
+        "loss": "0",
+        "count": 10,
+        "covered": 2,
+        "smallest": 0,
+        "imperfect": 0
+      }
+    ]
+  },
+  "scores": [
+    {
+      "id": "F1",
+      "study": {
+        "loss": "0",
+        "count": 32,
+        "covered": 2,
+        "smallest": 16,
+        "imperfect": 0
+      },
+      "choose": {
+        "loss": "0",
+        "count": 10,
+        "covered": 2,
+        "smallest": 5,
+        "imperfect": 0
+      },
+      "check": {
+        "loss": "0",
+        "count": 10,
+        "covered": 2,
+        "smallest": 5,
+        "imperfect": 0
+      },
+      "repeat": {
+        "loss": "0",
+        "count": 10,
+        "covered": 2,
+        "smallest": 5,
+        "imperfect": 0
+      }
+    },
+    {
+      "id": "F2",
+      "study": {
+        "loss": "0",
+        "count": 32,
+        "covered": 2,
+        "smallest": 16,
+        "imperfect": 0
+      },
+      "choose": {
+        "loss": "0",
+        "count": 10,
+        "covered": 2,
+        "smallest": 5,
+        "imperfect": 0
+      },
+      "check": {
+        "loss": "0",
+        "count": 10,
+        "covered": 2,
+        "smallest": 5,
+        "imperfect": 0
+      },
+      "repeat": {
+        "loss": "0",
+        "count": 10,
+        "covered": 2,
+        "smallest": 5,
+        "imperfect": 0
+      }
+    },
+    {
+      "id": "F3",
+      "study": {
+        "loss": "0",
+        "count": 32,
+        "covered": 4,
+        "smallest": 6,
+        "imperfect": 0
+      },
+      "choose": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      "check": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      "repeat": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      }
+    },
+    {
+      "id": "F4",
+      "study": {
+        "loss": "0",
+        "count": 32,
+        "covered": 4,
+        "smallest": 6,
+        "imperfect": 0
+      },
+      "choose": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      "check": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      "repeat": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      }
+    },
+    {
+      "id": "F5",
+      "study": {
+        "loss": "0",
+        "count": 32,
+        "covered": 4,
+        "smallest": 4,
+        "imperfect": 0
+      },
+      "choose": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 1,
+        "imperfect": 0
+      },
+      "check": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 1,
+        "imperfect": 0
+      },
+      "repeat": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 1,
+        "imperfect": 0
+      }
+    },
+    {
+      "id": "F6",
+      "study": {
+        "loss": "0",
+        "count": 32,
+        "covered": 4,
+        "smallest": 4,
+        "imperfect": 0
+      },
+      "choose": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 1,
+        "imperfect": 0
+      },
+      "check": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 1,
+        "imperfect": 0
+      },
+      "repeat": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 1,
+        "imperfect": 0
+      }
+    },
+    {
+      "id": "F7",
+      "study": {
+        "loss": "0",
+        "count": 32,
+        "covered": 4,
+        "smallest": 6,
+        "imperfect": 0
+      },
+      "choose": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      "check": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      "repeat": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      }
+    },
+    {
+      "id": "F8",
+      "study": {
+        "loss": "0",
+        "count": 32,
+        "covered": 4,
+        "smallest": 6,
+        "imperfect": 0
+      },
+      "choose": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      "check": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      "repeat": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      }
+    },
+    {
+      "id": "F9",
+      "study": {
+        "loss": "0",
+        "count": 32,
+        "covered": 4,
+        "smallest": 8,
+        "imperfect": 0
+      },
+      "choose": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      "check": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      "repeat": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      }
+    },
+    {
+      "id": "F10",
+      "study": {
+        "loss": "0",
+        "count": 32,
+        "covered": 4,
+        "smallest": 8,
+        "imperfect": 0
+      },
+      "choose": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      "check": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      },
+      "repeat": {
+        "loss": "0",
+        "count": 10,
+        "covered": 4,
+        "smallest": 2,
+        "imperfect": 0
+      }
+    },
+    {
+      "id": "F11",
+      "study": {
+        "loss": "0",
+        "count": 32,
+        "covered": 4,
+        "smallest": 4,
+        "imperfect": 0
+      },
+      "choose": {
+        "loss": "0",
+        "count": 10,
+        "covered": 2,
+        "smallest": 0,
+        "imperfect": 0
+      },
+      "check": {
+        "loss": "0",
+        "count": 10,
+        "covered": 2,
+        "smallest": 0,
+        "imperfect": 0
+      },
+      "repeat": {
+        "loss": "0",
+        "count": 10,
+        "covered": 2,
+        "smallest": 0,
+        "imperfect": 0
+      }
+    },
+    {
+      "id": "F12",
+      "study": {
+        "loss": "0",
+        "count": 32,
+        "covered": 4,
+        "smallest": 4,
+        "imperfect": 0
+      },
+      "choose": {
+        "loss": "0",
+        "count": 10,
+        "covered": 2,
+        "smallest": 0,
+        "imperfect": 0
+      },
+      "check": {
+        "loss": "0",
+        "count": 10,
+        "covered": 2,
+        "smallest": 0,
+        "imperfect": 0
+      },
+      "repeat": {
+        "loss": "0",
+        "count": 10,
+        "covered": 2,
+        "smallest": 0,
+        "imperfect": 0
+      }
+    }
+  ],
+  "verdict": {
+    "state": "retain",
+    "accepted": true,
+    "reason": "The original binary description remains exact. A larger framework has not earned its additional cost.",
+    "panels": [
+      {
+        "phase": "study",
+        "sources": [
+          "Fourth"
+        ],
+        "before": {
+          "loss": "0",
+          "count": 32,
+          "covered": 2,
+          "smallest": 16,
+          "imperfect": 0
+        },
+        "after": {
+          "loss": "0",
+          "count": 32,
+          "covered": 2,
+          "smallest": 16,
+          "imperfect": 0
+        },
+        "constant": {
+          "loss": "1/4",
+          "count": 32,
+          "covered": 2,
+          "smallest": 16,
+          "imperfect": 2
+        },
+        "gaps": [],
+        "better": 0,
+        "beaten": null,
+        "detail": [
+          {
+            "key": "0",
+            "n": 16,
+            "mean": "0",
+            "forecast": "0",
+            "ids": [
+              "S97",
+              "S98",
+              "S99",
+              "S100",
+              "S101",
+              "S102",
+              "S103",
+              "S104",
+              "S105",
+              "S106",
+              "S107",
+              "S108",
+              "S109",
+              "S110",
+              "S111",
+              "S112"
+            ],
+            "conflict": null
+          },
+          {
+            "key": "1",
+            "n": 16,
+            "mean": "1",
+            "forecast": "1",
+            "ids": [
+              "S113",
+              "S114",
+              "S115",
+              "S116",
+              "S117",
+              "S118",
+              "S119",
+              "S120",
+              "S121",
+              "S122",
+              "S123",
+              "S124",
+              "S125",
+              "S126",
+              "S127",
+              "S128"
+            ],
+            "conflict": null
+          }
+        ],
+        "first": null
+      },
+      {
+        "phase": "choose",
+        "sources": [
+          "Later1"
+        ],
+        "before": {
+          "loss": "0",
+          "count": 10,
+          "covered": 2,
+          "smallest": 5,
+          "imperfect": 0
+        },
+        "after": {
+          "loss": "0",
+          "count": 10,
+          "covered": 2,
+          "smallest": 5,
+          "imperfect": 0
+        },
+        "constant": {
+          "loss": "1/4",
+          "count": 10,
+          "covered": 2,
+          "smallest": 5,
+          "imperfect": 2
+        },
+        "gaps": [],
+        "better": 0,
+        "beaten": null,
+        "detail": [
+          {
+            "key": "0",
+            "n": 5,
+            "mean": "0",
+            "forecast": "0",
+            "ids": [
+              "Future32",
+              "Future33",
+              "Future34",
+              "Future35",
+              "Future36"
+            ],
+            "conflict": null
+          },
+          {
+            "key": "1",
+            "n": 5,
+            "mean": "1",
+            "forecast": "1",
+            "ids": [
+              "Future37",
+              "Future38",
+              "Future39",
+              "Future40",
+              "Future41"
+            ],
+            "conflict": null
+          }
+        ],
+        "first": null
+      },
+      {
+        "phase": "check",
+        "sources": [
+          "Later2"
+        ],
+        "before": {
+          "loss": "0",
+          "count": 10,
+          "covered": 2,
+          "smallest": 5,
+          "imperfect": 0
+        },
+        "after": {
+          "loss": "0",
+          "count": 10,
+          "covered": 2,
+          "smallest": 5,
+          "imperfect": 0
+        },
+        "constant": {
+          "loss": "1/4",
+          "count": 10,
+          "covered": 2,
+          "smallest": 5,
+          "imperfect": 2
+        },
+        "gaps": [],
+        "better": 0,
+        "beaten": null,
+        "detail": [
+          {
+            "key": "0",
+            "n": 5,
+            "mean": "0",
+            "forecast": "0",
+            "ids": [
+              "Future42",
+              "Future43",
+              "Future44",
+              "Future45",
+              "Future46"
+            ],
+            "conflict": null
+          },
+          {
+            "key": "1",
+            "n": 5,
+            "mean": "1",
+            "forecast": "1",
+            "ids": [
+              "Future47",
+              "Future48",
+              "Future49",
+              "Future50",
+              "Future51"
+            ],
+            "conflict": null
+          }
+        ],
+        "first": null
+      },
+      {
+        "phase": "repeat",
+        "sources": [
+          "Later3"
+        ],
+        "before": {
+          "loss": "0",
+          "count": 10,
+          "covered": 2,
+          "smallest": 5,
+          "imperfect": 0
+        },
+        "after": {
+          "loss": "0",
+          "count": 10,
+          "covered": 2,
+          "smallest": 5,
+          "imperfect": 0
+        },
+        "constant": {
+          "loss": "1/4",
+          "count": 10,
+          "covered": 2,
+          "smallest": 5,
+          "imperfect": 2
+        },
+        "gaps": [],
+        "better": 0,
+        "beaten": null,
+        "detail": [
+          {
+            "key": "0",
+            "n": 5,
+            "mean": "0",
+            "forecast": "0",
+            "ids": [
+              "Future52",
+              "Future53",
+              "Future54",
+              "Future55",
+              "Future56"
+            ],
+            "conflict": null
+          },
+          {
+            "key": "1",
+            "n": 5,
+            "mean": "1",
+            "forecast": "1",
+            "ids": [
+              "Future57",
+              "Future58",
+              "Future59",
+              "Future60",
+              "Future61"
+            ],
+            "conflict": null
+          }
+        ],
+        "first": null
+      }
+    ],
+    "shared": [],
+    "mean": "1/2"
+  },
+  "forms": {
+    "text": "frame event binary\nbase Lamp\nvalues 0 1",
+    "matrix": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"690\" height=\"399\" viewBox=\"0 0 690 399\"><rect width=\"690\" height=\"399\" fill=\"#f2f6ef\"/><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"690\" height=\"325\" viewBox=\"0 0 690 325\" role=\"img\" aria-label=\"Framework diagram\"><rect x=\"1\" y=\"1\" width=\"688\" height=\"323\" rx=\"15\" stroke=\"#bdcec4\" fill=\"#fbfaf5\"/><rect x=\"0\" y=\"0\" width=\"690\" height=\"62\" rx=\"15\" stroke=\"none\" fill=\"#113e36\"/><rect x=\"0\" y=\"34\" width=\"690\" height=\"28\" rx=\"0\" stroke=\"none\" fill=\"#113e36\"/><text x=\"24\" y=\"37\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#bceacb\" letter-spacing=\"1.35\">MATRIX</text><rect x=\"112\" y=\"15\" width=\"1\" height=\"32\" rx=\"0\" stroke=\"none\" fill=\"#75a599\"/><text x=\"132\" y=\"39\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"21\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#ffffff\" letter-spacing=\"0\">Binary event</text><text x=\"668\" y=\"37\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"normal\" text-anchor=\"end\" fill=\"#bceacb\" letter-spacing=\"0\">Select the input row</text><rect x=\"20\" y=\"82\" width=\"186\" height=\"221\" rx=\"10\" stroke=\"none\" fill=\"#e7f2e9\"/><text x=\"38\" y=\"110\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#006751\" letter-spacing=\"1.35\">ROW BITS</text><g transform=\"translate(48 144)\"><polygon points=\"-8,-8 8,-8 8,8 -8,8\" fill=\"#006751\"/><text x=\"21\" y=\"-1\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">Lamp</text><text x=\"21\" y=\"19\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#006751\" letter-spacing=\"1.35\">BASE</text></g><rect x=\"285\" y=\"90.5\" width=\"378\" height=\"36\" rx=\"8\" stroke=\"none\" fill=\"#e7f2e9\"/><text x=\"474\" y=\"113.5\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#006751\" letter-spacing=\"1.35\">OUTPUT</text><rect x=\"216\" y=\"138.5\" width=\"56\" height=\"74\" rx=\"9\" stroke=\"none\" fill=\"#113e36\"/><text x=\"244\" y=\"181.5\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ffffff\" letter-spacing=\"0\">0</text><g transform=\"translate(474 175.5)\"><rect x=\"-189\" y=\"-37\" width=\"378\" height=\"74\" rx=\"9\" stroke=\"#d2dfd7\" fill=\"#ffffff\"/><circle cx=\"-11\" cy=\"0\" r=\"11\" fill=\"#ffffff\" stroke=\"#006751\" stroke-width=\"2.5\"/><text x=\"18\" y=\"6\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">0</text></g><rect x=\"216\" y=\"220.5\" width=\"56\" height=\"74\" rx=\"9\" stroke=\"none\" fill=\"#113e36\"/><text x=\"244\" y=\"263.5\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ffffff\" letter-spacing=\"0\">1</text><g transform=\"translate(474 257.5)\"><rect x=\"-189\" y=\"-37\" width=\"378\" height=\"74\" rx=\"9\" stroke=\"#d2dfd7\" fill=\"#ffffff\"/><circle cx=\"-11\" cy=\"0\" r=\"11\" fill=\"#006751\" stroke=\"#006751\" stroke-width=\"2.5\"/><text x=\"18\" y=\"6\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">1</text></g></svg><g><text x=\"22\" y=\"349\" fill=\"#506a63\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"bold\" letter-spacing=\"1.5\">MEASUREMENT KEY · SOURCE ORDER</text><text x=\"22\" y=\"374\" fill=\"#154b41\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\">base Lamp</text></g></svg>",
+      "order": [
+        "Lamp"
+      ],
+      "tried": 1,
+      "initial": 1,
+      "changes": 1,
+      "steps": 1,
+      "jump": 1,
+      "checks": 2
+    },
+    "tree": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"660\" height=\"410\" viewBox=\"0 0 660 410\"><rect width=\"660\" height=\"410\" fill=\"#f2f6ef\"/><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"660\" height=\"336\" viewBox=\"0 0 660 336\" role=\"img\" aria-label=\"Framework diagram\"><rect x=\"1\" y=\"1\" width=\"658\" height=\"334\" rx=\"15\" stroke=\"#bdcec4\" fill=\"#fbfaf5\"/><rect x=\"0\" y=\"0\" width=\"660\" height=\"62\" rx=\"15\" stroke=\"none\" fill=\"#113e36\"/><rect x=\"0\" y=\"34\" width=\"660\" height=\"28\" rx=\"0\" stroke=\"none\" fill=\"#113e36\"/><text x=\"24\" y=\"37\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#bceacb\" letter-spacing=\"1.35\">TREE</text><rect x=\"112\" y=\"15\" width=\"1\" height=\"32\" rx=\"0\" stroke=\"none\" fill=\"#75a599\"/><text x=\"132\" y=\"39\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"21\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#ffffff\" letter-spacing=\"0\">Binary event</text><text x=\"638\" y=\"37\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" font-weight=\"normal\" text-anchor=\"end\" fill=\"#bceacb\" letter-spacing=\"0\">Upper branch 0   /   Lower branch 1</text><rect x=\"28\" y=\"77\" width=\"472\" height=\"82\" rx=\"9\" stroke=\"none\" fill=\"#e7f2e9\"/><g transform=\"translate(264 94)\"><polygon points=\"-8,-8 8,-8 8,8 -8,8\" fill=\"#006751\"/><text x=\"0\" y=\"32\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#113e36\" letter-spacing=\"0\">Lamp</text><text x=\"0\" y=\"56\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#006751\" letter-spacing=\"1.35\">BASE</text></g><path d=\"M 264 165 V 316\" fill=\"none\" stroke=\"#ccdcd1\" stroke-width=\"1\" stroke-dasharray=\"3 6\"/><text x=\"570\" y=\"124\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#006751\" letter-spacing=\"1.35\">OUTPUT</text><path d=\"M 264 245 C 374 245 374 209 483 209 H 504\" fill=\"none\" stroke=\"#709a87\" stroke-width=\"2.4\"/><path d=\"M 264 245 C 374 245 374 281 483 281 H 504\" fill=\"none\" stroke=\"#006751\" stroke-width=\"2.4\"/><circle cx=\"264\" cy=\"245\" r=\"5\" fill=\"#113e36\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"483\" cy=\"209\" r=\"10\" fill=\"#ffffff\" stroke=\"#006751\" stroke-width=\"1.5\"/><text x=\"483\" y=\"214\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#006751\" letter-spacing=\"0\">0</text><circle cx=\"483\" cy=\"281\" r=\"10\" fill=\"#006751\" stroke=\"#006751\" stroke-width=\"1.5\"/><text x=\"483\" y=\"286\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ffffff\" letter-spacing=\"0\">1</text><g transform=\"translate(570 209)\"><rect x=\"-66\" y=\"-33\" width=\"132\" height=\"66\" rx=\"9\" stroke=\"#d2dfd7\" fill=\"#ffffff\"/><circle cx=\"-11\" cy=\"0\" r=\"11\" fill=\"#ffffff\" stroke=\"#006751\" stroke-width=\"2.5\"/><text x=\"18\" y=\"6\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">0</text></g><g transform=\"translate(570 281)\"><rect x=\"-66\" y=\"-33\" width=\"132\" height=\"66\" rx=\"9\" stroke=\"#d2dfd7\" fill=\"#ffffff\"/><circle cx=\"-11\" cy=\"0\" r=\"11\" fill=\"#006751\" stroke=\"#006751\" stroke-width=\"2.5\"/><text x=\"18\" y=\"6\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#113e36\" letter-spacing=\"0\">1</text></g></svg><g><text x=\"22\" y=\"360\" fill=\"#506a63\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"12\" font-weight=\"bold\" letter-spacing=\"1.5\">MEASUREMENT KEY · SOURCE ORDER</text><text x=\"22\" y=\"385\" fill=\"#154b41\" font-family=\"DejaVu Sans Mono, monospace\" font-size=\"14\">base Lamp</text></g></svg>",
+      "order": [
+        "Lamp"
+      ],
+      "tried": 1,
+      "initial": 1,
+      "changes": 1,
+      "steps": 1,
+      "jump": 1,
+      "checks": 2
+    }
+  },
+  "translations": {
+    "validity": {
+      "axes": [
+        {
+          "name": "Lamp",
+          "role": "base"
+        }
+      ],
+      "rows": [
+        {
+          "key": "0",
+          "v": {
+            "Lamp": 0
+          },
+          "from": "0",
+          "to": "0",
+          "same": true,
+          "fromDecision": 0,
+          "toDecision": 0,
+          "decisionSame": true,
+          "error": "0"
+        },
+        {
+          "key": "1",
+          "v": {
+            "Lamp": 1
+          },
+          "from": "1",
+          "to": "1",
+          "same": true,
+          "fromDecision": 1,
+          "toDecision": 1,
+          "decisionSame": true,
+          "error": "0"
+        }
+      ],
+      "total": 2,
+      "same": 2,
+      "changed": 0,
+      "decisionSame": 2,
+      "decisionChanged": 0,
+      "exact": true,
+      "decisionExact": true,
+      "valid": {
+        "count": 2,
+        "formula": "always",
+        "cubes": [
+          {
+            "pattern": "*",
+            "formula": "always",
+            "count": 2
+          }
+        ]
+      },
+      "decisionValid": {
+        "count": 2,
+        "formula": "always",
+        "cubes": [
+          {
+            "pattern": "*",
+            "formula": "always",
+            "count": 2
+          }
+        ]
+      },
+      "lost": {
+        "count": 0,
+        "formula": "never",
+        "cubes": []
+      },
+      "decisionLost": {
+        "count": 0,
+        "formula": "never",
+        "cubes": []
+      },
+      "first": null,
+      "firstDecision": null,
+      "mae": "0",
+      "mse": "0",
+      "maxError": "0"
+    },
+    "projection": {
+      "model": {
+        "task": "event",
+        "kind": "binary",
+        "axes": [
+          {
+            "name": "Lamp",
+            "role": "base"
+          }
+        ],
+        "values": [
+          "0",
+          "1"
+        ]
+      },
+      "report": {
+        "axes": [
+          {
+            "name": "Lamp",
+            "role": "base"
+          }
+        ],
+        "rows": [
+          {
+            "key": "0",
+            "v": {
+              "Lamp": 0
+            },
+            "from": "0",
+            "to": "0",
+            "same": true,
+            "fromDecision": 0,
+            "toDecision": 0,
+            "decisionSame": true,
+            "error": "0"
+          },
+          {
+            "key": "1",
+            "v": {
+              "Lamp": 1
+            },
+            "from": "1",
+            "to": "1",
+            "same": true,
+            "fromDecision": 1,
+            "toDecision": 1,
+            "decisionSame": true,
+            "error": "0"
+          }
+        ],
+        "total": 2,
+        "same": 2,
+        "changed": 0,
+        "decisionSame": 2,
+        "decisionChanged": 0,
+        "exact": true,
+        "decisionExact": true,
+        "valid": {
+          "count": 2,
+          "formula": "always",
+          "cubes": [
+            {
+              "pattern": "*",
+              "formula": "always",
+              "count": 2
+            }
+          ]
+        },
+        "decisionValid": {
+          "count": 2,
+          "formula": "always",
+          "cubes": [
+            {
+              "pattern": "*",
+              "formula": "always",
+              "count": 2
+            }
+          ]
+        },
+        "lost": {
+          "count": 0,
+          "formula": "never",
+          "cubes": []
+        },
+        "decisionLost": {
+          "count": 0,
+          "formula": "never",
+          "cubes": []
+        },
+        "first": null,
+        "firstDecision": null,
+        "mae": "0",
+        "mse": "0",
+        "maxError": "0"
+      },
+      "cells": [
+        {
+          "key": "0",
+          "source": [
+            "0"
+          ],
+          "mean": "0",
+          "value": "0",
+          "mixed": false,
+          "rounded": false
+        },
+        {
+          "key": "1",
+          "source": [
+            "1"
+          ],
+          "mean": "1",
+          "value": "1",
+          "mixed": false,
+          "rounded": false
+        }
+      ],
+      "removed": [],
+      "added": [],
+      "mixed": 0,
+      "rounded": 0,
+      "lossless": true,
+      "decisionLossless": true,
+      "averagingMse": "0",
+      "roundingMse": "0"
+    },
+    "lift": {
+      "model": {
+        "task": "event",
+        "kind": "binary",
+        "axes": [
+          {
+            "name": "Lamp",
+            "role": "base"
+          }
+        ],
+        "values": [
+          "0",
+          "1"
+        ]
+      },
+      "report": {
+        "axes": [
+          {
+            "name": "Lamp",
+            "role": "base"
+          }
+        ],
+        "rows": [
+          {
+            "key": "0",
+            "v": {
+              "Lamp": 0
+            },
+            "from": "0",
+            "to": "0",
+            "same": true,
+            "fromDecision": 0,
+            "toDecision": 0,
+            "decisionSame": true,
+            "error": "0"
+          },
+          {
+            "key": "1",
+            "v": {
+              "Lamp": 1
+            },
+            "from": "1",
+            "to": "1",
+            "same": true,
+            "fromDecision": 1,
+            "toDecision": 1,
+            "decisionSame": true,
+            "error": "0"
+          }
+        ],
+        "total": 2,
+        "same": 2,
+        "changed": 0,
+        "decisionSame": 2,
+        "decisionChanged": 0,
+        "exact": true,
+        "decisionExact": true,
+        "valid": {
+          "count": 2,
+          "formula": "always",
+          "cubes": [
+            {
+              "pattern": "*",
+              "formula": "always",
+              "count": 2
+            }
+          ]
+        },
+        "decisionValid": {
+          "count": 2,
+          "formula": "always",
+          "cubes": [
+            {
+              "pattern": "*",
+              "formula": "always",
+              "count": 2
+            }
+          ]
+        },
+        "lost": {
+          "count": 0,
+          "formula": "never",
+          "cubes": []
+        },
+        "decisionLost": {
+          "count": 0,
+          "formula": "never",
+          "cubes": []
+        },
+        "first": null,
+        "firstDecision": null,
+        "mae": "0",
+        "mse": "0",
+        "maxError": "0"
+      },
+      "cells": [
+        {
+          "key": "0",
+          "source": [
+            "0"
+          ],
+          "mean": "0",
+          "value": "0",
+          "mixed": false,
+          "rounded": false
+        },
+        {
+          "key": "1",
+          "source": [
+            "1"
+          ],
+          "mean": "1",
+          "value": "1",
+          "mixed": false,
+          "rounded": false
+        }
+      ],
+      "removed": [],
+      "added": [],
+      "mixed": 0,
+      "rounded": 0,
+      "lossless": true,
+      "decisionLossless": true,
+      "averagingMse": "0",
+      "roundingMse": "0"
+    },
+    "roundtrip": {
+      "axes": [
+        {
+          "name": "Lamp",
+          "role": "base"
+        }
+      ],
+      "rows": [
+        {
+          "key": "0",
+          "v": {
+            "Lamp": 0
+          },
+          "from": "0",
+          "to": "0",
+          "same": true,
+          "fromDecision": 0,
+          "toDecision": 0,
+          "decisionSame": true,
+          "error": "0"
+        },
+        {
+          "key": "1",
+          "v": {
+            "Lamp": 1
+          },
+          "from": "1",
+          "to": "1",
+          "same": true,
+          "fromDecision": 1,
+          "toDecision": 1,
+          "decisionSame": true,
+          "error": "0"
+        }
+      ],
+      "total": 2,
+      "same": 2,
+      "changed": 0,
+      "decisionSame": 2,
+      "decisionChanged": 0,
+      "exact": true,
+      "decisionExact": true,
+      "valid": {
+        "count": 2,
+        "formula": "always",
+        "cubes": [
+          {
+            "pattern": "*",
+            "formula": "always",
+            "count": 2
+          }
+        ]
+      },
+      "decisionValid": {
+        "count": 2,
+        "formula": "always",
+        "cubes": [
+          {
+            "pattern": "*",
+            "formula": "always",
+            "count": 2
+          }
+        ]
+      },
+      "lost": {
+        "count": 0,
+        "formula": "never",
+        "cubes": []
+      },
+      "decisionLost": {
+        "count": 0,
+        "formula": "never",
+        "cubes": []
+      },
+      "first": null,
+      "firstDecision": null,
+      "mae": "0",
+      "mse": "0",
+      "maxError": "0"
+    },
+    "transition": {
+      "base": [
+        "Lamp"
+      ],
+      "channels": [
+        {
+          "name": "East",
+          "role": "space",
+          "from": [
+            "EastNear1"
+          ],
+          "to": [],
+          "patterns": [
+            {
+              "from": "1",
+              "to": "",
+              "pair": [
+                0,
+                0
+              ]
+            },
+            {
+              "from": "0",
+              "to": "",
+              "pair": [
+                -1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 4,
+      "same": 2,
+      "changed": 2,
+      "decisionSame": 3,
+      "decisionChanged": 1,
+      "exact": false,
+      "decisionExact": false,
+      "first": {
+        "v": {
+          "Lamp": 0
+        },
+        "pairs": {
+          "East": [
+            0,
+            0
+          ]
+        },
+        "fromKey": "01",
+        "toKey": "0",
+        "from": "1/4",
+        "to": "0",
+        "same": false,
+        "fromDecision": 0,
+        "toDecision": 0,
+        "decisionSame": true
+      },
+      "firstDecision": {
+        "v": {
+          "Lamp": 1
+        },
+        "pairs": {
+          "East": [
+            -1,
+            1
+          ]
+        },
+        "fromKey": "10",
+        "toKey": "1",
+        "from": "1/4",
+        "to": "1",
+        "same": false,
+        "fromDecision": 0,
+        "toDecision": 1,
+        "decisionSame": false
+      },
+      "rows": [
+        {
+          "v": {
+            "Lamp": 0
+          },
+          "pairs": {
+            "East": [
+              0,
+              0
+            ]
+          },
+          "fromKey": "01",
+          "toKey": "0",
+          "from": "1/4",
+          "to": "0",
+          "same": false,
+          "fromDecision": 0,
+          "toDecision": 0,
+          "decisionSame": true
+        },
+        {
+          "v": {
+            "Lamp": 0
+          },
+          "pairs": {
+            "East": [
+              -1,
+              1
+            ]
+          },
+          "fromKey": "00",
+          "toKey": "0",
+          "from": "0",
+          "to": "0",
+          "same": true,
+          "fromDecision": 0,
+          "toDecision": 0,
+          "decisionSame": true
+        },
+        {
+          "v": {
+            "Lamp": 1
+          },
+          "pairs": {
+            "East": [
+              0,
+              0
+            ]
+          },
+          "fromKey": "11",
+          "toKey": "1",
+          "from": "1",
+          "to": "1",
+          "same": true,
+          "fromDecision": 1,
+          "toDecision": 1,
+          "decisionSame": true
+        },
+        {
+          "v": {
+            "Lamp": 1
+          },
+          "pairs": {
+            "East": [
+              -1,
+              1
+            ]
+          },
+          "fromKey": "10",
+          "toKey": "1",
+          "from": "1/4",
+          "to": "1",
+          "same": false,
+          "fromDecision": 0,
+          "toDecision": 1,
+          "decisionSame": false
+        }
+      ]
+    }
+  },
+  "hints": []
+}

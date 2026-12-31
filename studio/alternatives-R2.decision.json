@@ -1,0 +1,295 @@
+{
+  "format": "Pari 0.10 decision",
+  "source": "lab Access\nagent Maia\ncoin Badge 1/2\ncoin Code 1/2\ncoin Escort 1/2\ncoin Permit 1/2\ncause Enter Badge & Code | Escort & Permit\nask Admission Enter\n\nvalidate Audit\nexpect Rate Admission eq 13/16\ninvariant Staff Escort & Permit -> Enter\ninvariant Members Badge & Code -> Enter\njustify Explain Admission",
+  "review": {
+    "source": "lab Access\nagent Maia\ncoin Badge 1/2\ncoin Code 1/2\ncoin Escort 1/2\ncoin Permit 1/2\ncause Enter Badge & Code | Escort & Permit\nask Admission Enter\n\nvalidate Audit\nexpect Rate Admission eq 13/16\ninvariant Staff Escort & Permit -> Enter\ninvariant Members Badge & Code -> Enter\njustify Explain Admission",
+    "status": "fail",
+    "summary": "2 alternatives pass. The existing tests cannot select a unique rule.",
+    "warnings": [],
+    "diagnostics": [
+      "Maia / Rate · fail. Admission = 7/16."
+    ],
+    "conflicts": [],
+    "vacuous": [],
+    "redundant": [],
+    "examined": 3,
+    "limit": 32,
+    "skipped": 0,
+    "truncated": false,
+    "tied": [
+      "R2",
+      "R3"
+    ],
+    "distinguish": "Maia / Badge=no, Code=no, Escort=no, Permit=yes. R2 gives Enter=no. R3 gives Enter=yes.",
+    "probe": {
+      "line": "for Maia possible Probe !Badge & !Code & !Escort & Permit & !Enter",
+      "results": [
+        {
+          "id": "R2",
+          "status": "pass"
+        },
+        {
+          "id": "R3",
+          "status": "fail"
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "line": 7,
+        "before": "cause Enter Badge & Code | Escort & Permit",
+        "after": "cause Enter Badge | Code | Escort & Permit",
+        "note": "Change AND to OR. All agents pass the protected tests.",
+        "id": "R2",
+        "status": "pass",
+        "score": 1,
+        "safe": true,
+        "gained": [
+          "Maia / Rate"
+        ],
+        "lost": [],
+        "remaining": [],
+        "vacuous": [],
+        "changes": [
+          "Maia / Admission 7/16 → 13/16"
+        ],
+        "witness": "Maia / Badge=no, Code=yes, Escort=no, Permit=no. Current gives Enter=no. Trial gives Enter=yes."
+      },
+      {
+        "line": 7,
+        "before": "cause Enter Badge & Code | Escort & Permit",
+        "after": "cause Enter Badge & Code | (Escort | Permit)",
+        "note": "Change AND to OR. All agents pass the protected tests.",
+        "id": "R3",
+        "status": "pass",
+        "score": 1,
+        "safe": true,
+        "gained": [
+          "Maia / Rate"
+        ],
+        "lost": [],
+        "remaining": [],
+        "vacuous": [],
+        "changes": [
+          "Maia / Admission 7/16 → 13/16"
+        ],
+        "witness": "Maia / Badge=no, Code=no, Escort=no, Permit=yes. Current gives Enter=no. Trial gives Enter=yes."
+      },
+      {
+        "line": 7,
+        "before": "cause Enter Badge & Code | Escort & Permit",
+        "after": "cause Enter Badge & Code & (Escort & Permit)",
+        "note": "Change OR to AND. Earlier checks regress.",
+        "id": "R1",
+        "status": "fail",
+        "score": -2,
+        "safe": false,
+        "gained": [],
+        "lost": [
+          "Maia / Staff",
+          "Maia / Members"
+        ],
+        "remaining": [
+          "Maia / Rate · fail",
+          "Maia / Staff · fail",
+          "Maia / Members · fail"
+        ],
+        "vacuous": [],
+        "changes": [
+          "Maia / Admission 7/16 → 1/16"
+        ],
+        "witness": "Maia / Badge=no, Code=no, Escort=yes, Permit=yes. Current gives Enter=yes. Trial gives Enter=no."
+      }
+    ]
+  },
+  "id": "R2",
+  "accepted": "lab Access\nagent Maia\ncoin Badge 1/2\ncoin Code 1/2\ncoin Escort 1/2\ncoin Permit 1/2\ncause Enter Badge | Code | Escort & Permit\nask Admission Enter\n\nvalidate Audit\nexpect Rate Admission eq 13/16\ninvariant Staff Escort & Permit -> Enter\ninvariant Members Badge & Code -> Enter\njustify Explain Admission",
+  "comparison": {
+    "name": "Access",
+    "format": "Pari 0.10 comparison",
+    "clauses": 13,
+    "entries": 15,
+    "readings": [
+      {
+        "mode": "labels",
+        "marks": 73,
+        "frames": 21,
+        "labels": 31
+      },
+      {
+        "mode": "symbols",
+        "marks": 113,
+        "frames": 21,
+        "labels": 0
+      }
+    ],
+    "status": "pass",
+    "roundTrip": true
+  },
+  "before": {
+    "format": "Pari validation 0.9",
+    "name": "Access",
+    "title": "Audit",
+    "mode": "lab",
+    "domain": "all",
+    "ok": false,
+    "status": "fail",
+    "text": "lab Access\nagent Maia\ncoin Badge 1/2\ncoin Code 1/2\ncoin Escort 1/2\ncoin Permit 1/2\ncause Enter Badge & Code | Escort & Permit\nask Admission Enter\n\nvalidate Audit\nexpect Rate Admission eq 13/16\ninvariant Staff Escort & Permit -> Enter\ninvariant Members Badge & Code -> Enter\njustify Explain Admission",
+    "runs": [
+      {
+        "agent": "Maia",
+        "status": "fail",
+        "verified": true,
+        "admissible": 16,
+        "retained": 16,
+        "mean": {},
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "Rate",
+            "op": "expect",
+            "statement": "expect Rate Admission eq 13/16",
+            "status": "fail",
+            "message": "Admission = 7/16.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Staff",
+            "op": "invariant",
+            "statement": "invariant Staff Escort & Permit -> Enter",
+            "status": "pass",
+            "message": "All 16 cases agree.",
+            "witness": null,
+            "tests": 16
+          },
+          {
+            "id": "Members",
+            "op": "invariant",
+            "statement": "invariant Members Badge & Code -> Enter",
+            "status": "pass",
+            "message": "All 16 cases agree.",
+            "witness": null,
+            "tests": 16
+          },
+          {
+            "id": "Explain",
+            "op": "justify",
+            "statement": "justify Explain Admission",
+            "status": "pass",
+            "message": "Admission uses 7 of 16 cases. Matched mass 7/16 divided by eligible mass 1 gives 7/16.",
+            "witness": null,
+            "tests": 16
+          }
+        ],
+        "queries": [
+          {
+            "id": "Admission",
+            "formula": "Enter",
+            "condition": null,
+            "p": "7/16",
+            "count": 16,
+            "yes": 7,
+            "numerator": "7/16",
+            "denominator": "1",
+            "examples": [
+              "C4",
+              "C8",
+              "C12"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      }
+    ],
+    "exchange": {
+      "ledger": [],
+      "deliveries": []
+    }
+  },
+  "after": {
+    "format": "Pari validation 0.9",
+    "name": "Access",
+    "title": "Audit",
+    "mode": "lab",
+    "domain": "all",
+    "ok": true,
+    "status": "pass",
+    "text": "lab Access\nagent Maia\ncoin Badge 1/2\ncoin Code 1/2\ncoin Escort 1/2\ncoin Permit 1/2\ncause Enter Badge | Code | Escort & Permit\nask Admission Enter\n\nvalidate Audit\nexpect Rate Admission eq 13/16\ninvariant Staff Escort & Permit -> Enter\ninvariant Members Badge & Code -> Enter\njustify Explain Admission",
+    "runs": [
+      {
+        "agent": "Maia",
+        "status": "pass",
+        "verified": true,
+        "admissible": 16,
+        "retained": 16,
+        "mean": {},
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "Rate",
+            "op": "expect",
+            "statement": "expect Rate Admission eq 13/16",
+            "status": "pass",
+            "message": "Admission = 13/16.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Staff",
+            "op": "invariant",
+            "statement": "invariant Staff Escort & Permit -> Enter",
+            "status": "pass",
+            "message": "All 16 cases agree.",
+            "witness": null,
+            "tests": 16
+          },
+          {
+            "id": "Members",
+            "op": "invariant",
+            "statement": "invariant Members Badge & Code -> Enter",
+            "status": "pass",
+            "message": "All 16 cases agree.",
+            "witness": null,
+            "tests": 16
+          },
+          {
+            "id": "Explain",
+            "op": "justify",
+            "statement": "justify Explain Admission",
+            "status": "pass",
+            "message": "Admission uses 13 of 16 cases. Matched mass 13/16 divided by eligible mass 1 gives 13/16.",
+            "witness": null,
+            "tests": 16
+          }
+        ],
+        "queries": [
+          {
+            "id": "Admission",
+            "formula": "Enter",
+            "condition": null,
+            "p": "13/16",
+            "count": 16,
+            "yes": 13,
+            "numerator": "13/16",
+            "denominator": "1",
+            "examples": [
+              "C4",
+              "C5",
+              "C6"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      }
+    ],
+    "exchange": {
+      "ledger": [],
+      "deliveries": []
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# pack time@0.6
+type Event capsule
+relation before Event Event solid
+relation withinWindow Event Event dashed
+value ArrivalAt instant 2027-01-01T01:25+01:00
+value DelayBy duration 10
+calc LateArrival shift ArrivalAt DelayBy
+rule order: ?a before ?b & ?b before ?c -> ?a before ?c
+rule reverse: ?a before ?b -> ! ?b before ?a
+action withdrawOrder: ?a before ?b -> remove ?a before ?b
+action delay: ?d withinWindow ?a -> set ArrivalAt LateArrival

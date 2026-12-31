@@ -1,0 +1,56 @@
+story The last batch
+# pack workshop@0.6
+type Person circle
+type Fellow diamond extends Person
+type Tool diamond
+
+object Ari Fellow
+object Lin Person
+object Lathe Tool
+object Saw Tool
+
+relation trained Person Tool solid
+relation suspended Person Tool dashed
+relation mayUse Person Tool double
+
+tell Ari trained Lathe
+tell Ari suspended Lathe
+tell Lin trained Saw
+deny Lin trained Lathe
+
+rule qualify: ?p trained ?t -> ?p mayUse ?t
+rule stop: ?p suspended ?t -> ! ?p mayUse ?t
+action reinstate: ?p suspended ?t -> remove ?p suspended ?t
+
+ask Ari mayUse Lathe
+ask Lin mayUse Lathe
+want Lin mayUse Saw
+
+type Stockroom hexagon
+type Component box
+type Batch capsule
+object Store Stockroom
+object Bolts Component
+object Repair Batch
+relation needsPart Batch Component dashed
+relation approvedAt Batch Stockroom solid
+relation canSupply Stockroom Component double
+relation readyAt Batch Stockroom double
+tell Repair needsPart Bolts
+tell Repair approvedAt Store
+value Stock number 12 bolt
+value BatchSize number 5 bolt
+calc NextStock subtract Stock BatchSize
+test enough: Stock ge BatchSize -> Store canSupply Bolts
+rule releaseBatch: ?j needsPart ?i & ?j approvedAt ?s & ?s canSupply ?i -> ?j readyAt ?s
+action issueBatch: ?j readyAt ?s -> set Stock NextStock
+want Repair readyAt Store
+ask Store canSupply Bolts
+
+scene Opening stock | Twelve bolts are available. Each job needs five.
+
+scene First job | Seven remain. The next job can start.
+run issueBatch ?j=Repair ?s=Store
+
+scene Second job | Two remain. The next job no longer has a proof of readiness.
+run issueBatch ?j=Repair ?s=Store

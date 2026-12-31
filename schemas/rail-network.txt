@@ -1,0 +1,7 @@
+# pack rail-network@0.6
+type Station box
+relation direct Station Station solid
+relation reaches Station Station dashed
+rule start: ?a direct ?b -> ?a reaches ?b
+rule railPath: ?a reaches ?b & ?b direct ?c & ?a != ?c -> ?a reaches ?c
+action closeLink: ?a direct ?b -> remove ?a direct ?b & add ! ?a direct ?b

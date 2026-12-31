@@ -1,0 +1,8 @@
+lab Gate
+agent Ivo
+coin Leave 1/2
+coin Open 1/3
+ask Passage Leave -> Open
+
+validate Law
+expect Expected Passage eq 2/3

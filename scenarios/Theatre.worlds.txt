@@ -1,0 +1,49 @@
+context Theatre
+roles Person Event Place Source
+type Person circle
+type Event capsule
+type Place hexagon
+type Source box
+object Mei Person
+object Sol Person
+object Stage Place
+object Booth Place
+object CueSheet Source
+object Headset Source
+object Bell Event
+object Curtain Event
+object Applause Event
+allow occurs
+allow possible
+allow belief
+allow plan
+allow report
+allow time before Event Event
+allow cause triggers Event Event
+allow intent intends Person Event
+allow probability
+allow confidence
+allow if
+frame Mei Stage CueSheet 2027-02-10T18:00Z 2027-02-10T20:00Z
+at Bell 2027-02-10T18:05Z
+at Curtain 2027-02-10T18:06Z
+say Order Bell before Curtain
+say Aim Mei intends Applause
+happens Cue Bell
+scope BoothView report Sol
+  frame Sol Booth Headset 2027-02-10T19:00+01:00 2027-02-10T19:30+01:00
+  absent Quiet Bell
+  scope Miss belief Mei when !Bell
+    absent Wait Curtain
+  end
+end
+scope Rehearsal possible
+  take Bell
+  if Cue Bell -> Curtain
+  say Link Bell triggers Curtain
+  chance P Applause 3/4 given Curtain
+  confidence C Mei Link 3
+  scope Finale plan Sol
+    happens Goal Applause
+  end
+end

@@ -1,0 +1,46 @@
+{
+  "source": "context Harbour\nroles Person Event Place Record\ntype Person circle\ntype Event capsule\ntype Place hexagon\ntype Record box\nobject Noor Person\nobject Ivo Person\nobject Quay Place\nobject Tower Place\nobject Log Record\nobject Radio Record\nobject Open Event\nobject Leave Event\nallow occurs\nallow if\nallow possible\nallow plan\nallow belief\nallow report\nframe Noor Quay Log 2027-01-01T08:00Z 2027-01-01T09:00Z\nhappens S1 Open\nabsent S2 Leave\nscope Tide possible\n  take Open\n  if Pass Open -> Leave\nend\nscope Route plan Noor\n  happens S5 Leave\nend\nscope Tower belief Ivo\n  frame Ivo Tower Radio 2027-01-01T08:00Z 2027-01-01T08:30Z\n  happens S3 Leave\n  scope Echo belief Noor\n    absent S4 Leave\n  end\nend\n\nensemble Crossing in Tower\nvary Open Leave\nmass 00 2\nmass 01 0\nmass 10 3\nmass 11 5\nrequire Passage Open -> Leave\nquery Departure Leave\nquery ThroughGate Leave given Open\nquery Waiting Open & !Leave\n\nvalidate Direction\ninvariant Safety Leave -> Open\npossible Waiting Open & !Leave\nequivalent Contrapositive Leave -> Open == !Open -> !Leave\njustify Evidence Departure",
+  "status": "fail",
+  "summary": "One tested revision passes every check without a vacuous implication. Review the changed cases.",
+  "warnings": [],
+  "diagnostics": [
+    "Ivo / Safety · fail. 1 counterexample(s). First 01. 01 · Open=no, Leave=yes · mass 0",
+    "Ivo / Waiting · fail. No satisfying case in this population."
+  ],
+  "conflicts": [],
+  "vacuous": [],
+  "redundant": [],
+  "examined": 1,
+  "limit": 32,
+  "skipped": 0,
+  "truncated": false,
+  "tied": [],
+  "distinguish": "",
+  "probe": null,
+  "candidates": [
+    {
+      "line": 45,
+      "before": "require Passage Open -> Leave",
+      "after": "require Passage Leave -> Open",
+      "note": "Reverse the implication. All agents pass the protected tests.",
+      "id": "R1",
+      "status": "pass",
+      "score": 2,
+      "safe": true,
+      "gained": [
+        "Ivo / Safety",
+        "Ivo / Waiting"
+      ],
+      "lost": [],
+      "remaining": [],
+      "vacuous": [],
+      "changes": [
+        "Ivo / Departure 5/7 → 1/2",
+        "Ivo / ThroughGate 1 → 5/8",
+        "Ivo / Waiting 0 → 3/10",
+        "Belief Open unknown → yes"
+      ],
+      "witness": "Ivo / 01 (Open, Leave). Current admits this world. Trial excludes it."
+    }
+  ]
+}

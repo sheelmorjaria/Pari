@@ -1,0 +1,8 @@
+atoms A B C
+world A B C
+facts none
+R1 A & C -> B
+R2 A & !C -> B
+R3 !A & C -> B
+R4 !A & !C -> B
+ask B

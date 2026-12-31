@@ -1,0 +1,12 @@
+# pack festival@0.6
+type Event capsule
+type Tool diamond
+type Person circle
+relation before Event Event solid
+relation usesTool Event Tool solid
+relation mayUse Person Tool double
+relation canAssist Person Event double
+rule order: ?a before ?b & ?b before ?c -> ?a before ?c
+rule reverse: ?a before ?b -> ! ?b before ?a
+rule staffEvent: ?p mayUse ?t & ?e usesTool ?t -> ?p canAssist ?e
+action releaseTool: ?e usesTool ?t -> remove ?e usesTool ?t

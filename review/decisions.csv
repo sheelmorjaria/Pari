@@ -1,0 +1,12 @@
+experiment,study,check,repeat,diagnosis,decision,changes,errors
+odd,16,16,16,operator,adopt,8,0
+hidden,8,0,0,hidden,withheld,0,
+wind,8,8,8,extra,adopt,1,0
+twins,8,0,0,ambiguous,withheld,2,
+split,9,8,8,extra,adopt,2,0
+cut,8,8,8,threshold,adopt,3,0
+move,8,8,8,threshold,quarantine,3,1
+copy,16,16,16,operator,withheld,8,0
+late,16,16,16,operator,quarantine,8,1
+plain,4,4,4,retain,retain,0,0
+beyond,32,32,32,unsupported,withheld,8,

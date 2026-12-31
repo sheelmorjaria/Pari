@@ -1,0 +1,860 @@
+{
+  "format": "Pari 0.11 concept audit",
+  "base": "lab Islands\nagent Kim\ncoin Permit 1/2\ncoin Override 1/3\ncoin Storm 1/4\ncoin Reef 1/2\ncoin Headland 1/2\ncoin Cove 1/2\ncause Near Reef & (Permit | Override) & !Storm\ncause Far Headland & (Permit | Override) & !Storm\ncause Inlet Cove & (Permit | Override) & !Storm\nask Trip Near & Far\nask Passage Inlet\n\nvalidate Channels\nexpect Joint Trip eq 1/8\ninvariant Wind Far -> !Storm\njustify Trace Trip",
+  "compact": "concept XPeOrOvNoS(Arg1) = Arg1 & (Permit | Override) & !Storm\n\nlab Islands\nagent Kim\ncoin Permit 1/2\ncoin Override 1/3\ncoin Storm 1/4\ncoin Reef 1/2\ncoin Headland 1/2\ncoin Cove 1/2\ncause Near XPeOrOvNoS(Reef)\ncause Far XPeOrOvNoS(Headland)\ncause Inlet XPeOrOvNoS(Cove)\nask Trip Near & Far\nask Passage Inlet\n\nvalidate Channels\nexpect Joint Trip eq 1/8\ninvariant Wind Far -> !Storm\njustify Trace Trip",
+  "csv": "split,Reef,Headland,Cove,Permit,Override,Storm,outcome\ntrain,0,0,0,0,0,0,0\ntest,1,0,0,0,0,0,0\ntest,0,1,0,0,0,0,0\ntrain,1,1,0,0,0,0,0\ntest,0,0,1,0,0,0,0\ntrain,1,0,1,0,0,0,0\ntrain,0,1,1,0,0,0,0\ntest,1,1,1,0,0,0,0\ntest,0,0,0,1,0,0,0\ntrain,1,0,0,1,0,0,1\ntrain,0,1,0,1,0,0,0\ntest,1,1,0,1,0,0,1\ntrain,0,0,1,1,0,0,0\ntest,1,0,1,1,0,0,1\ntest,0,1,1,1,0,0,0\ntrain,1,1,1,1,0,0,1\ntest,0,0,0,0,1,0,0\ntrain,1,0,0,0,1,0,1\ntrain,0,1,0,0,1,0,0\ntest,1,1,0,0,1,0,1\ntrain,0,0,1,0,1,0,0\ntest,1,0,1,0,1,0,1\ntest,0,1,1,0,1,0,0\ntrain,1,1,1,0,1,0,1\ntrain,0,0,0,1,1,0,0\ntest,1,0,0,1,1,0,1\ntest,0,1,0,1,1,0,0\ntrain,1,1,0,1,1,0,1\ntest,0,0,1,1,1,0,0\ntrain,1,0,1,1,1,0,1\ntrain,0,1,1,1,1,0,0\ntest,1,1,1,1,1,0,1\ntest,0,0,0,0,0,1,0\ntrain,1,0,0,0,0,1,0\ntrain,0,1,0,0,0,1,0\ntest,1,1,0,0,0,1,0\ntrain,0,0,1,0,0,1,0\ntest,1,0,1,0,0,1,0\ntest,0,1,1,0,0,1,0\ntrain,1,1,1,0,0,1,0\ntrain,0,0,0,1,0,1,0\ntest,1,0,0,1,0,1,0\ntest,0,1,0,1,0,1,0\ntrain,1,1,0,1,0,1,0\ntest,0,0,1,1,0,1,0\ntrain,1,0,1,1,0,1,0\ntrain,0,1,1,1,0,1,0\ntest,1,1,1,1,0,1,0\ntrain,0,0,0,0,1,1,0\ntest,1,0,0,0,1,1,0\ntest,0,1,0,0,1,1,0\ntrain,1,1,0,0,1,1,0\ntest,0,0,1,0,1,1,0\ntrain,1,0,1,0,1,1,0\ntrain,0,1,1,0,1,1,0\ntest,1,1,1,0,1,1,0\ntest,0,0,0,1,1,1,0\ntrain,1,0,0,1,1,1,0\ntrain,0,1,0,1,1,1,0\ntest,1,1,0,1,1,1,0\ntrain,0,0,1,1,1,1,0\ntest,1,0,1,1,1,1,0\ntest,0,1,1,1,1,1,0\ntrain,1,1,1,1,1,1,0",
+  "definitions": [
+    {
+      "name": "XPeOrOvNoS",
+      "params": [
+        "Arg1"
+      ],
+      "body": [
+        "and",
+        [
+          "and",
+          "Arg1",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ]
+    }
+  ],
+  "selection": [
+    {
+      "name": "XPeOrOvNoS",
+      "uses": [
+        {
+          "path": [
+            8,
+            2
+          ],
+          "args": [
+            "Reef"
+          ]
+        },
+        {
+          "path": [
+            9,
+            2
+          ],
+          "args": [
+            "Headland"
+          ]
+        },
+        {
+          "path": [
+            10,
+            2
+          ],
+          "args": [
+            "Cove"
+          ]
+        }
+      ],
+      "definitionCost": 11,
+      "gain": 4
+    }
+  ],
+  "proof": {
+    "tree": true,
+    "text": true,
+    "geometry": true,
+    "symbols": true,
+    "report": true,
+    "protected": true,
+    "bindings": 3,
+    "cases": 192
+  },
+  "metrics": {
+    "structure": {
+      "before": 76,
+      "after": 72,
+      "saved": 4
+    },
+    "text": {
+      "before": 391,
+      "after": 398,
+      "saved": -7
+    },
+    "graphic": {
+      "before": 109,
+      "after": 115,
+      "saved": -6
+    },
+    "svgBytes": {
+      "before": 14613,
+      "after": 16152,
+      "saved": -1539
+    },
+    "sourceNodes": {
+      "before": 76,
+      "after": 61,
+      "saved": 15
+    },
+    "definitionNodes": 11,
+    "clauses": 3,
+    "references": 3,
+    "operations": {
+      "before": 12,
+      "after": 12,
+      "saved": 0
+    }
+  },
+  "explanation": [
+    {
+      "name": "XPeOrOvNoS",
+      "instances": 192,
+      "contexts": [
+        {
+          "agent": "Kim",
+          "label": "XPeOrOvNoS(Reef)",
+          "args": [
+            "Reef"
+          ],
+          "fields": [
+            "Reef",
+            "Permit",
+            "Override",
+            "Storm"
+          ],
+          "total": 64,
+          "yes": 12,
+          "reused": 1,
+          "positive": {
+            "id": "C21",
+            "values": {
+              "Reef": true,
+              "Permit": false,
+              "Override": true,
+              "Storm": false
+            }
+          },
+          "negative": {
+            "id": "C1",
+            "values": {
+              "Reef": false,
+              "Permit": false,
+              "Override": false,
+              "Storm": false
+            }
+          },
+          "sufficientTrue": {
+            "facts": {
+              "Reef": true,
+              "Override": true,
+              "Storm": false
+            },
+            "completions": 2,
+            "tested": 16
+          },
+          "sufficientFalse": {
+            "facts": {
+              "Reef": false
+            },
+            "completions": 8,
+            "tested": 16
+          }
+        },
+        {
+          "agent": "Kim",
+          "label": "XPeOrOvNoS(Headland)",
+          "args": [
+            "Headland"
+          ],
+          "fields": [
+            "Headland",
+            "Permit",
+            "Override",
+            "Storm"
+          ],
+          "total": 64,
+          "yes": 12,
+          "reused": 1,
+          "positive": {
+            "id": "C19",
+            "values": {
+              "Headland": true,
+              "Permit": false,
+              "Override": true,
+              "Storm": false
+            }
+          },
+          "negative": {
+            "id": "C1",
+            "values": {
+              "Headland": false,
+              "Permit": false,
+              "Override": false,
+              "Storm": false
+            }
+          },
+          "sufficientTrue": {
+            "facts": {
+              "Headland": true,
+              "Override": true,
+              "Storm": false
+            },
+            "completions": 2,
+            "tested": 16
+          },
+          "sufficientFalse": {
+            "facts": {
+              "Headland": false
+            },
+            "completions": 8,
+            "tested": 16
+          }
+        },
+        {
+          "agent": "Kim",
+          "label": "XPeOrOvNoS(Cove)",
+          "args": [
+            "Cove"
+          ],
+          "fields": [
+            "Cove",
+            "Permit",
+            "Override",
+            "Storm"
+          ],
+          "total": 64,
+          "yes": 12,
+          "reused": 1,
+          "positive": {
+            "id": "C18",
+            "values": {
+              "Cove": true,
+              "Permit": false,
+              "Override": true,
+              "Storm": false
+            }
+          },
+          "negative": {
+            "id": "C1",
+            "values": {
+              "Cove": false,
+              "Permit": false,
+              "Override": false,
+              "Storm": false
+            }
+          },
+          "sufficientTrue": {
+            "facts": {
+              "Cove": true,
+              "Override": true,
+              "Storm": false
+            },
+            "completions": 2,
+            "tested": 16
+          },
+          "sufficientFalse": {
+            "facts": {
+              "Cove": false
+            },
+            "completions": 8,
+            "tested": 16
+          }
+        }
+      ],
+      "clauseNumbers": [
+        9,
+        10,
+        11
+      ],
+      "operations": {
+        "before": 12,
+        "after": 12,
+        "saved": 0
+      },
+      "inputs": [
+        "Arg1",
+        "Permit",
+        "Override",
+        "Storm"
+      ],
+      "constant": false
+    }
+  ],
+  "checks": {
+    "format": "Pari validation 0.9",
+    "name": "Islands",
+    "title": "Channels",
+    "mode": "lab",
+    "domain": "all",
+    "ok": true,
+    "status": "pass",
+    "text": "lab Islands\nagent Kim\ncoin Permit 1/2\ncoin Override 1/3\ncoin Storm 1/4\ncoin Reef 1/2\ncoin Headland 1/2\ncoin Cove 1/2\ncause Near Reef & (Permit | Override) & !Storm\ncause Far Headland & (Permit | Override) & !Storm\ncause Inlet Cove & (Permit | Override) & !Storm\nask Trip Near & Far\nask Passage Inlet\n\nvalidate Channels\nexpect Joint Trip eq 1/8\ninvariant Wind Far -> !Storm\njustify Trace Trip",
+    "runs": [
+      {
+        "agent": "Kim",
+        "status": "pass",
+        "verified": true,
+        "admissible": 64,
+        "retained": 64,
+        "mean": {},
+        "evidenceMass": "1",
+        "checks": [
+          {
+            "id": "Joint",
+            "op": "expect",
+            "statement": "expect Joint Trip eq 1/8",
+            "status": "pass",
+            "message": "Trip = 1/8.",
+            "witness": null,
+            "tests": 0
+          },
+          {
+            "id": "Wind",
+            "op": "invariant",
+            "statement": "invariant Wind Far -> !Storm",
+            "status": "pass",
+            "message": "All 64 cases agree.",
+            "witness": null,
+            "tests": 64
+          },
+          {
+            "id": "Trace",
+            "op": "justify",
+            "statement": "justify Trace Trip",
+            "status": "pass",
+            "message": "Trip uses 6 of 64 cases. Matched mass 1/8 divided by eligible mass 1 gives 1/8.",
+            "witness": null,
+            "tests": 64
+          }
+        ],
+        "queries": [
+          {
+            "id": "Trip",
+            "formula": "Near & Far",
+            "condition": null,
+            "p": "1/8",
+            "count": 64,
+            "yes": 6,
+            "numerator": "1/8",
+            "denominator": "1",
+            "examples": [
+              "C23",
+              "C24",
+              "C39"
+            ],
+            "verified": true
+          },
+          {
+            "id": "Passage",
+            "formula": "Inlet",
+            "condition": null,
+            "p": "1/4",
+            "count": 64,
+            "yes": 12,
+            "numerator": "1/4",
+            "denominator": "1",
+            "examples": [
+              "C18",
+              "C20",
+              "C22"
+            ],
+            "verified": true
+          }
+        ],
+        "decisions": [],
+        "warnings": []
+      }
+    ],
+    "exchange": {
+      "ledger": [],
+      "deliveries": []
+    }
+  },
+  "prediction": {
+    "train": 32,
+    "test": 32,
+    "features": [
+      "Reef",
+      "Headland",
+      "Cove",
+      "Permit",
+      "Override",
+      "Storm"
+    ],
+    "repeat": 0,
+    "baseline": {
+      "feature": "Reef",
+      "concept": null,
+      "brier": 0.11882716049382716,
+      "exact": "77/648",
+      "errors": 6,
+      "trainBrier": 0.11882716049382716,
+      "trainExact": "77/648",
+      "leaves": [
+        {
+          "path": [
+            "!Reef"
+          ],
+          "train": 16,
+          "positive": 0,
+          "test": 16,
+          "probability": "1/18"
+        },
+        {
+          "path": [
+            "Reef"
+          ],
+          "train": 16,
+          "positive": 6,
+          "test": 16,
+          "probability": "7/18"
+        }
+      ]
+    },
+    "augmented": {
+      "feature": "XPeOrOvNoS(Reef)",
+      "concept": "XPeOrOvNoS",
+      "brier": 0.003966039540816327,
+      "exact": "199/50176",
+      "errors": 0,
+      "trainBrier": 0.003966039540816327,
+      "trainExact": "199/50176",
+      "leaves": [
+        {
+          "path": [
+            "!XPeOrOvNoS(Reef)"
+          ],
+          "train": 26,
+          "positive": 0,
+          "test": 26,
+          "probability": "1/28"
+        },
+        {
+          "path": [
+            "XPeOrOvNoS(Reef)"
+          ],
+          "train": 6,
+          "positive": 6,
+          "test": 6,
+          "probability": "7/8"
+        }
+      ]
+    },
+    "tree": {
+      "feature": "Reef",
+      "concept": null,
+      "brier": 0.05154320987654321,
+      "exact": "167/3240",
+      "errors": 2,
+      "trainBrier": 0.05154320987654321,
+      "trainExact": "167/3240",
+      "leaves": [
+        {
+          "path": [
+            "!Reef"
+          ],
+          "train": 16,
+          "positive": 0,
+          "test": 16,
+          "probability": "1/18"
+        },
+        {
+          "path": [
+            "Reef",
+            "!Storm"
+          ],
+          "train": 8,
+          "positive": 6,
+          "test": 8,
+          "probability": "7/10"
+        },
+        {
+          "path": [
+            "Reef",
+            "Storm"
+          ],
+          "train": 8,
+          "positive": 0,
+          "test": 8,
+          "probability": "1/10"
+        }
+      ]
+    },
+    "expanded": {
+      "feature": "Reef & (Permit | Override) & !Storm",
+      "concept": null,
+      "brier": 0.003966039540816327,
+      "exact": "199/50176",
+      "errors": 0,
+      "trainBrier": 0.003966039540816327,
+      "trainExact": "199/50176",
+      "leaves": [
+        {
+          "path": [
+            "!Reef & (Permit | Override) & !Storm"
+          ],
+          "train": 26,
+          "positive": 0,
+          "test": 26,
+          "probability": "1/28"
+        },
+        {
+          "path": [
+            "Reef & (Permit | Override) & !Storm"
+          ],
+          "train": 6,
+          "positive": 6,
+          "test": 6,
+          "probability": "7/8"
+        }
+      ]
+    },
+    "gain": 0.11486112095301083,
+    "gainExact": "466825/4064256",
+    "status": "improved",
+    "candidates": [
+      {
+        "name": "XPeOrOvNoS",
+        "usable": true,
+        "reason": "",
+        "bindings": 3,
+        "model": {
+          "feature": "XPeOrOvNoS(Reef)",
+          "concept": "XPeOrOvNoS",
+          "brier": 0.003966039540816327,
+          "exact": "199/50176",
+          "errors": 0,
+          "trainBrier": 0.003966039540816327,
+          "trainExact": "199/50176",
+          "leaves": [
+            {
+              "path": [
+                "!XPeOrOvNoS(Reef)"
+              ],
+              "train": 26,
+              "positive": 0,
+              "test": 26,
+              "probability": "1/28"
+            },
+            {
+              "path": [
+                "XPeOrOvNoS(Reef)"
+              ],
+              "train": 6,
+              "positive": 6,
+              "test": 6,
+              "probability": "7/8"
+            }
+          ]
+        },
+        "gain": 0.11486112095301083,
+        "gainExact": "466825/4064256",
+        "status": "improved"
+      }
+    ],
+    "predictions": [
+      {
+        "line": 3,
+        "actual": 0,
+        "baseline": 0.3888888888888889,
+        "augmented": 0.03571428571428571,
+        "tree": 0.7,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 4,
+        "actual": 0,
+        "baseline": 0.05555555555555555,
+        "augmented": 0.03571428571428571,
+        "tree": 0.05555555555555555,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 6,
+        "actual": 0,
+        "baseline": 0.05555555555555555,
+        "augmented": 0.03571428571428571,
+        "tree": 0.05555555555555555,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 9,
+        "actual": 0,
+        "baseline": 0.3888888888888889,
+        "augmented": 0.03571428571428571,
+        "tree": 0.7,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 10,
+        "actual": 0,
+        "baseline": 0.05555555555555555,
+        "augmented": 0.03571428571428571,
+        "tree": 0.05555555555555555,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 13,
+        "actual": 1,
+        "baseline": 0.3888888888888889,
+        "augmented": 0.875,
+        "tree": 0.7,
+        "expanded": 0.875
+      },
+      {
+        "line": 15,
+        "actual": 1,
+        "baseline": 0.3888888888888889,
+        "augmented": 0.875,
+        "tree": 0.7,
+        "expanded": 0.875
+      },
+      {
+        "line": 16,
+        "actual": 0,
+        "baseline": 0.05555555555555555,
+        "augmented": 0.03571428571428571,
+        "tree": 0.05555555555555555,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 18,
+        "actual": 0,
+        "baseline": 0.05555555555555555,
+        "augmented": 0.03571428571428571,
+        "tree": 0.05555555555555555,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 21,
+        "actual": 1,
+        "baseline": 0.3888888888888889,
+        "augmented": 0.875,
+        "tree": 0.7,
+        "expanded": 0.875
+      },
+      {
+        "line": 23,
+        "actual": 1,
+        "baseline": 0.3888888888888889,
+        "augmented": 0.875,
+        "tree": 0.7,
+        "expanded": 0.875
+      },
+      {
+        "line": 24,
+        "actual": 0,
+        "baseline": 0.05555555555555555,
+        "augmented": 0.03571428571428571,
+        "tree": 0.05555555555555555,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 27,
+        "actual": 1,
+        "baseline": 0.3888888888888889,
+        "augmented": 0.875,
+        "tree": 0.7,
+        "expanded": 0.875
+      },
+      {
+        "line": 28,
+        "actual": 0,
+        "baseline": 0.05555555555555555,
+        "augmented": 0.03571428571428571,
+        "tree": 0.05555555555555555,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 30,
+        "actual": 0,
+        "baseline": 0.05555555555555555,
+        "augmented": 0.03571428571428571,
+        "tree": 0.05555555555555555,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 33,
+        "actual": 1,
+        "baseline": 0.3888888888888889,
+        "augmented": 0.875,
+        "tree": 0.7,
+        "expanded": 0.875
+      },
+      {
+        "line": 34,
+        "actual": 0,
+        "baseline": 0.05555555555555555,
+        "augmented": 0.03571428571428571,
+        "tree": 0.05555555555555555,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 37,
+        "actual": 0,
+        "baseline": 0.3888888888888889,
+        "augmented": 0.03571428571428571,
+        "tree": 0.1,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 39,
+        "actual": 0,
+        "baseline": 0.3888888888888889,
+        "augmented": 0.03571428571428571,
+        "tree": 0.1,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 40,
+        "actual": 0,
+        "baseline": 0.05555555555555555,
+        "augmented": 0.03571428571428571,
+        "tree": 0.05555555555555555,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 43,
+        "actual": 0,
+        "baseline": 0.3888888888888889,
+        "augmented": 0.03571428571428571,
+        "tree": 0.1,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 44,
+        "actual": 0,
+        "baseline": 0.05555555555555555,
+        "augmented": 0.03571428571428571,
+        "tree": 0.05555555555555555,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 46,
+        "actual": 0,
+        "baseline": 0.05555555555555555,
+        "augmented": 0.03571428571428571,
+        "tree": 0.05555555555555555,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 49,
+        "actual": 0,
+        "baseline": 0.3888888888888889,
+        "augmented": 0.03571428571428571,
+        "tree": 0.1,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 51,
+        "actual": 0,
+        "baseline": 0.3888888888888889,
+        "augmented": 0.03571428571428571,
+        "tree": 0.1,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 52,
+        "actual": 0,
+        "baseline": 0.05555555555555555,
+        "augmented": 0.03571428571428571,
+        "tree": 0.05555555555555555,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 54,
+        "actual": 0,
+        "baseline": 0.05555555555555555,
+        "augmented": 0.03571428571428571,
+        "tree": 0.05555555555555555,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 57,
+        "actual": 0,
+        "baseline": 0.3888888888888889,
+        "augmented": 0.03571428571428571,
+        "tree": 0.1,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 58,
+        "actual": 0,
+        "baseline": 0.05555555555555555,
+        "augmented": 0.03571428571428571,
+        "tree": 0.05555555555555555,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 61,
+        "actual": 0,
+        "baseline": 0.3888888888888889,
+        "augmented": 0.03571428571428571,
+        "tree": 0.1,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 63,
+        "actual": 0,
+        "baseline": 0.3888888888888889,
+        "augmented": 0.03571428571428571,
+        "tree": 0.1,
+        "expanded": 0.03571428571428571
+      },
+      {
+        "line": 64,
+        "actual": 0,
+        "baseline": 0.05555555555555555,
+        "augmented": 0.03571428571428571,
+        "tree": 0.05555555555555555,
+        "expanded": 0.03571428571428571
+      }
+    ],
+    "verified": true,
+    "warnings": []
+  },
+  "diagnostics": {
+    "clauses": 5,
+    "sites": 13,
+    "pairs": 6,
+    "patterns": 4,
+    "returned": 4,
+    "truncated": false,
+    "limits": {
+      "params": 4,
+      "candidates": 64,
+      "selected": 8,
+      "definitions": 64,
+      "pairs": 8192,
+      "perShape": 128,
+      "patterns": 2048
+    }
+  },
+  "automatic": [
+    {
+      "name": "XPeOrOvNoS",
+      "params": [
+        "Arg1"
+      ],
+      "body": [
+        "and",
+        [
+          "and",
+          "Arg1",
+          [
+            "or",
+            "Permit",
+            "Override"
+          ]
+        ],
+        [
+          "not",
+          "Storm"
+        ]
+      ]
+    }
+  ]
+}

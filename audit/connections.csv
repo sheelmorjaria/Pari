@@ -1,0 +1,17 @@
+first,second,claim,first_support,second_support,merged_status,rule,mode,shared_declarations,map_rows,shared_after_map,new_signed_links,explanation
+parcel-delivery,couriers,Lian handles Fern,absent,absent,supported,assign,standard,6,0,6,1,The inferred parcel zone selects a courier.
+tool-lending,editorial-review,Opal printableAt River,absent,absent,supported,printingSite,standard,6,0,6,1,"Opal requires Press, stored at the River branch."
+gallery,rail-network,East onward Vale,absent,absent,supported,routeFromRoom,standard,4,0,4,3,East is near Dune. Its rail routes include Vale.
+workshop,festival,Lin canAssist Reading,absent,absent,supported,staffEvent,standard,5,0,5,1,Lin has permission to use the saw needed for Reading.
+greenhouse,containment,Tray inside Mill,absent,absent,supported,nest,standard,5,0,5,4,"Tray lies within Glass, which is on the Mill site."
+hierarchy,abstraction,Ash instanceOf Worker,absent,absent,supported,generalise,standard,4,0,4,1,"Ash is a supervisor, a narrower category of worker."
+time,causality,Arrival before Light,absent,absent,supported,order,standard,3,0,3,16,"Arrival precedes Switch. Switch causes Light, and this pack requires causes to precede effects."
+probability-bands,intention,Plant reviewLevel Extra,absent,absent,supported,handling,standard,4,0,4,1,The estimate for Plant activates the review policy for Likely.
+event-roles,abstraction,Mara receivedKind Keepsake,absent,absent,supported,receivedCategory,standard,4,0,4,1,Mara receives Fan. Fan is classified as a keepsake.
+gallery,containment,East inside Valley,absent,absent,supported,nest,standard,7,0,7,1,The room is inside Mill and Mill is inside Valley.
+tool-lending,workshop,Lin hasOptionAt River,absent,absent,supported,optionAt,standard,4,0,4,1,A tool Lin may use is available at River.
+causality,festival,Switch before Bell,absent,absent,supported,order,standard,2,0,2,4,"Festival contributes the ordering rules. They also apply to Switch, Light and Bell in Causality. The three reverse links are denied."
+time,festival,Arrival before Close,absent,absent,supported,order,standard,3,0,3,18,Arrival precedes Doors. The festival programme connects Doors to Close.
+parcel-delivery,dispatch,Leaf within South,absent,absent,supported,locate,mapped,0,4,4,1,Harbour is the same depot as Park. Its zone can now be inferred for Leaf.
+rail-network,coastal-line,Dune reaches Beach,absent,absent,supported,railPath,mapped,0,3,3,4,The coastal terminus is Vale. The new direct link extends the route from Dune to Beach.
+tool-lending,hire-register,Jo responsible Camera,absent,absent,supported,custody,mapped,0,3,3,1,Treat a registered rental as holding the tool. The local custody rule now assigns responsibility to Jo.

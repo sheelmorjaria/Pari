@@ -1,0 +1,4 @@
+concept IsQualified = Badge & Trained
+concept IsCleared = IsQualified & !Suspended
+concept IsDayPass = IsCleared & Morning
+concept ForecastV2 = IsDayPass

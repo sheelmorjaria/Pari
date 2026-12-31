@@ -1,0 +1,22 @@
+# pack rail-network@0.6
+type Station box
+
+object Dune Station
+object Hill Station
+object Port Station
+object Vale Station
+
+relation direct Station Station solid
+relation reaches Station Station dashed
+
+tell Dune direct Hill
+tell Hill direct Port
+tell Port direct Vale
+deny Vale reaches Dune
+
+rule start: ?a direct ?b -> ?a reaches ?b
+rule railPath: ?a reaches ?b & ?b direct ?c & ?a != ?c -> ?a reaches ?c
+action closeLink: ?a direct ?b -> remove ?a direct ?b & add ! ?a direct ?b
+
+ask Dune reaches Vale
+ask Vale reaches Dune

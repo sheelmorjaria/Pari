@@ -1,0 +1,22 @@
+# pack workshop@0.6
+type Person circle
+type Fellow diamond extends Person
+type Tool diamond
+type Stockroom hexagon
+type Component box
+type Batch capsule
+relation trained Person Tool solid
+relation suspended Person Tool dashed
+relation mayUse Person Tool double
+relation needsPart Batch Component dashed
+relation approvedAt Batch Stockroom solid
+relation canSupply Stockroom Component double
+relation readyAt Batch Stockroom double
+value Stock number 12 bolt
+value BatchSize number 5 bolt
+calc NextStock subtract Stock BatchSize
+rule qualify: ?p trained ?t -> ?p mayUse ?t
+rule stop: ?p suspended ?t -> ! ?p mayUse ?t
+rule releaseBatch: ?j needsPart ?i & ?j approvedAt ?s & ?s canSupply ?i -> ?j readyAt ?s
+action reinstate: ?p suspended ?t -> remove ?p suspended ?t
+action issueBatch: ?j readyAt ?s -> set Stock NextStock

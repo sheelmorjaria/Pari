@@ -1,0 +1,9 @@
+id,phase,source,base.Lamp,degree
+S1,study,First,0,1/4
+S2,study,First,1,3/4
+S3,choose,Second,0,1/4
+S4,choose,Second,1,3/4
+S5,check,Third,0,1/4
+S6,check,Third,1,3/4
+S7,repeat,Fourth,0,1/4
+S8,repeat,Fourth,1,3/4

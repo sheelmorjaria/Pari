@@ -1,0 +1,100 @@
+[
+  {
+    "id": "start",
+    "suffix": "relay.json",
+    "rows": 4,
+    "decisions": [
+      "defer"
+    ],
+    "grounded": 0,
+    "alignments": 4,
+    "consistent": 78,
+    "versions": 0
+  },
+  {
+    "id": "two",
+    "suffix": "relay.json",
+    "rows": 6,
+    "decisions": [
+      "defer"
+    ],
+    "grounded": 8,
+    "alignments": 1,
+    "consistent": 32,
+    "versions": 0
+  },
+  {
+    "id": "first",
+    "suffix": "relay.json",
+    "rows": 16,
+    "decisions": [
+      "invent"
+    ],
+    "grounded": 8,
+    "alignments": 1,
+    "consistent": 1,
+    "versions": 1
+  },
+  {
+    "id": "evolution",
+    "suffix": "relay.json",
+    "rows": 48,
+    "decisions": [
+      "invent",
+      "revise",
+      "remap"
+    ],
+    "grounded": 8,
+    "alignments": 1,
+    "consistent": 1,
+    "versions": 2
+  },
+  {
+    "id": "passive",
+    "suffix": "grounding.json",
+    "rows": 16,
+    "decisions": [
+      "defer"
+    ],
+    "grounded": 0,
+    "alignments": 1,
+    "consistent": 1,
+    "versions": 0
+  },
+  {
+    "id": "conflict",
+    "suffix": "grounding.json",
+    "rows": 5,
+    "decisions": [
+      "defer"
+    ],
+    "grounded": 0,
+    "alignments": 4,
+    "consistent": 0,
+    "versions": 0
+  },
+  {
+    "id": "fault",
+    "suffix": "grounding.json",
+    "rows": 16,
+    "decisions": [
+      "quarantine"
+    ],
+    "grounded": 8,
+    "alignments": 1,
+    "consistent": 1,
+    "versions": 0
+  },
+  {
+    "id": "parity",
+    "suffix": "grounding.json",
+    "rows": 8,
+    "decisions": [
+      "invent"
+    ],
+    "grounded": 6,
+    "alignments": 1,
+    "consistent": 1,
+    "versions": 1
+  }
+]

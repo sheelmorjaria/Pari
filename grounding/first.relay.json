@@ -1,0 +1,2698 @@
+{
+  "format": "Pari 0.13 relay",
+  "actions": [
+    {
+      "type": "begin",
+      "regime": 1
+    },
+    {
+      "type": "next"
+    },
+    {
+      "type": "next"
+    },
+    {
+      "type": "next"
+    },
+    {
+      "type": "next"
+    },
+    {
+      "type": "next"
+    },
+    {
+      "type": "next"
+    },
+    {
+      "type": "next"
+    },
+    {
+      "type": "next"
+    },
+    {
+      "type": "test"
+    }
+  ],
+  "plans": [
+    {
+      "id": "E5",
+      "batch": 1,
+      "controls": {
+        "Lamp": 0,
+        "Open": 0,
+        "Screen": 0,
+        "Bypass": 1
+      },
+      "kind": "contrast",
+      "reason": "Add the first isolated contrasts for Screen and Bypass."
+    },
+    {
+      "id": "E6",
+      "batch": 1,
+      "controls": {
+        "Lamp": 0,
+        "Open": 1,
+        "Screen": 0,
+        "Bypass": 0
+      },
+      "kind": "contrast",
+      "reason": "Add the first isolated contrasts for Lamp and Open."
+    },
+    {
+      "id": "E7",
+      "batch": 1,
+      "controls": {
+        "Lamp": 1,
+        "Open": 0,
+        "Screen": 1,
+        "Bypass": 0
+      },
+      "kind": "separate",
+      "reason": "The surviving left rules split here. 17 predict yes and 15 predict no."
+    },
+    {
+      "id": "E8",
+      "batch": 1,
+      "controls": {
+        "Lamp": 1,
+        "Open": 0,
+        "Screen": 0,
+        "Bypass": 0
+      },
+      "kind": "separate",
+      "reason": "The surviving left rules split here. 8 predict yes and 7 predict no."
+    },
+    {
+      "id": "E9",
+      "batch": 1,
+      "controls": {
+        "Lamp": 1,
+        "Open": 1,
+        "Screen": 1,
+        "Bypass": 0
+      },
+      "kind": "separate",
+      "reason": "The surviving left rules split here. 3 predict yes and 4 predict no."
+    },
+    {
+      "id": "E10",
+      "batch": 1,
+      "controls": {
+        "Lamp": 1,
+        "Open": 0,
+        "Screen": 0,
+        "Bypass": 1
+      },
+      "kind": "separate",
+      "reason": "The surviving left rules split here. 1 predict yes and 3 predict no."
+    },
+    {
+      "id": "E11",
+      "batch": 1,
+      "controls": {
+        "Lamp": 0,
+        "Open": 1,
+        "Screen": 0,
+        "Bypass": 1
+      },
+      "kind": "separate",
+      "reason": "The surviving left rules split here. 1 predict yes and 2 predict no."
+    },
+    {
+      "id": "E12",
+      "batch": 1,
+      "controls": {
+        "Lamp": 1,
+        "Open": 1,
+        "Screen": 0,
+        "Bypass": 1
+      },
+      "kind": "separate",
+      "reason": "The surviving left rules split here. 1 predict yes and 1 predict no."
+    }
+  ],
+  "audit": {
+    "format": "Pari 0.13 grounding",
+    "csv": "batch,kind,control.Lamp,control.Open,control.Screen,control.Bypass,left.A,left.B,left.C,left.D,right.U,right.V,right.W,right.Z,outcome\n1,see,0,0,0,0,0,0,0,0,0,1,0,0,0\n1,see,0,0,1,1,0,0,1,1,1,1,1,0,0\n1,see,1,1,0,0,1,1,0,0,0,0,0,1,1\n1,see,1,1,1,1,1,1,1,1,1,0,1,1,0\n1,probe,0,0,0,1,0,0,0,1,0,1,1,0,0\n1,probe,0,1,0,0,0,1,0,0,0,1,0,1,0\n1,probe,1,0,1,0,1,0,1,0,1,0,0,0,0\n1,probe,1,0,0,0,1,0,0,0,0,0,0,0,0\n1,probe,1,1,1,0,1,1,1,0,1,0,0,1,0\n1,probe,1,0,0,1,1,0,0,1,0,0,1,0,0\n1,probe,0,1,0,1,0,1,0,1,0,1,1,1,0\n1,probe,1,1,0,1,1,1,0,1,0,0,1,1,1\n1,test,0,0,1,0,0,0,1,0,1,1,0,0,0\n1,test,0,1,1,0,0,1,1,0,1,1,0,1,0\n1,test,1,0,1,1,1,0,1,1,1,0,1,0,0\n1,test,0,1,1,1,0,1,1,1,1,1,1,1,0",
+    "rounds": [
+      {
+        "batch": 1,
+        "fitIDs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "E8",
+          "E9",
+          "E10",
+          "E11",
+          "E12"
+        ],
+        "tests": [
+          "E13",
+          "E14",
+          "E15",
+          "E16"
+        ],
+        "novel": 4,
+        "missing": [],
+        "gate": {
+          "left": [
+            {
+              "side": "left",
+              "name": "A",
+              "status": "grounded",
+              "control": "Lamp",
+              "inverted": false,
+              "formula": "Lamp",
+              "candidates": [
+                {
+                  "control": "Lamp",
+                  "inverted": false,
+                  "formula": "Lamp"
+                }
+              ],
+              "pairs": [
+                {
+                  "control": "Lamp",
+                  "off": "E6",
+                  "on": "E3"
+                },
+                {
+                  "control": "Lamp",
+                  "off": "E1",
+                  "on": "E8"
+                },
+                {
+                  "control": "Lamp",
+                  "off": "E5",
+                  "on": "E10"
+                },
+                {
+                  "control": "Lamp",
+                  "off": "E11",
+                  "on": "E12"
+                }
+              ],
+              "counterexamples": [
+                {
+                  "control": "Lamp",
+                  "inverted": true,
+                  "formula": "!Lamp",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Open",
+                  "inverted": false,
+                  "formula": "Open",
+                  "id": "E6",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Open",
+                  "inverted": true,
+                  "formula": "!Open",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": false,
+                  "formula": "Screen",
+                  "id": "E2",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": true,
+                  "formula": "!Screen",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": false,
+                  "formula": "Bypass",
+                  "id": "E2",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": true,
+                  "formula": "!Bypass",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                }
+              ],
+              "origin": "E6",
+              "refutedAt": null
+            },
+            {
+              "side": "left",
+              "name": "B",
+              "status": "grounded",
+              "control": "Open",
+              "inverted": false,
+              "formula": "Open",
+              "candidates": [
+                {
+                  "control": "Open",
+                  "inverted": false,
+                  "formula": "Open"
+                }
+              ],
+              "pairs": [
+                {
+                  "control": "Open",
+                  "off": "E1",
+                  "on": "E6"
+                },
+                {
+                  "control": "Open",
+                  "off": "E8",
+                  "on": "E3"
+                },
+                {
+                  "control": "Open",
+                  "off": "E7",
+                  "on": "E9"
+                },
+                {
+                  "control": "Open",
+                  "off": "E5",
+                  "on": "E11"
+                },
+                {
+                  "control": "Open",
+                  "off": "E10",
+                  "on": "E12"
+                }
+              ],
+              "counterexamples": [
+                {
+                  "control": "Lamp",
+                  "inverted": false,
+                  "formula": "Lamp",
+                  "id": "E6",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Lamp",
+                  "inverted": true,
+                  "formula": "!Lamp",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Open",
+                  "inverted": true,
+                  "formula": "!Open",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": false,
+                  "formula": "Screen",
+                  "id": "E2",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": true,
+                  "formula": "!Screen",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": false,
+                  "formula": "Bypass",
+                  "id": "E2",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": true,
+                  "formula": "!Bypass",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                }
+              ],
+              "origin": "E6",
+              "refutedAt": null
+            },
+            {
+              "side": "left",
+              "name": "C",
+              "status": "grounded",
+              "control": "Screen",
+              "inverted": false,
+              "formula": "Screen",
+              "candidates": [
+                {
+                  "control": "Screen",
+                  "inverted": false,
+                  "formula": "Screen"
+                }
+              ],
+              "pairs": [
+                {
+                  "control": "Screen",
+                  "off": "E5",
+                  "on": "E2"
+                },
+                {
+                  "control": "Screen",
+                  "off": "E8",
+                  "on": "E7"
+                },
+                {
+                  "control": "Screen",
+                  "off": "E3",
+                  "on": "E9"
+                },
+                {
+                  "control": "Screen",
+                  "off": "E12",
+                  "on": "E4"
+                }
+              ],
+              "counterexamples": [
+                {
+                  "control": "Lamp",
+                  "inverted": false,
+                  "formula": "Lamp",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Lamp",
+                  "inverted": true,
+                  "formula": "!Lamp",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Open",
+                  "inverted": false,
+                  "formula": "Open",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Open",
+                  "inverted": true,
+                  "formula": "!Open",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": true,
+                  "formula": "!Screen",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": false,
+                  "formula": "Bypass",
+                  "id": "E5",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": true,
+                  "formula": "!Bypass",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                }
+              ],
+              "origin": "E5",
+              "refutedAt": null
+            },
+            {
+              "side": "left",
+              "name": "D",
+              "status": "grounded",
+              "control": "Bypass",
+              "inverted": false,
+              "formula": "Bypass",
+              "candidates": [
+                {
+                  "control": "Bypass",
+                  "inverted": false,
+                  "formula": "Bypass"
+                }
+              ],
+              "pairs": [
+                {
+                  "control": "Bypass",
+                  "off": "E1",
+                  "on": "E5"
+                },
+                {
+                  "control": "Bypass",
+                  "off": "E9",
+                  "on": "E4"
+                },
+                {
+                  "control": "Bypass",
+                  "off": "E8",
+                  "on": "E10"
+                },
+                {
+                  "control": "Bypass",
+                  "off": "E6",
+                  "on": "E11"
+                },
+                {
+                  "control": "Bypass",
+                  "off": "E3",
+                  "on": "E12"
+                }
+              ],
+              "counterexamples": [
+                {
+                  "control": "Lamp",
+                  "inverted": false,
+                  "formula": "Lamp",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Lamp",
+                  "inverted": true,
+                  "formula": "!Lamp",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Open",
+                  "inverted": false,
+                  "formula": "Open",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Open",
+                  "inverted": true,
+                  "formula": "!Open",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": false,
+                  "formula": "Screen",
+                  "id": "E5",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Screen",
+                  "inverted": true,
+                  "formula": "!Screen",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": true,
+                  "formula": "!Bypass",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                }
+              ],
+              "origin": "E5",
+              "refutedAt": null
+            }
+          ],
+          "right": [
+            {
+              "side": "right",
+              "name": "U",
+              "status": "grounded",
+              "control": "Screen",
+              "inverted": false,
+              "formula": "Screen",
+              "candidates": [
+                {
+                  "control": "Screen",
+                  "inverted": false,
+                  "formula": "Screen"
+                }
+              ],
+              "pairs": [
+                {
+                  "control": "Screen",
+                  "off": "E5",
+                  "on": "E2"
+                },
+                {
+                  "control": "Screen",
+                  "off": "E8",
+                  "on": "E7"
+                },
+                {
+                  "control": "Screen",
+                  "off": "E3",
+                  "on": "E9"
+                },
+                {
+                  "control": "Screen",
+                  "off": "E12",
+                  "on": "E4"
+                }
+              ],
+              "counterexamples": [
+                {
+                  "control": "Lamp",
+                  "inverted": false,
+                  "formula": "Lamp",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Lamp",
+                  "inverted": true,
+                  "formula": "!Lamp",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Open",
+                  "inverted": false,
+                  "formula": "Open",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Open",
+                  "inverted": true,
+                  "formula": "!Open",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": true,
+                  "formula": "!Screen",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": false,
+                  "formula": "Bypass",
+                  "id": "E5",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": true,
+                  "formula": "!Bypass",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                }
+              ],
+              "origin": "E5",
+              "refutedAt": null
+            },
+            {
+              "side": "right",
+              "name": "V",
+              "status": "grounded",
+              "control": "Lamp",
+              "inverted": true,
+              "formula": "!Lamp",
+              "candidates": [
+                {
+                  "control": "Lamp",
+                  "inverted": true,
+                  "formula": "!Lamp"
+                }
+              ],
+              "pairs": [
+                {
+                  "control": "Lamp",
+                  "off": "E6",
+                  "on": "E3"
+                },
+                {
+                  "control": "Lamp",
+                  "off": "E1",
+                  "on": "E8"
+                },
+                {
+                  "control": "Lamp",
+                  "off": "E5",
+                  "on": "E10"
+                },
+                {
+                  "control": "Lamp",
+                  "off": "E11",
+                  "on": "E12"
+                }
+              ],
+              "counterexamples": [
+                {
+                  "control": "Lamp",
+                  "inverted": false,
+                  "formula": "Lamp",
+                  "id": "E1",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Open",
+                  "inverted": false,
+                  "formula": "Open",
+                  "id": "E1",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Open",
+                  "inverted": true,
+                  "formula": "!Open",
+                  "id": "E6",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Screen",
+                  "inverted": false,
+                  "formula": "Screen",
+                  "id": "E1",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Screen",
+                  "inverted": true,
+                  "formula": "!Screen",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": false,
+                  "formula": "Bypass",
+                  "id": "E1",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": true,
+                  "formula": "!Bypass",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                }
+              ],
+              "origin": "E6",
+              "refutedAt": null
+            },
+            {
+              "side": "right",
+              "name": "W",
+              "status": "grounded",
+              "control": "Bypass",
+              "inverted": false,
+              "formula": "Bypass",
+              "candidates": [
+                {
+                  "control": "Bypass",
+                  "inverted": false,
+                  "formula": "Bypass"
+                }
+              ],
+              "pairs": [
+                {
+                  "control": "Bypass",
+                  "off": "E1",
+                  "on": "E5"
+                },
+                {
+                  "control": "Bypass",
+                  "off": "E9",
+                  "on": "E4"
+                },
+                {
+                  "control": "Bypass",
+                  "off": "E8",
+                  "on": "E10"
+                },
+                {
+                  "control": "Bypass",
+                  "off": "E6",
+                  "on": "E11"
+                },
+                {
+                  "control": "Bypass",
+                  "off": "E3",
+                  "on": "E12"
+                }
+              ],
+              "counterexamples": [
+                {
+                  "control": "Lamp",
+                  "inverted": false,
+                  "formula": "Lamp",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Lamp",
+                  "inverted": true,
+                  "formula": "!Lamp",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Open",
+                  "inverted": false,
+                  "formula": "Open",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Open",
+                  "inverted": true,
+                  "formula": "!Open",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": false,
+                  "formula": "Screen",
+                  "id": "E5",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Screen",
+                  "inverted": true,
+                  "formula": "!Screen",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": true,
+                  "formula": "!Bypass",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                }
+              ],
+              "origin": "E5",
+              "refutedAt": null
+            },
+            {
+              "side": "right",
+              "name": "Z",
+              "status": "grounded",
+              "control": "Open",
+              "inverted": false,
+              "formula": "Open",
+              "candidates": [
+                {
+                  "control": "Open",
+                  "inverted": false,
+                  "formula": "Open"
+                }
+              ],
+              "pairs": [
+                {
+                  "control": "Open",
+                  "off": "E1",
+                  "on": "E6"
+                },
+                {
+                  "control": "Open",
+                  "off": "E8",
+                  "on": "E3"
+                },
+                {
+                  "control": "Open",
+                  "off": "E7",
+                  "on": "E9"
+                },
+                {
+                  "control": "Open",
+                  "off": "E5",
+                  "on": "E11"
+                },
+                {
+                  "control": "Open",
+                  "off": "E10",
+                  "on": "E12"
+                }
+              ],
+              "counterexamples": [
+                {
+                  "control": "Lamp",
+                  "inverted": false,
+                  "formula": "Lamp",
+                  "id": "E6",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Lamp",
+                  "inverted": true,
+                  "formula": "!Lamp",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Open",
+                  "inverted": true,
+                  "formula": "!Open",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": false,
+                  "formula": "Screen",
+                  "id": "E2",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": true,
+                  "formula": "!Screen",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": false,
+                  "formula": "Bypass",
+                  "id": "E2",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": true,
+                  "formula": "!Bypass",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                }
+              ],
+              "origin": "E6",
+              "refutedAt": null
+            }
+          ],
+          "channels": [
+            {
+              "side": "left",
+              "name": "A",
+              "status": "grounded",
+              "control": "Lamp",
+              "inverted": false,
+              "formula": "Lamp",
+              "candidates": [
+                {
+                  "control": "Lamp",
+                  "inverted": false,
+                  "formula": "Lamp"
+                }
+              ],
+              "pairs": [
+                {
+                  "control": "Lamp",
+                  "off": "E6",
+                  "on": "E3"
+                },
+                {
+                  "control": "Lamp",
+                  "off": "E1",
+                  "on": "E8"
+                },
+                {
+                  "control": "Lamp",
+                  "off": "E5",
+                  "on": "E10"
+                },
+                {
+                  "control": "Lamp",
+                  "off": "E11",
+                  "on": "E12"
+                }
+              ],
+              "counterexamples": [
+                {
+                  "control": "Lamp",
+                  "inverted": true,
+                  "formula": "!Lamp",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Open",
+                  "inverted": false,
+                  "formula": "Open",
+                  "id": "E6",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Open",
+                  "inverted": true,
+                  "formula": "!Open",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": false,
+                  "formula": "Screen",
+                  "id": "E2",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": true,
+                  "formula": "!Screen",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": false,
+                  "formula": "Bypass",
+                  "id": "E2",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": true,
+                  "formula": "!Bypass",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                }
+              ],
+              "origin": "E6",
+              "refutedAt": null
+            },
+            {
+              "side": "left",
+              "name": "B",
+              "status": "grounded",
+              "control": "Open",
+              "inverted": false,
+              "formula": "Open",
+              "candidates": [
+                {
+                  "control": "Open",
+                  "inverted": false,
+                  "formula": "Open"
+                }
+              ],
+              "pairs": [
+                {
+                  "control": "Open",
+                  "off": "E1",
+                  "on": "E6"
+                },
+                {
+                  "control": "Open",
+                  "off": "E8",
+                  "on": "E3"
+                },
+                {
+                  "control": "Open",
+                  "off": "E7",
+                  "on": "E9"
+                },
+                {
+                  "control": "Open",
+                  "off": "E5",
+                  "on": "E11"
+                },
+                {
+                  "control": "Open",
+                  "off": "E10",
+                  "on": "E12"
+                }
+              ],
+              "counterexamples": [
+                {
+                  "control": "Lamp",
+                  "inverted": false,
+                  "formula": "Lamp",
+                  "id": "E6",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Lamp",
+                  "inverted": true,
+                  "formula": "!Lamp",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Open",
+                  "inverted": true,
+                  "formula": "!Open",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": false,
+                  "formula": "Screen",
+                  "id": "E2",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": true,
+                  "formula": "!Screen",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": false,
+                  "formula": "Bypass",
+                  "id": "E2",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": true,
+                  "formula": "!Bypass",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                }
+              ],
+              "origin": "E6",
+              "refutedAt": null
+            },
+            {
+              "side": "left",
+              "name": "C",
+              "status": "grounded",
+              "control": "Screen",
+              "inverted": false,
+              "formula": "Screen",
+              "candidates": [
+                {
+                  "control": "Screen",
+                  "inverted": false,
+                  "formula": "Screen"
+                }
+              ],
+              "pairs": [
+                {
+                  "control": "Screen",
+                  "off": "E5",
+                  "on": "E2"
+                },
+                {
+                  "control": "Screen",
+                  "off": "E8",
+                  "on": "E7"
+                },
+                {
+                  "control": "Screen",
+                  "off": "E3",
+                  "on": "E9"
+                },
+                {
+                  "control": "Screen",
+                  "off": "E12",
+                  "on": "E4"
+                }
+              ],
+              "counterexamples": [
+                {
+                  "control": "Lamp",
+                  "inverted": false,
+                  "formula": "Lamp",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Lamp",
+                  "inverted": true,
+                  "formula": "!Lamp",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Open",
+                  "inverted": false,
+                  "formula": "Open",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Open",
+                  "inverted": true,
+                  "formula": "!Open",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": true,
+                  "formula": "!Screen",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": false,
+                  "formula": "Bypass",
+                  "id": "E5",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": true,
+                  "formula": "!Bypass",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                }
+              ],
+              "origin": "E5",
+              "refutedAt": null
+            },
+            {
+              "side": "left",
+              "name": "D",
+              "status": "grounded",
+              "control": "Bypass",
+              "inverted": false,
+              "formula": "Bypass",
+              "candidates": [
+                {
+                  "control": "Bypass",
+                  "inverted": false,
+                  "formula": "Bypass"
+                }
+              ],
+              "pairs": [
+                {
+                  "control": "Bypass",
+                  "off": "E1",
+                  "on": "E5"
+                },
+                {
+                  "control": "Bypass",
+                  "off": "E9",
+                  "on": "E4"
+                },
+                {
+                  "control": "Bypass",
+                  "off": "E8",
+                  "on": "E10"
+                },
+                {
+                  "control": "Bypass",
+                  "off": "E6",
+                  "on": "E11"
+                },
+                {
+                  "control": "Bypass",
+                  "off": "E3",
+                  "on": "E12"
+                }
+              ],
+              "counterexamples": [
+                {
+                  "control": "Lamp",
+                  "inverted": false,
+                  "formula": "Lamp",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Lamp",
+                  "inverted": true,
+                  "formula": "!Lamp",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Open",
+                  "inverted": false,
+                  "formula": "Open",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Open",
+                  "inverted": true,
+                  "formula": "!Open",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": false,
+                  "formula": "Screen",
+                  "id": "E5",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Screen",
+                  "inverted": true,
+                  "formula": "!Screen",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": true,
+                  "formula": "!Bypass",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                }
+              ],
+              "origin": "E5",
+              "refutedAt": null
+            },
+            {
+              "side": "right",
+              "name": "U",
+              "status": "grounded",
+              "control": "Screen",
+              "inverted": false,
+              "formula": "Screen",
+              "candidates": [
+                {
+                  "control": "Screen",
+                  "inverted": false,
+                  "formula": "Screen"
+                }
+              ],
+              "pairs": [
+                {
+                  "control": "Screen",
+                  "off": "E5",
+                  "on": "E2"
+                },
+                {
+                  "control": "Screen",
+                  "off": "E8",
+                  "on": "E7"
+                },
+                {
+                  "control": "Screen",
+                  "off": "E3",
+                  "on": "E9"
+                },
+                {
+                  "control": "Screen",
+                  "off": "E12",
+                  "on": "E4"
+                }
+              ],
+              "counterexamples": [
+                {
+                  "control": "Lamp",
+                  "inverted": false,
+                  "formula": "Lamp",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Lamp",
+                  "inverted": true,
+                  "formula": "!Lamp",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Open",
+                  "inverted": false,
+                  "formula": "Open",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Open",
+                  "inverted": true,
+                  "formula": "!Open",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": true,
+                  "formula": "!Screen",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": false,
+                  "formula": "Bypass",
+                  "id": "E5",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": true,
+                  "formula": "!Bypass",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                }
+              ],
+              "origin": "E5",
+              "refutedAt": null
+            },
+            {
+              "side": "right",
+              "name": "V",
+              "status": "grounded",
+              "control": "Lamp",
+              "inverted": true,
+              "formula": "!Lamp",
+              "candidates": [
+                {
+                  "control": "Lamp",
+                  "inverted": true,
+                  "formula": "!Lamp"
+                }
+              ],
+              "pairs": [
+                {
+                  "control": "Lamp",
+                  "off": "E6",
+                  "on": "E3"
+                },
+                {
+                  "control": "Lamp",
+                  "off": "E1",
+                  "on": "E8"
+                },
+                {
+                  "control": "Lamp",
+                  "off": "E5",
+                  "on": "E10"
+                },
+                {
+                  "control": "Lamp",
+                  "off": "E11",
+                  "on": "E12"
+                }
+              ],
+              "counterexamples": [
+                {
+                  "control": "Lamp",
+                  "inverted": false,
+                  "formula": "Lamp",
+                  "id": "E1",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Open",
+                  "inverted": false,
+                  "formula": "Open",
+                  "id": "E1",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Open",
+                  "inverted": true,
+                  "formula": "!Open",
+                  "id": "E6",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Screen",
+                  "inverted": false,
+                  "formula": "Screen",
+                  "id": "E1",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Screen",
+                  "inverted": true,
+                  "formula": "!Screen",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": false,
+                  "formula": "Bypass",
+                  "id": "E1",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": true,
+                  "formula": "!Bypass",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                }
+              ],
+              "origin": "E6",
+              "refutedAt": null
+            },
+            {
+              "side": "right",
+              "name": "W",
+              "status": "grounded",
+              "control": "Bypass",
+              "inverted": false,
+              "formula": "Bypass",
+              "candidates": [
+                {
+                  "control": "Bypass",
+                  "inverted": false,
+                  "formula": "Bypass"
+                }
+              ],
+              "pairs": [
+                {
+                  "control": "Bypass",
+                  "off": "E1",
+                  "on": "E5"
+                },
+                {
+                  "control": "Bypass",
+                  "off": "E9",
+                  "on": "E4"
+                },
+                {
+                  "control": "Bypass",
+                  "off": "E8",
+                  "on": "E10"
+                },
+                {
+                  "control": "Bypass",
+                  "off": "E6",
+                  "on": "E11"
+                },
+                {
+                  "control": "Bypass",
+                  "off": "E3",
+                  "on": "E12"
+                }
+              ],
+              "counterexamples": [
+                {
+                  "control": "Lamp",
+                  "inverted": false,
+                  "formula": "Lamp",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Lamp",
+                  "inverted": true,
+                  "formula": "!Lamp",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Open",
+                  "inverted": false,
+                  "formula": "Open",
+                  "id": "E2",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Open",
+                  "inverted": true,
+                  "formula": "!Open",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": false,
+                  "formula": "Screen",
+                  "id": "E5",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Screen",
+                  "inverted": true,
+                  "formula": "!Screen",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": true,
+                  "formula": "!Bypass",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                }
+              ],
+              "origin": "E5",
+              "refutedAt": null
+            },
+            {
+              "side": "right",
+              "name": "Z",
+              "status": "grounded",
+              "control": "Open",
+              "inverted": false,
+              "formula": "Open",
+              "candidates": [
+                {
+                  "control": "Open",
+                  "inverted": false,
+                  "formula": "Open"
+                }
+              ],
+              "pairs": [
+                {
+                  "control": "Open",
+                  "off": "E1",
+                  "on": "E6"
+                },
+                {
+                  "control": "Open",
+                  "off": "E8",
+                  "on": "E3"
+                },
+                {
+                  "control": "Open",
+                  "off": "E7",
+                  "on": "E9"
+                },
+                {
+                  "control": "Open",
+                  "off": "E5",
+                  "on": "E11"
+                },
+                {
+                  "control": "Open",
+                  "off": "E10",
+                  "on": "E12"
+                }
+              ],
+              "counterexamples": [
+                {
+                  "control": "Lamp",
+                  "inverted": false,
+                  "formula": "Lamp",
+                  "id": "E6",
+                  "expected": 0,
+                  "observed": 1
+                },
+                {
+                  "control": "Lamp",
+                  "inverted": true,
+                  "formula": "!Lamp",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Open",
+                  "inverted": true,
+                  "formula": "!Open",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": false,
+                  "formula": "Screen",
+                  "id": "E2",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Screen",
+                  "inverted": true,
+                  "formula": "!Screen",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": false,
+                  "formula": "Bypass",
+                  "id": "E2",
+                  "expected": 1,
+                  "observed": 0
+                },
+                {
+                  "control": "Bypass",
+                  "inverted": true,
+                  "formula": "!Bypass",
+                  "id": "E1",
+                  "expected": 1,
+                  "observed": 0
+                }
+              ],
+              "origin": "E6",
+              "refutedAt": null
+            }
+          ],
+          "grounded": 8,
+          "total": 8,
+          "seen": 12,
+          "possible": 16,
+          "contrasts": [
+            {
+              "control": "Bypass",
+              "off": "E1",
+              "on": "E5"
+            },
+            {
+              "control": "Screen",
+              "off": "E5",
+              "on": "E2"
+            },
+            {
+              "control": "Open",
+              "off": "E1",
+              "on": "E6"
+            },
+            {
+              "control": "Lamp",
+              "off": "E6",
+              "on": "E3"
+            },
+            {
+              "control": "Lamp",
+              "off": "E1",
+              "on": "E8"
+            },
+            {
+              "control": "Open",
+              "off": "E8",
+              "on": "E3"
+            },
+            {
+              "control": "Screen",
+              "off": "E8",
+              "on": "E7"
+            },
+            {
+              "control": "Screen",
+              "off": "E3",
+              "on": "E9"
+            },
+            {
+              "control": "Open",
+              "off": "E7",
+              "on": "E9"
+            },
+            {
+              "control": "Bypass",
+              "off": "E9",
+              "on": "E4"
+            },
+            {
+              "control": "Lamp",
+              "off": "E5",
+              "on": "E10"
+            },
+            {
+              "control": "Bypass",
+              "off": "E8",
+              "on": "E10"
+            },
+            {
+              "control": "Open",
+              "off": "E5",
+              "on": "E11"
+            },
+            {
+              "control": "Bypass",
+              "off": "E6",
+              "on": "E11"
+            },
+            {
+              "control": "Bypass",
+              "off": "E3",
+              "on": "E12"
+            },
+            {
+              "control": "Open",
+              "off": "E10",
+              "on": "E12"
+            },
+            {
+              "control": "Lamp",
+              "off": "E11",
+              "on": "E12"
+            },
+            {
+              "control": "Screen",
+              "off": "E12",
+              "on": "E4"
+            }
+          ],
+          "complete": false,
+          "conflicts": []
+        },
+        "match": {
+          "left": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "right": [
+            "U",
+            "V",
+            "W",
+            "Z"
+          ],
+          "ids": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E6",
+            "E7",
+            "E8",
+            "E9",
+            "E10",
+            "E11",
+            "E12"
+          ],
+          "rows": 12,
+          "status": "aligned",
+          "count": 1,
+          "hypotheses": 384,
+          "map": {
+            "U": {
+              "name": "C",
+              "inverted": false
+            },
+            "V": {
+              "name": "A",
+              "inverted": true
+            },
+            "W": {
+              "name": "D",
+              "inverted": false
+            },
+            "Z": {
+              "name": "B",
+              "inverted": false
+            }
+          },
+          "forced": {
+            "U": {
+              "name": "C",
+              "inverted": false
+            },
+            "V": {
+              "name": "A",
+              "inverted": true
+            },
+            "W": {
+              "name": "D",
+              "inverted": false
+            },
+            "Z": {
+              "name": "B",
+              "inverted": false
+            }
+          },
+          "possible": {
+            "U": [
+              {
+                "name": "C",
+                "inverted": false
+              }
+            ],
+            "V": [
+              {
+                "name": "A",
+                "inverted": true
+              }
+            ],
+            "W": [
+              {
+                "name": "D",
+                "inverted": false
+              }
+            ],
+            "Z": [
+              {
+                "name": "B",
+                "inverted": false
+              }
+            ]
+          },
+          "examples": [
+            {
+              "U": {
+                "name": "C",
+                "inverted": false
+              },
+              "V": {
+                "name": "A",
+                "inverted": true
+              },
+              "W": {
+                "name": "D",
+                "inverted": false
+              },
+              "Z": {
+                "name": "B",
+                "inverted": false
+              }
+            }
+          ],
+          "minimumErrors": 0,
+          "closest": {
+            "U": {
+              "name": "C",
+              "inverted": false
+            },
+            "V": {
+              "name": "A",
+              "inverted": true
+            },
+            "W": {
+              "name": "D",
+              "inverted": false
+            },
+            "Z": {
+              "name": "B",
+              "inverted": false
+            }
+          },
+          "closestCount": 1,
+          "witness": null,
+          "unresolved": [],
+          "details": [
+            {
+              "right": "U",
+              "seen": [
+                8,
+                4
+              ],
+              "zero": "E1",
+              "one": "E2",
+              "decision": "matched",
+              "match": {
+                "name": "C",
+                "inverted": false
+              },
+              "options": [
+                {
+                  "name": "C",
+                  "inverted": false
+                }
+              ]
+            },
+            {
+              "right": "V",
+              "seen": [
+                7,
+                5
+              ],
+              "zero": "E3",
+              "one": "E1",
+              "decision": "matched",
+              "match": {
+                "name": "A",
+                "inverted": true
+              },
+              "options": [
+                {
+                  "name": "A",
+                  "inverted": true
+                }
+              ]
+            },
+            {
+              "right": "W",
+              "seen": [
+                6,
+                6
+              ],
+              "zero": "E1",
+              "one": "E2",
+              "decision": "matched",
+              "match": {
+                "name": "D",
+                "inverted": false
+              },
+              "options": [
+                {
+                  "name": "D",
+                  "inverted": false
+                }
+              ]
+            },
+            {
+              "right": "Z",
+              "seen": [
+                6,
+                6
+              ],
+              "zero": "E1",
+              "one": "E3",
+              "decision": "matched",
+              "match": {
+                "name": "B",
+                "inverted": false
+              },
+              "options": [
+                {
+                  "name": "B",
+                  "inverted": false
+                }
+              ]
+            }
+          ],
+          "reason": "Exactly one signed bijection fits these episodes and every local event took both values."
+        },
+        "left": {
+          "status": "unique",
+          "name": "SeenABNoC",
+          "body": [
+            "and",
+            [
+              "and",
+              "A",
+              "B"
+            ],
+            [
+              "not",
+              "C"
+            ]
+          ],
+          "formula": "A & B & !C",
+          "signature": "0001000000010000",
+          "fields": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "reason": "One truth function fits within the four-leaf language.",
+          "rows": 12,
+          "positives": 2,
+          "negatives": 10,
+          "distinct": 12,
+          "worlds": 16,
+          "guesses": 1254,
+          "consistent": 1,
+          "shortest": 1,
+          "leaves": 3,
+          "used": [
+            "A",
+            "B",
+            "C"
+          ],
+          "origin": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E6",
+            "E7",
+            "E8",
+            "E9",
+            "E10",
+            "E11",
+            "E12"
+          ],
+          "rivals": [],
+          "probe": null,
+          "conflicts": [],
+          "closest": null,
+          "verified": true
+        },
+        "right": {
+          "status": "unique",
+          "name": "SeenNoUNoVZ",
+          "body": [
+            "and",
+            [
+              "and",
+              [
+                "not",
+                "U"
+              ],
+              [
+                "not",
+                "V"
+              ]
+            ],
+            "Z"
+          ],
+          "formula": "!U & !V & Z",
+          "signature": "0000000010001000",
+          "fields": [
+            "U",
+            "V",
+            "W",
+            "Z"
+          ],
+          "reason": "One truth function fits within the four-leaf language.",
+          "rows": 12,
+          "positives": 2,
+          "negatives": 10,
+          "distinct": 12,
+          "worlds": 16,
+          "guesses": 1254,
+          "consistent": 1,
+          "shortest": 1,
+          "leaves": 3,
+          "used": [
+            "U",
+            "V",
+            "Z"
+          ],
+          "origin": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E6",
+            "E7",
+            "E8",
+            "E9",
+            "E10",
+            "E11",
+            "E12"
+          ],
+          "rivals": [],
+          "probe": null,
+          "conflicts": [],
+          "closest": null,
+          "verified": true
+        },
+        "bridge": {
+          "left": [
+            "and",
+            [
+              "and",
+              "Lamp",
+              "Open"
+            ],
+            [
+              "not",
+              "Screen"
+            ]
+          ],
+          "right": [
+            "and",
+            [
+              "and",
+              [
+                "not",
+                "Screen"
+              ],
+              "Lamp"
+            ],
+            "Open"
+          ],
+          "rightInLeft": [
+            "and",
+            [
+              "and",
+              [
+                "not",
+                "C"
+              ],
+              "A"
+            ],
+            "B"
+          ],
+          "wiring": true,
+          "same": true,
+          "ok": true,
+          "worlds": 16,
+          "disagreements": [],
+          "body": [
+            "and",
+            [
+              "and",
+              "Lamp",
+              "Open"
+            ],
+            [
+              "not",
+              "Screen"
+            ]
+          ],
+          "source": "left",
+          "links": {
+            "left": {
+              "A": {
+                "name": "Lamp",
+                "inverted": false
+              },
+              "B": {
+                "name": "Open",
+                "inverted": false
+              },
+              "C": {
+                "name": "Screen",
+                "inverted": false
+              },
+              "D": {
+                "name": "Bypass",
+                "inverted": false
+              }
+            },
+            "right": {
+              "U": {
+                "name": "Screen",
+                "inverted": false
+              },
+              "V": {
+                "name": "Lamp",
+                "inverted": true
+              },
+              "W": {
+                "name": "Bypass",
+                "inverted": false
+              },
+              "Z": {
+                "name": "Open",
+                "inverted": false
+              }
+            }
+          }
+        },
+        "ready": true,
+        "reason": "Both agents independently identified a single function in the bounded grammar. Their translations agree on every control assignment.",
+        "plan": null,
+        "contest": {
+          "items": [
+            {
+              "label": "One sensor",
+              "body": "B",
+              "formula": "B",
+              "fit": {
+                "rows": 12,
+                "errors": 4,
+                "misses": [
+                  {
+                    "id": "E4",
+                    "controls": {
+                      "Lamp": 1,
+                      "Open": 1,
+                      "Screen": 1,
+                      "Bypass": 1
+                    },
+                    "predicted": 1,
+                    "actual": 0
+                  },
+                  {
+                    "id": "E6",
+                    "controls": {
+                      "Lamp": 0,
+                      "Open": 1,
+                      "Screen": 0,
+                      "Bypass": 0
+                    },
+                    "predicted": 1,
+                    "actual": 0
+                  },
+                  {
+                    "id": "E9",
+                    "controls": {
+                      "Lamp": 1,
+                      "Open": 1,
+                      "Screen": 1,
+                      "Bypass": 0
+                    },
+                    "predicted": 1,
+                    "actual": 0
+                  },
+                  {
+                    "id": "E11",
+                    "controls": {
+                      "Lamp": 0,
+                      "Open": 1,
+                      "Screen": 0,
+                      "Bypass": 1
+                    },
+                    "predicted": 1,
+                    "actual": 0
+                  }
+                ]
+              },
+              "test": {
+                "rows": 4,
+                "errors": 2,
+                "misses": [
+                  {
+                    "id": "E14",
+                    "controls": {
+                      "Lamp": 0,
+                      "Open": 1,
+                      "Screen": 1,
+                      "Bypass": 0
+                    },
+                    "predicted": 1,
+                    "actual": 0
+                  },
+                  {
+                    "id": "E16",
+                    "controls": {
+                      "Lamp": 0,
+                      "Open": 1,
+                      "Screen": 1,
+                      "Bypass": 1
+                    },
+                    "predicted": 1,
+                    "actual": 0
+                  }
+                ]
+              },
+              "nodes": 1
+            },
+            {
+              "label": "Left",
+              "body": [
+                "and",
+                [
+                  "and",
+                  "A",
+                  "B"
+                ],
+                [
+                  "not",
+                  "C"
+                ]
+              ],
+              "formula": "A & B & !C",
+              "fit": {
+                "rows": 12,
+                "errors": 0,
+                "misses": []
+              },
+              "test": {
+                "rows": 4,
+                "errors": 0,
+                "misses": []
+              },
+              "nodes": 6
+            },
+            {
+              "label": "Right",
+              "body": [
+                "and",
+                [
+                  "and",
+                  [
+                    "not",
+                    "U"
+                  ],
+                  [
+                    "not",
+                    "V"
+                  ]
+                ],
+                "Z"
+              ],
+              "formula": "!U & !V & Z",
+              "fit": {
+                "rows": 12,
+                "errors": 0,
+                "misses": []
+              },
+              "test": {
+                "rows": 4,
+                "errors": 0,
+                "misses": []
+              },
+              "nodes": 7
+            },
+            {
+              "label": "Shared",
+              "body": [
+                "and",
+                [
+                  "and",
+                  "Lamp",
+                  "Open"
+                ],
+                [
+                  "not",
+                  "Screen"
+                ]
+              ],
+              "formula": "Lamp & Open & !Screen",
+              "fit": {
+                "rows": 12,
+                "errors": 0,
+                "misses": []
+              },
+              "test": {
+                "rows": 4,
+                "errors": 0,
+                "misses": []
+              },
+              "nodes": 6
+            }
+          ],
+          "selected": "Shared",
+          "chosen": [
+            "and",
+            [
+              "and",
+              "Lamp",
+              "Open"
+            ],
+            [
+              "not",
+              "Screen"
+            ]
+          ]
+        },
+        "prior": null,
+        "oldMap": null,
+        "reGrounded": false,
+        "oldDialect": null,
+        "held": {
+          "ok": true,
+          "errors": 0,
+          "comparisons": 16,
+          "rows": 4,
+          "complete": true,
+          "witness": null,
+          "ids": [
+            "E13",
+            "E14",
+            "E15",
+            "E16"
+          ]
+        },
+        "checks": [],
+        "failure": false,
+        "action": "invent",
+        "label": "IsLamOpeNoScr",
+        "version": 1,
+        "message": "Both agents independently identified a single function in the bounded grammar. Their translations agree on every control assignment.",
+        "change": null,
+        "code": {
+          "formula": "Lamp & Open & !Screen",
+          "label": "IsLamOpeNoScr",
+          "repeats": 8,
+          "expanded": 175,
+          "shared": 157,
+          "saved": 18,
+          "teach": 46,
+          "breakEven": 6,
+          "preferred": "shared"
+        },
+        "certified": true,
+        "proof": {
+          "reserved": 4,
+          "groundFaults": 0,
+          "translationFaults": 0,
+          "cases": 16,
+          "proofs": 8
+        },
+        "ontology": {
+          "core": null,
+          "depth": 1,
+          "edges": [],
+          "terms": 1
+        }
+      }
+    ],
+    "book": [
+      {
+        "name": "IsLamOpeNoScr",
+        "version": 1,
+        "batch": 1,
+        "body": [
+          "and",
+          [
+            "and",
+            "Lamp",
+            "Open"
+          ],
+          [
+            "not",
+            "Screen"
+          ]
+        ],
+        "signature": "0001000000010000",
+        "formula": "Lamp & Open & !Screen",
+        "ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "E8",
+          "E9",
+          "E10",
+          "E11",
+          "E12"
+        ],
+        "source": "Shared",
+        "aliases": [
+          "SeenABNoC",
+          "SeenNoUNoVZ"
+        ],
+        "tested": [
+          "E13",
+          "E14",
+          "E15",
+          "E16"
+        ]
+      }
+    ],
+    "dictionary": {
+      "core": null,
+      "common": {},
+      "changes": [],
+      "terms": 1,
+      "depth": 1,
+      "comparisons": 8,
+      "text": "concept IsLamOpeNoScr = Lamp & Open & !Screen\n\nlab PariSpace\nagent PariAgent\ncoin Lamp 1/2\ncoin Open 1/2\ncoin Screen 1/2\ncoin Bypass 1/2\nask PariRead1 IsLamOpeNoScr\n\nvalidate PariTruth\nequivalent PariCheck1 Lamp & Open & !Screen == Lamp & Open & !Screen",
+      "defs": [
+        {
+          "name": "IsLamOpeNoScr",
+          "body": [
+            "and",
+            [
+              "and",
+              "Lamp",
+              "Open"
+            ],
+            [
+              "not",
+              "Screen"
+            ]
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "IsLamOpeNoScr",
+          "members": [
+            "IsLamOpeNoScr"
+          ],
+          "kind": "ordinary",
+          "trueCount": 1
+        }
+      ],
+      "edges": []
+    },
+    "dialogue": {
+      "repeats": 8,
+      "timeline": [
+        {
+          "batch": 1,
+          "choice": "teach",
+          "name": "IsLamOpeNoScr",
+          "word": "Q1",
+          "delivery": {
+            "left": {
+              "formula": "!C & A & B",
+              "def": {
+                "name": "Q1",
+                "body": [
+                  "and",
+                  [
+                    "and",
+                    [
+                      "not",
+                      "C"
+                    ],
+                    "A"
+                  ],
+                  "B"
+                ]
+              },
+              "declaration": "concept Q1 = !C & A & B",
+              "old": null,
+              "oldTest": null,
+              "refresh": true,
+              "literalBytes": 88,
+              "lesson": 24,
+              "checks": 16
+            },
+            "right": {
+              "formula": "!V & Z & !U",
+              "def": {
+                "name": "Q1",
+                "body": [
+                  "and",
+                  [
+                    "and",
+                    [
+                      "not",
+                      "V"
+                    ],
+                    "Z"
+                  ],
+                  [
+                    "not",
+                    "U"
+                  ]
+                ]
+              },
+              "declaration": "concept Q1 = !V & Z & !U",
+              "old": null,
+              "oldTest": null,
+              "refresh": true,
+              "literalBytes": 96,
+              "lesson": 25,
+              "checks": 16
+            }
+          },
+          "previous": null,
+          "updates": [
+            "left",
+            "right"
+          ],
+          "carryErrors": 0,
+          "checks": 32,
+          "literal": 184,
+          "teach": 49,
+          "references": 48,
+          "shared": 97,
+          "sent": 97,
+          "saved": 87
+        }
+      ],
+      "traffic": 97,
+      "uncompressed": 184,
+      "saved": 87
+    }
+  }
+}

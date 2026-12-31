@@ -1,0 +1,4 @@
+frame event chance
+base Lamp
+axis EastNear1 space East near 1
+values 0 1/4 1/4 1

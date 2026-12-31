@@ -1,0 +1,52 @@
+{
+  "initial": {
+    "ledger": {
+      "features": [
+        "Reserve"
+      ],
+      "target": "Riders",
+      "floor": 4,
+      "records": [
+        {
+          "id": "L1",
+          "phase": "learn",
+          "levels": [
+            0
+          ],
+          "later": 0
+        },
+        {
+          "id": "L2",
+          "phase": "learn",
+          "levels": [
+            1
+          ],
+          "later": 6
+        },
+        {
+          "id": "L3",
+          "phase": "learn",
+          "levels": [
+            2
+          ],
+          "later": 0
+        },
+        {
+          "id": "L4",
+          "phase": "learn",
+          "levels": [
+            3
+          ],
+          "later": 6
+        }
+      ]
+    },
+    "environment": null,
+    "horizon": 5,
+    "continuity": true,
+    "transfer": true,
+    "community": null,
+    "forum": null
+  },
+  "steps": []
+}

@@ -1,0 +1,90 @@
+{
+  "scene": {
+    "id": "Tie",
+    "features": [
+      {
+        "id": "Same",
+        "cost": 1
+      }
+    ],
+    "actions": [
+      "A",
+      "B",
+      "C"
+    ],
+    "outcomes": [
+      "Good",
+      "Poor"
+    ],
+    "worlds": [
+      {
+        "id": "W0",
+        "weight": 1,
+        "bits": "0",
+        "results": [
+          "Poor",
+          "Good",
+          "Good"
+        ]
+      },
+      {
+        "id": "W1",
+        "weight": 1,
+        "bits": "0",
+        "results": [
+          "Good",
+          "Poor",
+          "Good"
+        ]
+      },
+      {
+        "id": "W2",
+        "weight": 1,
+        "bits": "0",
+        "results": [
+          "Good",
+          "Good",
+          "Poor"
+        ]
+      }
+    ],
+    "goals": [
+      {
+        "id": "Choose",
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "id": "Indifferent",
+        "scores": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "origin": null,
+  "start": "Choose",
+  "depth": 1,
+  "steps": [],
+  "report": {
+    "world": "W0",
+    "literal": "Same",
+    "claims": [
+      {
+        "id": "Same",
+        "bit": 0
+      }
+    ],
+    "kind": "choice",
+    "action": "A",
+    "rival": "B"
+  },
+  "seen": [
+    "W0",
+    "W2"
+  ],
+  "demos": []
+}

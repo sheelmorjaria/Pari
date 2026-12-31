@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="601" height="614" viewBox="0 0 601 614">
+<rect x="12" y="12" width="577" height="80" rx="8" fill="#edf4fb" stroke="#734c92" stroke-width="1.8"/>
+<polygon points="24,41 32.8,41 35,44.3 37.2,41 46,41 46,59.7 38.3,59.7 35,63 31.7,59.7 24,59.7 24,46.5 27.3,46.5 27.3,56.4 31.7,56.4 31.7,45.4 24,45.4" fill="#734c92"/>
+<circle cx="81" cy="52" r="21" fill="#fffefa" stroke="#345e9b" stroke-width="1.6"/><polygon points="74.28,42.76 77.85,39.4 81,38.56 84.15,39.4 87.72,42.76 91.92,45.28 93.81,47.8 93.81,50.95 91.08,55.15 90.24,61.66 89.19,63.13 87.3,63.76 81,64.18 76.59,65.23 72.39,63.76 69.87,60.4 70.92,55.15 67.77,49.69 67.77,47.8 69.03,46.12" fill="#345e9b"/><polygon points="74.7,45.7 78.48,45.7 81,52 83.52,45.7 87.3,45.7 82.26,58.3 79.74,58.3" fill="#fffefa"/><circle cx="81" cy="69.535" r="1.35" fill="#345e9b" stroke="#345e9b" stroke-width="1.6"/>
+<text x="188" y="52" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">PariProposed</text>
+<rect x="272" y="20" width="305" height="64" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="472,41 478.6,41 483,52 487.4,41 494,41 485.2,63 480.8,63" fill="#006b59"/>
+<rect x="284" y="28" width="177" height="48" rx="12" fill="#eaf5ee" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="367,63 375.8,41 380.2,41 389,63 382.4,63 378,52 373.6,63" fill="#006b59"/>
+<text x="326" y="52" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Heat</text>
+<text x="424.5" y="52" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Dry</text>
+<text x="535" y="52" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Wind</text>
+<rect x="12" y="104" width="173" height="48" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,122.5 29.5,117 40.5,117 46,122.5 46,139 24,139" fill="#25598c"/>
+<text x="115.5" y="128" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">PariStudy</text>
+<rect x="12" y="164" width="206" height="48" rx="8" fill="#f4effa" stroke="#714b93" stroke-width="1.8"/>
+<polygon points="24,199 26.2,192.4 31.7,189.1 28.4,184.7 28.4,180.3 32.8,177 37.2,177 41.6,180.3 41.6,184.7 38.3,189.1 43.8,192.4 46,199" fill="#714b93"/>
+<text x="132" y="188" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">PariObserver</text>
+<rect x="12" y="224" width="177" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,237 31.7,237 35,242.5 38.3,237 46,237 46,259 38.3,259 35,251.3 31.7,259 24,259" fill="#006b59"/>
+<text x="88" y="248" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Heat</text>
+<text x="152.5" y="248" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/2</text>
+<rect x="12" y="284" width="166" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,297 31.7,297 35,302.5 38.3,297 46,297 46,319 38.3,319 35,311.3 31.7,319 24,319" fill="#006b59"/>
+<text x="82.5" y="308" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Dry</text>
+<text x="141.5" y="308" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/2</text>
+<rect x="12" y="344" width="177" height="48" rx="8" fill="#eaf5ee" stroke="#006b59" stroke-width="1.8"/>
+<polygon points="24,357 31.7,357 35,362.5 38.3,357 46,357 46,379 38.3,379 35,371.3 31.7,379 24,379" fill="#006b59"/>
+<text x="88" y="368" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">Wind</text>
+<text x="152.5" y="368" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">1/2</text>
+<rect x="12" y="404" width="262" height="62" rx="8" fill="#edf4fb" stroke="#25598c" stroke-width="1.8"/>
+<polygon points="24,428.4 29.5,424 40.5,424 46,428.4 46,433.9 38.3,438.3 38.3,446 31.7,446 31.7,435 39.4,431.7 39.4,429.5 30.6,429.5 30.6,432.8 24,432.8" fill="#25598c"/>
+<text x="132" y="435" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">PariQuestion</text>
+<circle cx="239" cy="435" r="21" fill="#fffefa" stroke="#345e9b" stroke-width="1.6"/><polygon points="232.28,425.76 235.85,422.4 239,421.56 242.15,422.4 245.72,425.76 249.92,428.28 251.81,430.8 251.81,433.95 249.08,438.15 248.24,444.66 247.19,446.13 245.3,446.76 239,447.18 234.59,448.23 230.39,446.76 227.87,443.4 228.92,438.15 225.77,432.69 225.77,430.8 227.03,429.12" fill="#345e9b"/><polygon points="232.7,428.7 236.48,428.7 239,435 241.52,428.7 245.3,428.7 240.26,441.3 237.74,441.3" fill="#fffefa"/><circle cx="239" cy="452.535" r="1.35" fill="#345e9b" stroke="#345e9b" stroke-width="1.6"/>
+<rect x="12" y="478" width="195" height="48" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,502 28.4,497.6 32.8,503.1 41.6,491 46,495.4 32.8,513" fill="#a04423"/>
+<text x="126.5" y="502" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">PariReading</text>
+<rect x="12" y="538" width="448" height="64" rx="8" fill="#fff3e8" stroke="#a04423" stroke-width="1.8"/>
+<polygon points="24,559 30.6,563.4 35,559 39.4,563.4 46,559 46,575.5 40.5,581 29.5,581 24,575.5" fill="#a04423"/>
+<text x="115.5" y="570" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">PariCount</text>
+<rect x="183" y="546" width="265" height="48" rx="12" fill="#fffefa" stroke="#006b59" stroke-width="1.4"/>
+<polygon points="354,559 376,559 376,565.6 358.4,565.6 358.4,574.4 376,574.4 376,581 354,581" fill="#006b59"/>
+<text x="269" y="570" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">PariQuestion</text>
+<text x="411.5" y="570" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#163d38">5/8</text>
+</svg>

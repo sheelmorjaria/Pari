@@ -1,0 +1,7 @@
+# pack dispatch@0.6
+type Package triangle
+type Hub box
+object Leaf Package
+object Harbour Hub
+relation waitsAt Package Hub double
+tell Leaf waitsAt Harbour
